@@ -1,5 +1,5 @@
 {
-  "builtAt" : "2026-12-03T10:48:31Z",
+  "builtAt" : "2026-12-04T17:39:27Z",
   "credit" : "Firmware list: The Firmware Hub – thefirmwarehub.com (https://thefirmwarehub.com), under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). FM-SWITCH changes it: it adds the firmwares on fm1-editor.com, aroum's FM1 Resource Hub and mutant.cloud, and downloads each firmware from its maker, not from the hub. Each firmware's words and pictures are its maker's; its page names them and links its project.",
   "entries" : [
     {
@@ -27595,7 +27595,7 @@
     {
       "author" : "rev3rend",
       "beta" : false,
-      "date" : "2026-11-28",
+      "date" : "2026-12-04",
       "formerIDs" : [
         "mutant-cloud-blue-vocoder"
       ],
@@ -27630,12 +27630,12 @@
       "listing" : 10,
       "name" : "Blue Vocoder",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/rev3rend/bluevocoder/releases/download/v1.0/bluevocoder-1.0.fwsc",
-      "releaseURL" : "https://github.com/rev3rend/bluevocoder/releases/tag/v1.0",
-      "sha256" : "aafff71e05eb24286186a6a3753430c47e194e0d86e8368aa26c6f157023e8ce",
+      "packageURL" : "https://github.com/rev3rend/bluevocoder/releases/download/v1.1/bluevocoder-1.1.fwsc",
+      "releaseURL" : "https://github.com/rev3rend/bluevocoder/releases/tag/v1.1",
+      "sha256" : "99e9ccc6dd8bda5f09899c64c5fbe351850b18b20fe1f6764dede6f6b8fab3c3",
       "size" : 610086,
       "stars" : 0,
-      "version" : "1.0",
+      "version" : "1.1",
       "what" : "A 16-band vocoder after R. Luke DuBois's Max patch: a voice streams in from a computer over USB audio, and a six-voice synth of two oscillators a voice sings it, with a freeze, stereo spread, an arpeggiator, MIDI sync, a reverb, and screen-reader support. Its README says it runs on a real FM1. It installs from its own browser page or its release package."
     },
     {
@@ -28684,7 +28684,7 @@
     {
       "author" : "joshbartlettband-web",
       "beta" : false,
-      "date" : "2026-11-02",
+      "date" : "2026-12-04",
       "formerIDs" : [
         "mutant-cloud-double-rainbow"
       ],
@@ -28728,12 +28728,12 @@
       "listing" : 10,
       "name" : "Double Rainbow",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/keremimo/melodee/releases/download/v1.6.1/melodee-1.6.1.fwsc",
-      "releaseURL" : "https://github.com/keremimo/melodee/releases/tag/v1.6.1",
-      "sha256" : "8555dc54670a9e39b352e228cf5fb5ecc877fc2b702f19631f155dd85e58ba66",
-      "size" : 668948,
+      "packageURL" : "https://github.com/joshbartlettband-web/Double-Rainbow/releases/download/v1.0/double-rainbow-1.0.fwsc",
+      "releaseURL" : "https://github.com/joshbartlettband-web/Double-Rainbow/releases/tag/v1.0",
+      "sha256" : "a61d2fe6400c51f9281b41d9664334fd3bb1c08fd1e0dc8e199003b504d69eac",
+      "size" : 568914,
       "stars" : 2,
-      "version" : "1.6.1",
+      "version" : "1.0",
       "what" : "Rainbow mode's older sibling, for ages ten and up, built on Melodee: 30 characters escaped from the Keeper's jars, each a real synth engine, from a Prophet-5 and FM to a TB-303 and an 808. Each has four knobs, a beat, an arp, and codex pages on its engine, with chord modes, an ear trainer, and 14 songs to learn one key at a time. Holding HOME and SAVE opens the full Melodee synth. It installs from its own browser page, and plays in a browser first."
     },
     {
@@ -29555,7 +29555,7 @@
     {
       "author" : "mystic-arcave",
       "beta" : false,
-      "date" : "2026-12-02",
+      "date" : "2026-12-04",
       "formerIDs" : [
         "mutant-cloud-fm-arcave"
       ],
@@ -29598,12 +29598,12 @@
       "listing" : 10,
       "name" : "FM ARCAVE",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/mystic-arcave/FM-Arcave/releases/download/v0.30/fm-arcave-0.30.fwsc",
-      "releaseURL" : "https://github.com/mystic-arcave/FM-Arcave/releases/tag/v0.30",
-      "sha256" : "0476cd2bdba18b2e8810485ff49e32b4206f01d3635093a1f4117c2f988c6ca4",
+      "packageURL" : "https://github.com/mystic-arcave/FM-Arcave/releases/download/v0.31/fm-arcave-0.31.fwsc",
+      "releaseURL" : "https://github.com/mystic-arcave/FM-Arcave/releases/tag/v0.31",
+      "sha256" : "1241b00d5b5a88a6f60a79d95251d1891577c50bf3b1fa87810d2766b5d9afa9",
       "size" : 612234,
       "stars" : 0,
-      "version" : "0.30",
+      "version" : "0.31",
       "what" : "A music game played with the knobs and keys: wake up Rock, roll down to the cave, and mend a jukebox with a song of your own, then play three arcade machines. Its README says its first two releases were installed and played on an FM1. It installs from its own browser page and plays in an emulator."
     },
     {
@@ -31072,7 +31072,7 @@
     {
       "author" : "HanzVolt",
       "beta" : false,
-      "date" : "2026-11-29",
+      "date" : "2026-12-03",
       "formerIDs" : [
         "mutant-cloud-hv-303"
       ],
@@ -31104,12 +31104,12 @@
       "listing" : 10,
       "name" : "HV-303",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/HanzVolt/HV-303/releases/download/v1.8.1-3030/TB303-FM1-3030-v1.8-20261127.fwsc",
-      "releaseURL" : "https://github.com/HanzVolt/HV-303/releases/tag/v1.8.1-3030",
-      "sha256" : "649aa45e50fe0f4c282d712392371c2ff8147cbbc4bc0801dd9cc1dd6c645a32",
+      "packageURL" : "https://github.com/HanzVolt/HV-303/releases/download/v2.1.1-3030/TB303-FM1-3030-v2.1.1-20261203.fwsc",
+      "releaseURL" : "https://github.com/HanzVolt/HV-303/releases/tag/v2.1.1-3030",
+      "sha256" : "e3a02f9ecd29580bf819345632034da97349736ce99aab6021d921003626c545",
       "size" : 610139,
       "stars" : 0,
-      "version" : "1.8.1-3030",
+      "version" : "2.1.1-3030",
       "what" : "A TB-303 circuit-modelled firmware for the FM1 and the SMK-37 Elite, with original 303 and Devil Fish modes, 808 and 909 drums, an acid generator that evolves, and a pad that plays chords. Its README calls it a test build: 1.9 has run only in a simulator, while 1.8 was flashed on its maker’s FM1 and boots and plays. It installs from a flash page in its release or its release package."
     },
     {
@@ -31368,7 +31368,7 @@
       "kinds" : [
         "patch"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
         {
           "label" : "Install",
@@ -31395,8 +31395,16 @@
           "url" : "https://fm1-editor.com/firmware/#jamesos"
         },
         {
-          "label" : "Project Website",
+          "label" : "Website & Web Installer",
           "url" : "https://gjelly.com/JamesOS/"
+        },
+        {
+          "label" : "Releases",
+          "url" : "https://github.com/aarongrando/JamesOS/releases"
+        },
+        {
+          "label" : "Command Line",
+          "url" : "https://github.com/aarongrando/jamesos-cli"
         },
         {
           "label" : "FM1 Resource Hub listing",
@@ -34193,7 +34201,7 @@
     {
       "author" : "RudimentSeq",
       "beta" : false,
-      "date" : "2026-12-02",
+      "date" : "2026-12-03",
       "formerIDs" : [
         "mutant-cloud-rudimentseq-fm1"
       ],
@@ -34232,12 +34240,12 @@
       "listing" : 10,
       "name" : "RudimentSeq",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/RudimentSeq/RudimentSeq-FM1/releases/download/r0.1.8/RudimentSeq-r0.1.8-FM-1.fwsc",
-      "releaseURL" : "https://github.com/RudimentSeq/RudimentSeq-FM1/releases/tag/r0.1.8",
-      "sha256" : "876617b565d49b84043ce5c1792c60505b7bfa2c17eb6bd72073f533f4f49a5d",
+      "packageURL" : "https://github.com/RudimentSeq/RudimentSeq-FM1/releases/download/r0.1.9/RudimentSeq-r0.1.9-FM-1.fwsc",
+      "releaseURL" : "https://github.com/RudimentSeq/RudimentSeq-FM1/releases/tag/r0.1.9",
+      "sha256" : "ac78f9fb07a16b7ba4552566bac3ddc05056c1fbe81506e15c84039ee5207cc6",
       "size" : 610286,
       "stars" : 0,
-      "version" : "r0.1.8",
+      "version" : "r0.1.9",
       "what" : "A Felucca fork in which any track can play one of 174 drum rudiments in place of its step pattern, each hand on a note of its own with the sticking's accents, ghost notes, and grace notes, across up to four rudiment lanes. It installs from its own browser page."
     },
     {
@@ -35363,7 +35371,7 @@
     {
       "author" : "pietrobolcato",
       "beta" : false,
-      "date" : "2026-12-03",
+      "date" : "2026-12-04",
       "formerIDs" : [
         "mutant-cloud-tono"
       ],
@@ -35402,12 +35410,12 @@
       "listing" : 10,
       "name" : "Tono",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/pietrobolcato/tono/releases/download/v0.80.1-opt/tono-0.80.1-opt.fwsc",
-      "releaseURL" : "https://github.com/pietrobolcato/tono/releases/tag/v0.80.1-opt",
-      "sha256" : "9200ab9418e66d4bba573f7fa5ec21ecba4b97dc0a6460f3cc6204ca374275f3",
+      "packageURL" : "https://github.com/pietrobolcato/tono/releases/download/v0.92-opt/tono-0.92-opt.fwsc",
+      "releaseURL" : "https://github.com/pietrobolcato/tono/releases/tag/v0.92-opt",
+      "sha256" : "6e640aa109b55cd2083646a7f9bc1595d634b18db192e829df5f995d01f11ae5",
       "size" : 610113,
       "stars" : 13,
-      "version" : "0.80.1-opt",
+      "version" : "0.92-opt",
       "what" : "Generative ambient firmware built on JIANT FM, Felucca, and fm1-amb: four layers share an instrument engine, each with its own sounds, modulation, effects, and sequencing, steered through the piece with one knob, with displays that answer the music. It installs from its release package through FM-SWITCH, and plays in a browser and in a macOS emulator."
     },
     {
@@ -35826,7 +35834,7 @@
       "listing" : 10,
       "name" : "X0X Live",
       "packageOrigin" : "projectPage",
-      "packageURL" : "https://copych.github.io/fm1-x0x/firmware/x0x-1.2.1-live12.fwsc",
+      "packageURL" : "https://copych.github.io/fm1-x0x/firmware/x0x-1.2.1-live14.fwsc",
       "product" : "FM-1_9010201",
       "size" : 609682,
       "stars" : 0,
@@ -36926,6 +36934,60 @@
       "sha256" : "c1e74409f5c0af91d5aec5289c6c19070f900eb2ced548d7c9c67e18607b812f",
       "size" : 610113,
       "version" : "main-5e185e6"
+    },
+    {
+      "author" : "Kuwa Mashine",
+      "beta" : true,
+      "date" : "2026-12-03",
+      "formerIDs" : [
+        "mutant-cloud-mashine-4-mpe"
+      ],
+      "id" : "resource-hub-mashine-4-mpe",
+      "isOfficial" : false,
+      "kinds" : [
+        "platform"
+      ],
+      "licence" : "Open Source (GPL-3.0-only)",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/KuwaMashine/mashine-4-mpe"
+        },
+        {
+          "label" : "Website",
+          "url" : "https://kuwamashine.com/mashine-4-mpe/"
+        },
+        {
+          "label" : "Web Installer",
+          "url" : "https://kuwamashine.com/mashine-4-mpe/install/"
+        },
+        {
+          "label" : "Web Emulator",
+          "url" : "https://kuwamashine.com/mashine-4-mpe/play/"
+        },
+        {
+          "label" : "Releases",
+          "url" : "https://github.com/KuwaMashine/mashine-4-mpe/releases"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/mashine-4-mpe"
+        }
+      ],
+      "listing" : 12,
+      "name" : "Mashine 4 MPE",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/KuwaMashine/mashine-4-mpe/releases/download/v0.5.5-lab/mashine-4-mpe-0.5.5-lab.fwsc",
+      "releaseURL" : "https://github.com/KuwaMashine/mashine-4-mpe/releases/tag/v0.5.5-lab",
+      "sha256" : "0276a42e4fdd4280370e2f07470eaf220cc8336b08e1d0a03c5f1fa3f5a1ac9e",
+      "size" : 610105,
+      "version" : "0.5.5-lab",
+      "what" : "Four-track MPE groovebox firmware for the M-VAVE FM-1, with a playable browser edition.",
+      "whatSource" : "gitHub"
     },
     {
       "author" : "xMagElonx",
@@ -38127,34 +38189,34 @@
       "name" : "Amiga ST-01 Sampler"
     },
     {
-      "author" : "Trenton Durham",
+      "author" : "drbscl",
       "beta" : false,
-      "date" : "2026-12-02",
-      "id" : "mutant-cloud-altr",
+      "date" : "2026-12-03",
+      "id" : "mutant-cloud-abrams",
       "isOfficial" : false,
       "kinds" : [
-        "synth"
+
       ],
       "licence" : "GPL-3.0",
       "links" : [
         {
           "label" : "Source code",
-          "url" : "https://github.com/tdurham442/altr"
+          "url" : "https://github.com/drbscl/abrams"
         },
         {
           "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/altr"
+          "url" : "https://mutant.cloud/#/p/abrams"
         }
       ],
       "listing" : 8,
-      "name" : "ALTR",
+      "name" : "abrams",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/tdurham442/altr/releases/download/v0.1/altr-0.1.fwsc",
-      "releaseURL" : "https://github.com/tdurham442/altr/releases/tag/v0.1",
-      "sha256" : "078c3cd2638cd4dc58681a2b03ed96ee248a10840b2c178e4029164c4c9c7fd4",
-      "size" : 612276,
-      "version" : "0.1",
-      "what" : "Worship Pads firmware for the M-VAVE FM-1",
+      "packageURL" : "https://github.com/drbscl/abrams/releases/download/v0.1.0/Abrams-v0.1.0-FM1.fwsc",
+      "releaseURL" : "https://github.com/drbscl/abrams/releases/tag/v0.1.0",
+      "sha256" : "2717037e36a67ec7a4f6dad8624a72b64601bca611605441515801fa9a5262df",
+      "size" : 610113,
+      "version" : "0.1.0",
+      "what" : "Custom firmware for M-VAVE FM-1",
       "whatSource" : "gitHub"
     },
     {
@@ -38187,9 +38249,38 @@
       "whatSource" : "gitHub"
     },
     {
+      "author" : "TheGrizard",
+      "beta" : true,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-bubble-gardens",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "MPL-2.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/TheGrizard/Bubble-Gardens"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/bubble-gardens"
+        }
+      ],
+      "listing" : 8,
+      "name" : "Bubble-Gardens",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/TheGrizard/Bubble-Gardens/releases/download/v0.3/bubble-gardens-0.3.fwsc",
+      "releaseURL" : "https://github.com/TheGrizard/Bubble-Gardens/releases/tag/v0.3",
+      "sha256" : "b3c1cf2ce25f508e50161036e178eba7c27495ad9640384855d3b406f6adc339",
+      "size" : 616059,
+      "version" : "0.3"
+    },
+    {
       "author" : "Kayman18",
       "beta" : true,
-      "date" : "2026-12-03",
+      "date" : "2026-12-04",
       "id" : "mutant-cloud-driftfield0",
       "isOfficial" : false,
       "kinds" : [
@@ -38208,18 +38299,505 @@
       "listing" : 8,
       "name" : "Driftfield0",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/Kayman18/Driftfield0/releases/download/v0.7/DriftField-0-v0.7.fwsc",
-      "releaseURL" : "https://github.com/Kayman18/Driftfield0/releases/tag/v0.7",
-      "sha256" : "f31faffbaf985d7f7db2f7cfb8102efa5eec19402b7a67235f168c5c71ffbb4c",
+      "packageURL" : "https://github.com/Kayman18/Driftfield0/releases/download/v0.8/DriftField-0-v0.8.fwsc",
+      "releaseURL" : "https://github.com/Kayman18/Driftfield0/releases/tag/v0.8",
+      "sha256" : "4c2366d1f3e380a9e1219d0439e45760d907f7a74335ec12e6552d05a5ff608a",
       "size" : 610108,
-      "version" : "0.7",
+      "version" : "0.8",
       "what" : "FM1 firmware Inspired by The Ambient 0",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "pfkellogg",
+      "beta" : false,
+      "builds" : [
+        {
+          "name" : "basic",
+          "sha256" : "13c078ac7bd440631559da11f886ed016f75174b22d875e4a35d6e9fa682046b",
+          "size" : 616816,
+          "url" : "https://github.com/pfkellogg/fm1-classical/releases/download/v1.2.0/big-screen-classical-basic-1.2.0.fwsc"
+        },
+        {
+          "name" : "rich",
+          "sha256" : "71e0096b171aa63e99d33d027fd90da4d2df228e1a1d70eaa5d3ff2f49fbe86c",
+          "size" : 879124,
+          "url" : "https://github.com/pfkellogg/fm1-classical/releases/download/v1.2.0/big-screen-classical-rich-1.2.0.fwsc"
+        }
+      ],
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-fm1-classical",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "MIT",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/pfkellogg/fm1-classical"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-classical"
+        }
+      ],
+      "listing" : 8,
+      "name" : "fm1-classical",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/pfkellogg/fm1-classical/releases/download/v1.2.0/big-screen-classical-rich-1.2.0.fwsc",
+      "releaseURL" : "https://github.com/pfkellogg/fm1-classical/releases/tag/v1.2.0",
+      "sha256" : "71e0096b171aa63e99d33d027fd90da4d2df228e1a1d70eaa5d3ff2f49fbe86c",
+      "size" : 879124,
+      "version" : "1.2.0",
+      "what" : "BIG SCREEN CLASSICAL: real orchestral sounds, historical tunings, concert halls, Double/Triple/Quadruple tracking and eight classics to learn, on the M-VAVE FM-1",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "2bbb",
+      "beta" : false,
+      "builds" : [
+        {
+          "name" : "chchatham__JIANT-launchkey-b33b217",
+          "sha256" : "6714bc42b287a926f1a66714dc908e2b79b5d6b3a6588deb2de0bf1f4d02c5b1",
+          "size" : 659512,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/chchatham__JIANT-launchkey-b33b217.fwsc"
+        },
+        {
+          "name" : "Gorwast__Fruti-f9def90",
+          "sha256" : "9d79954a97cf699b40aa1988857c992004f59ad2f136f44648d9b706a66cb80e",
+          "size" : 610286,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/Gorwast__Fruti-f9def90.fwsc"
+        },
+        {
+          "name" : "guardabrazo__zanfona-1558c04",
+          "sha256" : "2aaeb15624d81290fd07531cbe9521fa832e5b84230f2e83278ddb9a4f736b06",
+          "size" : 610286,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/guardabrazo__zanfona-1558c04.fwsc"
+        },
+        {
+          "name" : "hatboysam__willware-a099e11",
+          "sha256" : "d2ac8394709ed71c2de3f545c430d63f96a645e59ea500700e4f130215f0c597",
+          "size" : 610286,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/hatboysam__willware-a099e11.fwsc"
+        },
+        {
+          "name" : "hommes-doutant__Noon-d3e360c",
+          "sha256" : "935239c950a336e3127d7d6c87984f018659fb309e4741b260d0f4c8985004fc",
+          "size" : 612256,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/hommes-doutant__Noon-d3e360c.fwsc"
+        },
+        {
+          "name" : "jaak-stjaaques__Clepsydra-fee7635",
+          "sha256" : "2c23a53d04ed70308025e02210e01ca13df2dd4a7ccb03af21ea040c7dd336cd",
+          "size" : 612227,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/jaak-stjaaques__Clepsydra-fee7635.fwsc"
+        },
+        {
+          "name" : "jaak-stjaaques__Nautilus-21cc0a2",
+          "sha256" : "c4e73eb1ed98588e061b1623ed795e7233398e17ff3d7585d5d542fd1234a520",
+          "size" : 612228,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/jaak-stjaaques__Nautilus-21cc0a2.fwsc"
+        },
+        {
+          "name" : "jeffwebb-to__chip-fm1-0c50208",
+          "sha256" : "c64002c43c4db82a541377a5c58ce099d6b9b322d3177f81a1acc40acf778801",
+          "size" : 609684,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/jeffwebb-to__chip-fm1-0c50208.fwsc"
+        },
+        {
+          "name" : "jkaphammer__fm1-percussionstudio-a099e11",
+          "sha256" : "d2ac8394709ed71c2de3f545c430d63f96a645e59ea500700e4f130215f0c597",
+          "size" : 610286,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/jkaphammer__fm1-percussionstudio-a099e11.fwsc"
+        },
+        {
+          "name" : "joshbartlettband-web__Double-Rainbow-1a1e8fd",
+          "sha256" : "f3867699f88431281d2a4c7bd05e9348000d0096ee5a2193fb989d962d9e84fe",
+          "size" : 568914,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/joshbartlettband-web__Double-Rainbow-1a1e8fd.fwsc"
+        },
+        {
+          "name" : "Jospehas__Felucca-granular-a099e11",
+          "sha256" : "d2ac8394709ed71c2de3f545c430d63f96a645e59ea500700e4f130215f0c597",
+          "size" : 610286,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/Jospehas__Felucca-granular-a099e11.fwsc"
+        },
+        {
+          "name" : "MishaMashinaMM__mashina-drums-fw-627d42e",
+          "sha256" : "2011be565b73e59a7d130e3d9f23623ea1bec8e07b505aa84ece968bac5c1881",
+          "size" : 610531,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/MishaMashinaMM__mashina-drums-fw-627d42e.fwsc"
+        },
+        {
+          "name" : "MishaMashinaMM__mashina-fm1-fw-ac50789",
+          "sha256" : "2011be565b73e59a7d130e3d9f23623ea1bec8e07b505aa84ece968bac5c1881",
+          "size" : 610531,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/MishaMashinaMM__mashina-fm1-fw-ac50789.fwsc"
+        },
+        {
+          "name" : "prodbyhunterh__dinghyt-14cda7a",
+          "sha256" : "935239c950a336e3127d7d6c87984f018659fb309e4741b260d0f4c8985004fc",
+          "size" : 612256,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/prodbyhunterh__dinghyt-14cda7a.fwsc"
+        },
+        {
+          "name" : "riban-bw__vz-riban-7e3ccf7",
+          "sha256" : "4f42fb38714b0b6f7b0ebcfc3c7bd6c5088fb90c846c47e8b4951bb39d17b048",
+          "size" : 612263,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/riban-bw__vz-riban-7e3ccf7.fwsc"
+        },
+        {
+          "name" : "RichAldana__SKIFF-Remote-b41cb90",
+          "sha256" : "60c97e2674dc683fa8bdae92a3bffb2b830f4d8d28a8575a8e91b728771e502e",
+          "size" : 610429,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/RichAldana__SKIFF-Remote-b41cb90.fwsc"
+        },
+        {
+          "name" : "rontonic__fm1-vang1-90a1381",
+          "sha256" : "f362b29444dd185c7bc56de48cffb8e11b9478db6f83a746c358e0f6a0bc4827",
+          "size" : 616816,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/rontonic__fm1-vang1-90a1381.fwsc"
+        },
+        {
+          "name" : "ruppert__organvave-6dc4a4e-1",
+          "sha256" : "10d8e48ee636510799c7e36b300d8f5613168a5f4201e2665dcd62306b9344a8",
+          "size" : 610223,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/ruppert__organvave-6dc4a4e-1.fwsc"
+        },
+        {
+          "name" : "ruppert__organvave-6dc4a4e-2",
+          "sha256" : "10d8e48ee636510799c7e36b300d8f5613168a5f4201e2665dcd62306b9344a8",
+          "size" : 610223,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/ruppert__organvave-6dc4a4e-2.fwsc"
+        },
+        {
+          "name" : "typodok__MINIMAL-1-6e5392b",
+          "sha256" : "8da21c00f99e759ffedda60537691ad8f578b04f3f1b1e8e5d71c606d61ef0d9",
+          "size" : 609975,
+          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/typodok__MINIMAL-1-6e5392b.fwsc"
+        }
+      ],
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-fm1-firmware-collection",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "MIT",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/2bbb/fm1-firmware-collection"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-firmware-collection"
+        }
+      ],
+      "listing" : 8,
+      "name" : "fm1-firmware-collection",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261204-62/Gorwast__Fruti-f9def90.fwsc",
+      "releaseURL" : "https://github.com/2bbb/fm1-firmware-collection/releases/tag/builds-20261204-62",
+      "sha256" : "9d79954a97cf699b40aa1988857c992004f59ad2f136f44648d9b706a66cb80e",
+      "size" : 610286,
+      "version" : "builds-20261204-62",
+      "what" : "Every community M-VAVE FM-1 firmware as submodules, with CI builds for the ones without packages",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "MauriceRays",
+      "beta" : false,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-fm1-space-amb",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "MPL-2.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/MauriceRays/fm1-space-amb"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-space-amb"
+        }
+      ],
+      "listing" : 8,
+      "name" : "fm1-space-amb",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/MauriceRays/fm1-space-amb/releases/download/v0.1.13/space-amb-0.1.13.fwsc",
+      "releaseURL" : "https://github.com/MauriceRays/fm1-space-amb/releases/tag/v0.1.13",
+      "sha256" : "873241e4a43dba6929bab408291390f85d0fc84a149120934419fe9b4b7b70dc",
+      "size" : 616816,
+      "version" : "0.1.13"
+    },
+    {
+      "author" : "Akashic Trance Machines",
+      "beta" : false,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-ison",
+      "isOfficial" : false,
+      "kinds" : [
+        "synth"
+      ],
+      "licence" : "MPL-2.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/Akashic-Trance-Machines/Ison"
+        },
+        {
+          "label" : "Try in browser",
+          "url" : "https://akashic-trance-machines.github.io/Ison/emu/"
+        },
+        {
+          "label" : "Cheat sheet",
+          "url" : "https://akashic-trance-machines.github.io/Ison/manual/"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/ison"
+        }
+      ],
+      "listing" : 8,
+      "name" : "Ison",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/Akashic-Trance-Machines/Ison/releases/download/v1.1/ison-1.1.fwsc",
+      "releaseURL" : "https://github.com/Akashic-Trance-Machines/Ison/releases/tag/v1.1",
+      "sha256" : "47eb8ac037648943cfaf998c2d2095a5bd0a4e0bbd02526455c342ea6b24af93",
+      "size" : 616816,
+      "version" : "1.1",
+      "what" : "Ison: a drone choir synth. Mac app, AU/VST3/CLAP plugins and M-VAVE FM-1 firmware.",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "delirioux",
+      "beta" : false,
+      "date" : "2026-12-03",
+      "id" : "mutant-cloud-overfall-fm",
+      "isOfficial" : false,
+      "kinds" : [
+        "groove"
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/delirioux/overfall-fm"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/overfall-fm"
+        }
+      ],
+      "listing" : 8,
+      "name" : "overfall-fm",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/delirioux/overfall-fm/releases/download/v0.1/overfall-fm-0.1-731e9f5.fwsc",
+      "releaseURL" : "https://github.com/delirioux/overfall-fm/releases/tag/v0.1",
+      "sha256" : "517aa5c2f55b889a7714527a228d0e92411695b9736d1316055e0f142f7e9ab4",
+      "size" : 610286,
+      "version" : "0.1",
+      "what" : "A live mixing groovebox for the FM-1, churned where the currents meet.",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "r10makesbeats",
+      "beta" : false,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-r10-groove",
+      "isOfficial" : false,
+      "kinds" : [
+        "groove"
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/r10makesbeats/r10.groove"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/r10-groove"
+        }
+      ],
+      "listing" : 8,
+      "name" : "r10.groove",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/r10makesbeats/r10.groove/releases/download/v0.3.9/r10.groove-0.3.9.fwsc",
+      "releaseURL" : "https://github.com/r10makesbeats/r10.groove/releases/tag/v0.3.9",
+      "sha256" : "bcb74fa4d7258c62683b30951242faa3d8332e53dbfa39a1a5412b12adf98f70",
+      "size" : 772455,
+      "version" : "0.3.9",
+      "what" : "A hip-hop groovebox firmware for the FM-1 (GPL-3.0, beta)",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "hansteg",
+      "beta" : false,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-thirteenedo",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/hansteg/thirteenedo"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/thirteenedo"
+        }
+      ],
+      "listing" : 8,
+      "name" : "thirteenedo",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/hansteg/thirteenedo/releases/download/v0.7/thirteen-0.7.fwsc",
+      "releaseURL" : "https://github.com/hansteg/thirteenedo/releases/tag/v0.7",
+      "sha256" : "8a291e652a7c755839106667f18ab0b1d4363672c41c1c300e12e5abbc791175",
+      "size" : 610086,
+      "version" : "0.7",
+      "what" : "13EDO for FM1",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "PBA77",
+      "beta" : false,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-vesper-fm1",
+      "isOfficial" : false,
+      "kinds" : [
+        "synth"
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/PBA77/vesper-fm1"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/vesper-fm1"
+        }
+      ],
+      "listing" : 8,
+      "name" : "vesper-fm1",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/PBA77/vesper-fm1/releases/download/v1.3/vesper-1.3.fwsc",
+      "releaseURL" : "https://github.com/PBA77/vesper-fm1/releases/tag/v1.3",
+      "sha256" : "74d0f8073f543dc22459d6b2317c6d2a220cea9c2f4dc8382c7af24b224e3ef9",
+      "size" : 612325,
+      "version" : "1.3",
+      "what" : "Dual-layer granular and resonator synthesizer firmware for the M-VAVE FM-1, with USB audio, MIDI and a Logic Pro Audio Unit.",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "riban-bw",
+      "beta" : false,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-vz-riban",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/riban-bw/vz-riban"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/vz-riban"
+        }
+      ],
+      "listing" : 8,
+      "name" : "vz-riban",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/riban-bw/vz-riban/releases/download/v0.5/vz-riban-0.5.fwsc",
+      "releaseURL" : "https://github.com/riban-bw/vz-riban/releases/tag/v0.5",
+      "sha256" : "48b00872c345e7a613dbc017ecaf5144812f1c67b8ba1fbda6110410ec87acc3",
+      "size" : 612263,
+      "version" : "0.5",
+      "what" : "A Casio VZ-1 emulator in a M-Vave FM-1 firmware",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "Trenton Durham",
+      "beta" : false,
+      "date" : "2026-12-02",
+      "id" : "mutant-cloud-altr",
+      "isOfficial" : false,
+      "kinds" : [
+        "synth"
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/tdurham442/altr"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/altr"
+        }
+      ],
+      "listing" : 8,
+      "name" : "ALTR",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/tdurham442/altr/releases/download/v0.1/altr-0.1.fwsc",
+      "releaseURL" : "https://github.com/tdurham442/altr/releases/tag/v0.1",
+      "sha256" : "078c3cd2638cd4dc58681a2b03ed96ee248a10840b2c178e4029164c4c9c7fd4",
+      "size" : 612276,
+      "version" : "0.1",
+      "what" : "Worship Pads firmware for the M-VAVE FM-1",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "TexasRADIO",
+      "beta" : false,
+      "date" : "2026-12-03",
+      "id" : "mutant-cloud-bb-bob-firmware",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/TexasRADIO/bb-bob-firmware"
+        },
+        {
+          "label" : "Project site",
+          "url" : "https://thebigbeat.app/bb-bob/about/"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/bb-bob-firmware"
+        }
+      ],
+      "listing" : 8,
+      "name" : "bb-bob-firmware",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/TexasRADIO/bb-bob-firmware/releases/download/r51/BB-BOB-r51-full.fwsc",
+      "releaseURL" : "https://github.com/TexasRADIO/bb-bob-firmware/releases/tag/r51",
+      "sha256" : "f6a693e63a9d8a4ccff9d7b0d7a9a968ef377ea0a199c373fd40021f1579d027",
+      "size" : 1056677,
+      "version" : "r51",
+      "what" : "Big Beat Studio BB-BOB firmware for the M-VAVE FM-1",
       "whatSource" : "gitHub"
     },
     {
       "author" : "KyleWerle",
       "beta" : false,
-      "date" : "2026-12-02",
+      "date" : "2026-12-03",
       "id" : "mutant-cloud-dubplate",
       "isOfficial" : false,
       "kinds" : [
@@ -38247,11 +38825,11 @@
       "listing" : 8,
       "name" : "DUBPLATE",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/KyleWerle/DUBPLATE/releases/download/v0.9/DUBPLATE-0.9.fwsc",
-      "releaseURL" : "https://github.com/KyleWerle/DUBPLATE/releases/tag/v0.9",
-      "sha256" : "c8763e75eb480e1a3276daa77cca3a810ab54e833b37ef43d41a0fa0c7bb76f7",
+      "packageURL" : "https://github.com/KyleWerle/DUBPLATE/releases/download/v0.9.1/DUBPLATE-0.9.1.fwsc",
+      "releaseURL" : "https://github.com/KyleWerle/DUBPLATE/releases/tag/v0.9.1",
+      "sha256" : "e4c2305fa95113d61ee90e31adbe347ec6a7562bdea6895ab19619cf020ea461",
       "size" : 610924,
-      "version" : "0.9",
+      "version" : "0.9.1",
       "what" : "Dubstep firmware for the M-VAVE FM-1, a fork of DARK-1",
       "whatSource" : "gitHub"
     },
@@ -38291,6 +38869,156 @@
       "whatSource" : "gitHub"
     },
     {
+      "author" : "EmEmArBee",
+      "beta" : false,
+      "date" : "2026-12-04",
+      "id" : "mutant-cloud-fm1-dubvnl",
+      "isOfficial" : false,
+      "kinds" : [
+        "groove",
+        "ambient"
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/EmEmArBee/fm1-DUBVNL"
+        },
+        {
+          "label" : "Project site",
+          "url" : "http://samoltz.com/fm1-vnl/"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-dubvnl"
+        }
+      ],
+      "listing" : 8,
+      "name" : "fm1-DUBVNL",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/EmEmArBee/fm1-DUBVNL/releases/download/v1.0.3/dub-vnl-1.0.3.fwsc",
+      "releaseURL" : "https://github.com/EmEmArBee/fm1-DUBVNL/releases/tag/v1.0.3",
+      "sha256" : "429815d1bad409e71d2db8d2ee4f660e85e50da5397787c1df392e9df32890ac",
+      "size" : 614938,
+      "version" : "1.0.3",
+      "what" : "DUB/VNL: A generative lo-fi DJ dub flavoured groovebox for the M-VAVE FM-1",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "chrisdiana",
+      "beta" : false,
+      "id" : "mutant-cloud-fm1-flip",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/chrisdiana/fm1-flip"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-flip"
+        }
+      ],
+      "listing" : 8,
+      "name" : "fm1-flip",
+      "what" : "M-Vave FM-1 Firmware Switcher for M5Stack StickS3 and Cardputer",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "Erydis666",
+      "beta" : false,
+      "id" : "mutant-cloud-fm1-microtonality",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "MIT",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/Erydis666/FM1-Microtonality"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-microtonality"
+        }
+      ],
+      "listing" : 8,
+      "name" : "FM1-Microtonality",
+      "what" : "Unofficial microtonal firmware and harmonic design software for the M-VAVE FM1. Scala support, arbitrary 128-key tuning, evolutionary scale generation and regional harmony.",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "pfkellogg",
+      "beta" : false,
+      "date" : "2026-12-03",
+      "id" : "mutant-cloud-fm1-sfx",
+      "isOfficial" : false,
+      "kinds" : [
+        "groove"
+      ],
+      "licence" : "MIT",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/pfkellogg/fm1-sfx"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-sfx"
+        }
+      ],
+      "listing" : 8,
+      "name" : "fm1-sfx",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/pfkellogg/fm1-sfx/releases/download/v1.0.0/big-screen-sfx.fwsc",
+      "releaseURL" : "https://github.com/pfkellogg/fm1-sfx/releases/tag/v1.0.0",
+      "sha256" : "72e9037e17c0f0eb420e420cb4b6bef67d7ad82bf63891047e88dae1c7333ac3",
+      "size" : 616816,
+      "version" : "1.0.0",
+      "what" : "BIG SCREEN SFX: sound effects for people making movies on the M-VAVE FM-1 (224 synthesised sounds with pictures, a sequencer)",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "DaFum",
+      "beta" : true,
+      "date" : "2026-12-02",
+      "id" : "mutant-cloud-grind-machine",
+      "isOfficial" : false,
+      "kinds" : [
+        "drums"
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/DaFum/grind-machine"
+        },
+        {
+          "label" : "Project site",
+          "url" : "https://dafum.github.io/grind-machine/"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/grind-machine"
+        }
+      ],
+      "listing" : 8,
+      "name" : "grind-machine",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/DaFum/grind-machine/releases/download/grind-v0.1.0-preview.17/grind-machine-976019e.fwsc",
+      "releaseURL" : "https://github.com/DaFum/grind-machine/releases/tag/grind-v0.1.0-preview.17",
+      "sha256" : "659b31620bf50eaa29fe34ee50250aa250f7ecad84010210d8ebce0a0c49035f",
+      "size" : 609649,
+      "version" : "grind-v0.1.0-preview.17",
+      "what" : "Extreme Metal Drum Machine Firmware for M-VAVE FM-1.",
+      "whatSource" : "gitHub"
+    },
+    {
       "author" : "Kaikani",
       "beta" : false,
       "date" : "2026-12-03",
@@ -38319,6 +39047,45 @@
       "size" : 616567,
       "version" : "0.13",
       "what" : "An EBM and darkwave box for the M-VAVE FM-1",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "Stephen Cummins",
+      "beta" : false,
+      "date" : "2026-12-03",
+      "id" : "mutant-cloud-lofm1",
+      "isOfficial" : false,
+      "kinds" : [
+
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/stephencummins/fm1-lofm"
+        },
+        {
+          "label" : "Try in browser",
+          "url" : "https://lofm.stephen8n.com/emu/"
+        },
+        {
+          "label" : "Cheat sheet",
+          "url" : "https://lofm.stephen8n.com/#controls"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/lofm1"
+        }
+      ],
+      "listing" : 8,
+      "name" : "LoFM-1",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/stephencummins/fm1-lofm/releases/download/v0.1.0/lofm-0.1.0.fwsc",
+      "releaseURL" : "https://github.com/stephencummins/fm1-lofm/releases/tag/v0.1.0",
+      "sha256" : "b2e9becb467dc033f44086fd216c3b05991776f0eba54d3b565203a275b34b5c",
+      "size" : 616816,
+      "version" : "0.1.0",
+      "what" : "LoFM-1: a lofi record player for the M-VAVE FM-1",
       "whatSource" : "gitHub"
     },
     {
@@ -38361,7 +39128,34 @@
     },
     {
       "author" : "DimmKirr",
-      "beta" : false,
+      "beta" : true,
+      "builds" : [
+        {
+          "name" : "dev_filebrowser",
+          "sha256" : "ca828aeb6cefc86676abc70dac3889450f6bdc19d00a74b603b18f61097e17fd",
+          "size" : 6317378,
+          "url" : "https://github.com/DimmKirr/modd/releases/download/v0.0.0/dev_filebrowser.fwsc"
+        },
+        {
+          "name" : "modd",
+          "sha256" : "a51ce03fd9415e1a30aa3b1012aa31e371069eb079ad1ea4a2df82142dca1885",
+          "size" : 628007,
+          "url" : "https://github.com/DimmKirr/modd/releases/download/v0.0.0/modd.fwsc"
+        },
+        {
+          "name" : "modd.open",
+          "sha256" : "0bc529c74b6de99649f19c85432c5002fb8c0b985e9354780a0b286a1c6ce58d",
+          "size" : 627678,
+          "url" : "https://github.com/DimmKirr/modd/releases/download/v0.0.0/modd.open.fwsc"
+        },
+        {
+          "name" : "modd_felucca",
+          "sha256" : "03fb5ec28911e6087ac4f16e1c697e5c3b65291b0786e43e5effd1ffd4acc4cd",
+          "size" : 628007,
+          "url" : "https://github.com/DimmKirr/modd/releases/download/v0.0.0/modd_felucca.fwsc"
+        }
+      ],
+      "date" : "2026-12-03",
       "id" : "mutant-cloud-modd",
       "isOfficial" : false,
       "kinds" : [
@@ -38380,38 +39174,13 @@
       ],
       "listing" : 8,
       "name" : "modd",
-      "what" : "Modd: A Modular Firmware for FM1",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "r10makesbeats",
-      "beta" : false,
-      "date" : "2026-12-03",
-      "id" : "mutant-cloud-r10-groove",
-      "isOfficial" : false,
-      "kinds" : [
-        "groove"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/r10makesbeats/r10.groove"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/r10-groove"
-        }
-      ],
-      "listing" : 8,
-      "name" : "r10.groove",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/r10makesbeats/r10.groove/releases/download/v0.3.0/r10.groove-0.3.0.fwsc",
-      "releaseURL" : "https://github.com/r10makesbeats/r10.groove/releases/tag/v0.3.0",
-      "sha256" : "df41112243e745187be87f7a40e14ccb1baa4764d9e43e9473d85eea6894aa50",
-      "size" : 772455,
-      "version" : "0.3.0",
-      "what" : "A hip-hop groovebox firmware for the FM-1 (GPL-3.0, beta)",
+      "packageURL" : "https://github.com/DimmKirr/modd/releases/download/v0.0.0/modd.fwsc",
+      "releaseURL" : "https://github.com/DimmKirr/modd/releases/tag/v0.0.0",
+      "sha256" : "a51ce03fd9415e1a30aa3b1012aa31e371069eb079ad1ea4a2df82142dca1885",
+      "size" : 628007,
+      "version" : "0.0.0",
+      "what" : "Modd: A Modular Firmware for FM1",
       "whatSource" : "gitHub"
     },
     {
@@ -38443,6 +39212,42 @@
       "size" : 611497,
       "version" : "0.1.73-hardware-testing",
       "what" : "SLAP-5: Original 5-track groovebox firmware for the M-VAVE FM-1, featuring 25 synth engines, 128 patches, SLAP STUDIO web editor and SLAP FLASH installer.",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "TexasRADIO",
+      "beta" : false,
+      "date" : "2026-12-03",
+      "id" : "mutant-cloud-smk37-elite-firmware",
+      "isOfficial" : false,
+      "kinds" : [
+        "groove",
+        "drums"
+      ],
+      "licence" : "GPL-3.0",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/TexasRADIO/smk37-elite-firmware"
+        },
+        {
+          "label" : "Project site",
+          "url" : "https://thebigbeat.app/elite/"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/smk37-elite-firmware"
+        }
+      ],
+      "listing" : 8,
+      "name" : "smk37-elite-firmware",
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/TexasRADIO/smk37-elite-firmware/releases/download/build-860/BB-37-Pro-860.fwsc",
+      "releaseURL" : "https://github.com/TexasRADIO/smk37-elite-firmware/releases/tag/build-860",
+      "sha256" : "5c8f45b1adde5c2617b37b82cae3b77132f19ee17f7a24675ffe8954f0902350",
+      "size" : 651496,
+      "version" : "build-860",
+      "what" : "Telegram 101 by Big Beat Studio: a 101 lead, Dillo acid bass and an 808 on SMK-37 Elite, Pro and MKE-P37.",
       "whatSource" : "gitHub"
     },
     {
@@ -38665,42 +39470,6 @@
       "version" : "0.08-beta"
     },
     {
-      "author" : "EmEmArBee",
-      "beta" : false,
-      "date" : "2026-12-02",
-      "id" : "mutant-cloud-fm1-dubvnl",
-      "isOfficial" : false,
-      "kinds" : [
-        "groove",
-        "ambient"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/EmEmArBee/fm1-DUBVNL"
-        },
-        {
-          "label" : "Project site",
-          "url" : "http://samoltz.com/fm1-vnl/"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/fm1-dubvnl"
-        }
-      ],
-      "listing" : 8,
-      "name" : "fm1-DUBVNL",
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/EmEmArBee/fm1-DUBVNL/releases/download/v1.0.1/dub-vnl-1.0.1.fwsc",
-      "releaseURL" : "https://github.com/EmEmArBee/fm1-DUBVNL/releases/tag/v1.0.1",
-      "sha256" : "e322f92a956034657ebd776277990399ebdb28209ef897283fc10d3dd94668e0",
-      "size" : 614938,
-      "version" : "1.0.1",
-      "what" : "DUB/VNL: A generative lo-fi DJ dub flavoured groovebox for the M-VAVE FM-1",
-      "whatSource" : "gitHub"
-    },
-    {
       "author" : "robtron-byte",
       "beta" : true,
       "date" : "2026-12-02",
@@ -38727,54 +39496,6 @@
       "sha256" : "3004a7ccca671e6754488f455f080e1c1111293be6d0f8ece1afee2573549801",
       "size" : 612229,
       "version" : "0.6.2-alpha"
-    },
-    {
-      "author" : "chrisdiana",
-      "beta" : false,
-      "id" : "mutant-cloud-fm1-flip",
-      "isOfficial" : false,
-      "kinds" : [
-
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/chrisdiana/fm1-flip"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/fm1-flip"
-        }
-      ],
-      "listing" : 8,
-      "name" : "fm1-flip",
-      "what" : "M-Vave FM-1 Firmware Switcher for M5Stack StickS3 and Cardputer",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "Erydis666",
-      "beta" : false,
-      "id" : "mutant-cloud-fm1-microtonality",
-      "isOfficial" : false,
-      "kinds" : [
-
-      ],
-      "licence" : "MIT",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/Erydis666/FM1-Microtonality"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/fm1-microtonality"
-        }
-      ],
-      "listing" : 8,
-      "name" : "FM1-Microtonality",
-      "what" : "Unofficial microtonal firmware and harmonic design software for the M-VAVE FM1. Scala support, arbitrary 128-key tuning, evolutionary scale generation and regional harmony.",
-      "whatSource" : "gitHub"
     },
     {
       "author" : "kompadre",
@@ -38810,31 +39531,31 @@
       "beta" : false,
       "builds" : [
         {
-          "name" : "0.9.16-c1",
-          "sha256" : "a0e7bae6fa5ff713905fb5ceb683581e94d7fc12f4b521a681e96b67e70e5d23",
+          "name" : "0.9.17-c1",
+          "sha256" : "98d88978b4099aab11aa1ac9b865185e89808c259de4b60164a03d58b3f1968b",
           "size" : 612225,
-          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.16/frodhes-0.9.16-c1.fwsc"
+          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.17/frodhes-0.9.17-c1.fwsc"
         },
         {
-          "name" : "0.9.16",
-          "sha256" : "a0e7bae6fa5ff713905fb5ceb683581e94d7fc12f4b521a681e96b67e70e5d23",
+          "name" : "0.9.17",
+          "sha256" : "98d88978b4099aab11aa1ac9b865185e89808c259de4b60164a03d58b3f1968b",
           "size" : 612225,
-          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.16/frodhes-0.9.16.fwsc"
+          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.17/frodhes-0.9.17.fwsc"
         },
         {
           "name" : "c1",
-          "sha256" : "a0e7bae6fa5ff713905fb5ceb683581e94d7fc12f4b521a681e96b67e70e5d23",
+          "sha256" : "98d88978b4099aab11aa1ac9b865185e89808c259de4b60164a03d58b3f1968b",
           "size" : 612225,
-          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.16/frodhes-c1.fwsc"
+          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.17/frodhes-c1.fwsc"
         },
         {
           "name" : "standard",
-          "sha256" : "a0e7bae6fa5ff713905fb5ceb683581e94d7fc12f4b521a681e96b67e70e5d23",
+          "sha256" : "98d88978b4099aab11aa1ac9b865185e89808c259de4b60164a03d58b3f1968b",
           "size" : 612225,
-          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.16/frodhes.fwsc"
+          "url" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.17/frodhes.fwsc"
         }
       ],
-      "date" : "2026-11-29",
+      "date" : "2026-12-03",
       "formerIDs" : [
         "frodhesbark"
       ],
@@ -38863,43 +39584,12 @@
       "listing" : 8,
       "name" : "frodhes-bark",
       "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.16/frodhes.fwsc",
-      "releaseURL" : "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.16",
-      "sha256" : "a0e7bae6fa5ff713905fb5ceb683581e94d7fc12f4b521a681e96b67e70e5d23",
+      "packageURL" : "https://github.com/leonardoMirabal/frodhes/releases/download/v0.9.17/frodhes.fwsc",
+      "releaseURL" : "https://github.com/leonardoMirabal/frodhes/releases/tag/v0.9.17",
+      "sha256" : "98d88978b4099aab11aa1ac9b865185e89808c259de4b60164a03d58b3f1968b",
       "size" : 612225,
-      "version" : "0.9.16",
+      "version" : "0.9.17",
       "what" : "Physically modelled Rhodes and Wurlitzer electric pianos, vibraphone and marimba for the M-VAVE FM-1. No samples. Effects, arpeggiator, sequencer, scales, presets and velocity curve. A fork of Frodhes - now with more BARK!",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "DaFum",
-      "beta" : true,
-      "date" : "2026-12-02",
-      "id" : "mutant-cloud-grind-machine",
-      "isOfficial" : false,
-      "kinds" : [
-        "drums"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/DaFum/grind-machine"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/grind-machine"
-        }
-      ],
-      "listing" : 8,
-      "name" : "grind-machine",
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/DaFum/grind-machine/releases/download/grind-v0.1.0-preview.17/grind-machine-976019e.fwsc",
-      "releaseURL" : "https://github.com/DaFum/grind-machine/releases/tag/grind-v0.1.0-preview.17",
-      "sha256" : "659b31620bf50eaa29fe34ee50250aa250f7ecad84010210d8ebce0a0c49035f",
-      "size" : 609649,
-      "version" : "grind-v0.1.0-preview.17",
-      "what" : "Extreme Metal Drum Machine Firmware for M-VAVE FM-1.",
       "whatSource" : "gitHub"
     },
     {
@@ -38931,41 +39621,6 @@
       "size" : 610132,
       "version" : "0.38.1",
       "what" : "Firmware for M-vave FM1",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "KuwaMashine",
-      "beta" : true,
-      "date" : "2026-12-02",
-      "id" : "mutant-cloud-mashine-4-mpe",
-      "isOfficial" : false,
-      "kinds" : [
-        "groove"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/KuwaMashine/mashine-4-mpe"
-        },
-        {
-          "label" : "Project site",
-          "url" : "https://kuwamashine.com/mashine-4-mpe/"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/mashine-4-mpe"
-        }
-      ],
-      "listing" : 8,
-      "name" : "mashine-4-mpe",
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/KuwaMashine/mashine-4-mpe/releases/download/v0.4.3/mashine-4-mpe-0.4.3.fwsc",
-      "releaseURL" : "https://github.com/KuwaMashine/mashine-4-mpe/releases/tag/v0.4.3",
-      "sha256" : "21e5fa79b963dd9a2fb1990c04c092d5316f87825863544d54e0cb3992429aa8",
-      "size" : 610105,
-      "version" : "0.4.3",
-      "what" : "Four-track MPE groovebox firmware for the M-VAVE FM-1, with a playable browser edition.",
       "whatSource" : "gitHub"
     },
     {
@@ -39997,7 +40652,7 @@
       "sha256" : "689498ac9ba2a3a3425ac33f2b85f46ee2d972ecea7a634685e26a261e40c3b6",
       "size" : 612225,
       "version" : "0.3.1",
-      "what" : "Mutable Instruments: Grids, Plaits & Ring in an FM1 firmware.",
+      "what" : "Mutable Instruments: Grids, Plaits & Ring, FM1 firmware.",
       "whatSource" : "gitHub"
     },
     {
@@ -40104,43 +40759,7 @@
       "sha256" : "46a2372367952fc44626c78681555272be8add84cd00d7e646b6b72ac201b108",
       "size" : 612219,
       "version" : "0.5",
-      "what" : "Pendulum sequencer FM1 firmware",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "TexasRADIO",
-      "beta" : false,
-      "date" : "2026-11-28",
-      "id" : "mutant-cloud-smk37-elite-firmware",
-      "isOfficial" : false,
-      "kinds" : [
-        "groove",
-        "drums"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/TexasRADIO/smk37-elite-firmware"
-        },
-        {
-          "label" : "Project site",
-          "url" : "https://thebigbeat.app/elite/"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/smk37-elite-firmware"
-        }
-      ],
-      "listing" : 8,
-      "name" : "smk37-elite-firmware",
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/TexasRADIO/smk37-elite-firmware/releases/download/build-856/BB-37-Pro-856.fwsc",
-      "releaseURL" : "https://github.com/TexasRADIO/smk37-elite-firmware/releases/tag/build-856",
-      "sha256" : "ed23c3323de5d903728b8ae38140fcbac2d5a1f9f44ad1af2feb5081940a585a",
-      "size" : 651496,
-      "version" : "build-856",
-      "what" : "Telegram 101 by Big Beat Studio: a 101 lead, Dillo acid bass and an 808 on SMK-37 Elite, Pro and MKE-P37.",
+      "what" : "Pendulum sequencer, FM1 firmware.",
       "whatSource" : "gitHub"
     },
     {
@@ -40268,81 +40887,6 @@
       "size" : 609657,
       "version" : "0.2.0",
       "what" : "Capas: a looper for kids on the M-VAVE FM-1 (drums, bass, chords, melody; 12 songs), built on Jambox FM-1",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "2bbb",
-      "beta" : false,
-      "builds" : [
-        {
-          "name" : "domjancik__fm1-agent-console-f094b8b",
-          "sha256" : "c696aec1341f09e608fe36557bd38bbb9dc67edfce20f3d6cfeaf081ab6fe15e",
-          "size" : 612227,
-          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/domjancik__fm1-agent-console-f094b8b.fwsc"
-        },
-        {
-          "name" : "JakobGSvendsen__skiff-cs1x-392c1df",
-          "sha256" : "b691b3f039295d290e2a5f163bd5d213cbe693009e0b5e5b6c8e2fb2e5275202",
-          "size" : 610429,
-          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/JakobGSvendsen__skiff-cs1x-392c1df.fwsc"
-        },
-        {
-          "name" : "jnavaizq__fm1-circuit-tracks-e53faf2",
-          "sha256" : "988ac0eaf97c8d25e98aeb2bca5b3555091df06f4c0da323f7d1aa48d17c3b57",
-          "size" : 610090,
-          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/jnavaizq__fm1-circuit-tracks-e53faf2.fwsc"
-        },
-        {
-          "name" : "joshbartlettband-web__Double-Rainbow-521d28c",
-          "sha256" : "06bb28afa2d4c760896d1b0a1a530ee31f4f12faf81ef6e2e38d6118366c21d2",
-          "size" : 568914,
-          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/joshbartlettband-web__Double-Rainbow-521d28c.fwsc"
-        },
-        {
-          "name" : "marekbujko__orbit-1dbb77d",
-          "sha256" : "28d62b97863c4fed0db66f1352f6ac88545260837d53fa82827b09cd6c790b90",
-          "size" : 610032,
-          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/marekbujko__orbit-1dbb77d.fwsc"
-        },
-        {
-          "name" : "tutelws__PO-77-baf7667",
-          "sha256" : "db0f34fcfc5d2e8c434ed6f96e0fc8f7b34e312b635a0940d10139747ede42ab",
-          "size" : 616231,
-          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/tutelws__PO-77-baf7667.fwsc"
-        },
-        {
-          "name" : "VYBN3D__VYBN-fm1-1addaa1",
-          "sha256" : "211720e1c6ba92eedf5c5a75f14040dc1482354ca604b73c40cada540cbdc870",
-          "size" : 610076,
-          "url" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/VYBN3D__VYBN-fm1-1addaa1.fwsc"
-        }
-      ],
-      "date" : "2026-12-03",
-      "id" : "mutant-cloud-fm1-firmware-collection",
-      "isOfficial" : false,
-      "kinds" : [
-
-      ],
-      "licence" : "MIT",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/2bbb/fm1-firmware-collection"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/fm1-firmware-collection"
-        }
-      ],
-      "listing" : 8,
-      "name" : "fm1-firmware-collection",
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/2bbb/fm1-firmware-collection/releases/download/builds-20261203-61/tutelws__PO-77-baf7667.fwsc",
-      "releaseURL" : "https://github.com/2bbb/fm1-firmware-collection/releases/tag/builds-20261203-61",
-      "sha256" : "db0f34fcfc5d2e8c434ed6f96e0fc8f7b34e312b635a0940d10139747ede42ab",
-      "size" : 616231,
-      "version" : "builds-20261203-61",
-      "what" : "Every community M-VAVE FM-1 firmware as submodules, with CI builds for the ones without packages",
       "whatSource" : "gitHub"
     },
     {
@@ -40504,7 +41048,7 @@
       "sha256" : "34ed1b5ee50cc1d385b82cecd9442616421922051f64b860cc038fc452291553",
       "size" : 612227,
       "version" : "v.0.2.8",
-      "what" : "Karplus Strong engine with a transposable Turing Machine firmware for the FM1",
+      "what" : "Karplus Strong engine with a transposable Turing Machine, FM1 firmware.",
       "whatSource" : "gitHub"
     },
     {
@@ -40535,7 +41079,7 @@
       "sha256" : "6d22e14c589d46a6646261816bcc30d55e646a79f07935f1998d0977adb72400",
       "size" : 612221,
       "version" : "0.2.1",
-      "what" : "Experimental effect processor synthesizer",
+      "what" : "Experimental effect processor synthesizer, FM1 firmware.",
       "whatSource" : "gitHub"
     },
     {
@@ -40661,7 +41205,7 @@
       "sha256" : "b5bca9dccc1aeff16dc4dca62cb4b4cca481d33640be43d06e8ddd51295d994e",
       "size" : 612227,
       "version" : "0.1.0",
-      "what" : "Whywhywhy",
+      "what" : "Whywhywhy, FM1 firmware.",
       "whatSource" : "gitHub"
     },
     {
@@ -40913,7 +41457,7 @@
       "packageOrigin" : "githubRelease",
       "packageURL" : "https://github.com/Grandsummoner/starfish/releases/download/latest/starfish.fwsc",
       "releaseURL" : "https://github.com/Grandsummoner/starfish/releases/tag/latest",
-      "sha256" : "9656480a5e48348f0432aea126cd7380be8d599da24efefd2bb3c3a45f80b260",
+      "sha256" : "8b8ce90a708d7b5dabd5bb25cdfee6e92f03f1a7a993358119fc7368bc0d1aeb",
       "size" : 616816,
       "version" : "latest",
       "what" : "An App",
@@ -42906,7 +43450,7 @@
       "sha256" : "6d7e08ecb611b14786224fe48f457b6ba2866f29d6d5d60ecf2b1a3e9d8720fa",
       "size" : 612231,
       "version" : "0.5.1",
-      "what" : "Shepard tone engine with a staircase sequencer firmware for the FM1",
+      "what" : "Shepard tone engine with a staircase sequencer, FM1 firmware.",
       "whatSource" : "gitHub"
     },
     {
@@ -43430,41 +43974,6 @@
       "size" : 610086,
       "version" : "latest",
       "what" : "fm-1 eduslop made for toddler",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "TexasRADIO",
-      "beta" : false,
-      "date" : "2026-11-16",
-      "id" : "mutant-cloud-bb-bob-firmware",
-      "isOfficial" : false,
-      "kinds" : [
-
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/TexasRADIO/bb-bob-firmware"
-        },
-        {
-          "label" : "Project site",
-          "url" : "https://thebigbeat.app/bb-bob/about/"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/bb-bob-firmware"
-        }
-      ],
-      "listing" : 8,
-      "name" : "bb-bob-firmware",
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/TexasRADIO/bb-bob-firmware/releases/download/r37/BB-BOB-r37-editor-hub.fwsc",
-      "releaseURL" : "https://github.com/TexasRADIO/bb-bob-firmware/releases/tag/r37",
-      "sha256" : "2fa6c17698db641bbc10a4cda94243ccb17197bbdcd5c355bbb20718da2a0931",
-      "size" : 1056652,
-      "version" : "r37",
-      "what" : "Big Beat Studio BB-BOB firmware for the M-VAVE FM-1",
       "whatSource" : "gitHub"
     },
     {
@@ -44503,7 +45012,7 @@
       "packageOrigin" : "githubRelease",
       "packageURL" : "https://github.com/thatzachfish/StoryBox/releases/download/latest/storybox.fwsc",
       "releaseURL" : "https://github.com/thatzachfish/StoryBox/releases/tag/latest",
-      "sha256" : "d79376f8efe3c60671fd210be88fed6ccbb3b737334e478ec969ea2ab87e29d8",
+      "sha256" : "049bba5e311294d4af5135bdb506c3c5ba1767f56f282621619cfd2d5f982526",
       "size" : 614938,
       "version" : "latest",
       "what" : "AMB-1: a generative ambient machine for the M-VAVE FM-1, inspired by Music for Airports",
