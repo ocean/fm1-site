@@ -8,8 +8,10 @@ import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 export const knownFormatVersions = [1];
-const maximumBytes = 2 * 1024 * 1024;
-const entryCount = { minimum: 50, maximum: 1000 };
+// Sanity checks against a broken build, not limits FM-SWITCH has. In December 2026 the list had about
+// 1,050 firmwares in 2.2 MB, and was growing by about 15 firmwares and up to 55 KB a day.
+const maximumBytes = 8 * 1024 * 1024;
+const entryCount = { minimum: 50, maximum: 4000 };
 const packageOrigins = ["hub", "githubRelease", "publisherManifest", "projectPage", "mvave"];
 // Where an entry's description (what) came from, when it isn't the hub or fm1-editor.com.
 const whatSources = ["gitHub"];
