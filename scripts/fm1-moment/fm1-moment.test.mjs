@@ -52,27 +52,45 @@ test("the numbers sentence follows the data", async () => {
   assert.equal(fills["count-range"], `${about(october.length + 2)} and ${about(Math.max(...counts))}`);
 });
 
-test("aroum's README is counted by section", () => {
-  const markdown = [
-    "#### 1.1.1. Felucca Ecosystem",
-    "| # | Name | Description |",
+// aroum's README as it was on 19 December 2026, cut down to a row or none for each section.
+const resourceHubMarkdown = (number) =>
+  [
+    "## Custom & Alternative Firmwares",
+    `### ${number(1)}. Sound, Synthesizer & Groovebox Firmwares (Music & Audio)`,
+    `#### ${number(1, 1)}. Felucca Ecosystem (Multi-Engine Platform & Direct Forks)`,
+    "| # | Name, Author, License & Links | Description & Features |",
     "|---|---|---|",
     "| 1 | **Felucca by hugelton**<br>[GitHub](https://github.com/hugelton/Felucca) \\| [Web](https://x) | Sound |",
-    "### 1.2. Modular Firmware Platforms",
+    `#### ${number(1, 2)}. SLOOP Ecosystem (Groovebox Core & Derived Firmwares)`,
+    "| 1 | **sloopDX by zvenson**<br>[GitHub](https://github.com/zvenson/dxsloop) | Sound |",
+    `#### ${number(1, 3)}. FoMni Family (Strumplate & Chord Instruments)`,
+    `#### ${number(1, 4)}. Independent & Original Engine Firmwares`,
+    `### ${number(2)}. Modular Firmware Platforms & Builders`,
     "| 1 | **Hexagon Console**<br>[Project Link](https://www.reddit.com/r/x) | Teased |",
-    "### 1.3. Gaming",
+    `### ${number(3)}. Gaming, Emulators & Non-Audio Ports (Games & Experiments)`,
     "| 1 | **FM-1 Doom by Sven Trogus (zvenson)**<br>[GitHub](https://github.com/zvenson/fm1doom) | Game |",
-    "### 1.4. Stock Firmware Patchers",
+    `### ${number(4)}. Stock Firmware Patchers & Binary Mods`,
     "| 1 | **Patcher by czietz**<br>[GitHub](https://github.com/czietz/fm1-firmware-patcher) | Patch |",
-    "## 2. Hardware",
+    "## 5. Hardware",
     "| 1 | **Not a firmware**<br>[GitHub](https://github.com/a/b) | Other |",
   ].join("\n");
-  const { counts, entries } = readResourceHub(markdown);
-  assert.deepEqual(counts, { sound: 1, platforms: 1, games: 1, patchers: 1 });
+
+test("aroum's README is counted by section", () => {
+  const { counts, entries } = readResourceHub(resourceHubMarkdown((...parts) => parts.join(".")));
+  assert.deepEqual(counts, { sound: 2, platforms: 1, games: 1, patchers: 1 });
   assert.deepEqual(entries[0], { name: "Felucca", repo: "hugelton/felucca", group: "sound", family: "Sound (Felucca family)" });
-  assert.equal(entries[1].repo, null);
-  assert.equal(entries[2].name, "FM-1 Doom");
-  assert.equal(entries[3].family, null);
+  assert.equal(entries[1].family, "Sound (SLOOP family)");
+  assert.equal(entries[2].repo, null);
+  assert.equal(entries[3].name, "FM-1 Doom");
+  assert.equal(entries[4].family, null);
+});
+
+test("aroum's sections are found by name, however they're numbered", () => {
+  // Before December 2026 the sound sections were 1.1.1 to 1.1.4, and the rest 1.2 to 1.4.
+  const before = (first, second) => (first === 1 ? `1.1${second ? `.${second}` : ""}` : `1.${first}`);
+  assert.deepEqual(readResourceHub(resourceHubMarkdown(before)).counts, { sound: 2, platforms: 1, games: 1, patchers: 1 });
+  const renamed = resourceHubMarkdown((...parts) => parts.join(".")).replace("FoMni Family", "FoMni Branch");
+  assert.throws(() => readResourceHub(renamed), /no section named "FoMni Family"/);
 });
 
 test("directories are counted from their data", async () => {

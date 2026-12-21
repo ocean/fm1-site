@@ -81,7 +81,7 @@ const problems = [];
 const report = [];
 
 // Each directory's count, or null when its source couldn't be read (the old count then stays).
-async function readCounts(hubMarkdown) {
+async function readCounts(resourceHub) {
   const attempt = async (name, read) => {
     try {
       return await read();
@@ -91,7 +91,8 @@ async function readCounts(hubMarkdown) {
     }
   };
   return {
-    "resource-hub": await attempt("FM1 Resource Hub", async () => readResourceHub(hubMarkdown).counts),
+    // Null when aroum's README couldn't be read: that's already in problems.
+    "resource-hub": resourceHub?.counts ?? null,
     "fm1-editor": await attempt("fm1-editor.com", async () =>
       countEditor(await githubFile("benny-sparra/fm1-dx7-patch-importer", "firmware/index.html")),
     ),
@@ -122,10 +123,10 @@ function describe(source, count) {
   return { count, label: `${count} entries` };
 }
 
-async function refreshDirectories(hubMarkdown) {
+async function refreshDirectories(resourceHub) {
   const path = join(folder, "directories.json");
   const directories = JSON.parse(await readFile(path, "utf8"));
-  const counts = await readCounts(hubMarkdown);
+  const counts = await readCounts(resourceHub);
   let changed = false;
   for (const directory of directories.directories) {
     const count = counts[directory.source];
@@ -145,7 +146,7 @@ async function refreshDirectories(hubMarkdown) {
   return true;
 }
 
-async function addNewFirmwares(hubMarkdown) {
+async function addNewFirmwares(resourceHub) {
   const path = join(folder, "releases.csv");
   const text = await readFile(path, "utf8");
   const [header] = parseCsv(text);
@@ -153,8 +154,7 @@ async function addNewFirmwares(hubMarkdown) {
   const counted = new Set(rows.map((row) => repoKey(row.link)).filter(Boolean));
   const notCounted = JSON.parse(await readFile(join(folder, "not-counted.json"), "utf8"));
   const skipped = new Set(notCounted.repositories.map((entry) => entry.repo.toLowerCase()));
-  const { entries } = readResourceHub(hubMarkdown);
-  const candidates = entries.filter(
+  const candidates = resourceHub.entries.filter(
     (entry) => entry.repo && entry.family && !counted.has(entry.repo) && !skipped.has(entry.repo),
   );
   if (candidates.length === 0) return false;
@@ -215,18 +215,20 @@ async function addNewFirmwares(hubMarkdown) {
 
 const reportPath = process.argv.includes("--report") ? process.argv[process.argv.indexOf("--report") + 1] : null;
 
-let hubMarkdown = null;
+// aroum's FM1 Resource Hub gives a count and the new firmwares. When it can't be read, the other
+// directories are still refreshed, and the run fails afterwards so someone looks.
+let resourceHub = null;
 try {
-  hubMarkdown = await githubFile("aroum/fm1-custom-fw", "README.md");
+  resourceHub = readResourceHub(await githubFile("aroum/fm1-custom-fw", "README.md"));
 } catch (error) {
   problems.push(`FM1 Resource Hub: ${error.message}`);
 }
 
 report.push("Directory counts:", "");
-const directoriesChanged = hubMarkdown ? await refreshDirectories(hubMarkdown) : false;
+const directoriesChanged = await refreshDirectories(resourceHub);
 if (!directoriesChanged) report.push("- No change");
 report.push("", "altstrument's count is checked by hand, and isn't refreshed.");
-const releasesChanged = hubMarkdown ? await addNewFirmwares(hubMarkdown) : false;
+const releasesChanged = resourceHub ? await addNewFirmwares(resourceHub) : false;
 if (problems.length > 0) report.push("", "Couldn't read:", "", ...problems.map((problem) => `- ${problem}`));
 
 const changed = directoriesChanged || releasesChanged;
