@@ -1,5 +1,5 @@
 {
-  "builtAt" : "2026-12-22T02:26:09Z",
+  "builtAt" : "2026-12-22T05:12:17Z",
   "credit" : "Firmware list: The Firmware Hub – thefirmwarehub.com (https://thefirmwarehub.com), under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). FM-SWITCH changes it: it adds the firmwares on fm1-editor.com, aroum's FM1 Resource Hub and mutant.cloud, and downloads each firmware from its maker, not from the hub. Each firmware's words and pictures are its maker's; its page names them and links its project.",
   "entries" : [
     {
@@ -13,11 +13,10 @@
         "mutant-cloud-zp12"
       ],
       "id" : "zp12",
-      "installs" : 651,
+      "installs" : 653,
       "isOfficial" : false,
       "kinds" : [
         "drums",
-        "patch",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -95,7 +94,7 @@
         "mutant-cloud-hortator"
       ],
       "id" : "hortator",
-      "installs" : 1334,
+      "installs" : 1336,
       "isOfficial" : false,
       "kinds" : [
         "drums",
@@ -214,7 +213,7 @@
         "mutant-cloud-felucca"
       ],
       "id" : "felucca",
-      "installs" : 8154,
+      "installs" : 8176,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -458,7 +457,7 @@
         "mutant-cloud-ghoulbox"
       ],
       "id" : "ghoulbox",
-      "installs" : 2971,
+      "installs" : 2982,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -658,11 +657,10 @@
         "resource-hub-sloop-floyd-fm"
       ],
       "id" : "sloop",
-      "installs" : 24669,
+      "installs" : 24773,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "platform",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -764,7 +762,7 @@
         "mutant-cloud-clipper"
       ],
       "id" : "clipper",
-      "installs" : 4071,
+      "installs" : 4081,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -852,7 +850,6 @@
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "drums"
       ],
       "licence" : "Open Source (GPL-3.0-or-later)",
@@ -945,8 +942,7 @@
       "installs" : 130,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "platform"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -1013,8 +1009,7 @@
       "installs" : 261,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -1083,11 +1078,10 @@
         "mutant-cloud-sloopdx"
       ],
       "id" : "sloopdx",
-      "installs" : 708,
+      "installs" : 713,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "platform",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -1175,7 +1169,7 @@
         "mutant-cloud-x0x"
       ],
       "id" : "x0x",
-      "installs" : 4807,
+      "installs" : 4813,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -1345,11 +1339,10 @@
         "mutant-cloud-fomni"
       ],
       "id" : "fomni",
-      "installs" : 1265,
+      "installs" : 1268,
       "isOfficial" : false,
       "kinds" : [
-        "chords",
-        "game"
+        "chords"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -1428,7 +1421,7 @@
         "mutant-cloud-choralroot"
       ],
       "id" : "choralroot",
-      "installs" : 3199,
+      "installs" : 3208,
       "isOfficial" : false,
       "kinds" : [
         "chords"
@@ -1590,11 +1583,10 @@
         "mutant-cloud-obervave"
       ],
       "id" : "obervave",
-      "installs" : 5852,
+      "installs" : 5878,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -1673,11 +1665,10 @@
         "mutant-cloud-shineon"
       ],
       "id" : "shineon",
-      "installs" : 356,
+      "installs" : 352,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -1752,6 +1743,7 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-dinghy",
+        "resource-hub-dinghy",
         "mutant-cloud-dinghy",
         "mutant-cloud-dinghy-mammothcheese"
       ],
@@ -1759,9 +1751,10 @@
       "installs" : 28,
       "isOfficial" : false,
       "kinds" : [
-        "dev"
+        "dev",
+        "platform"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
         {
           "label" : "Project site",
@@ -1792,6 +1785,10 @@
           "url" : "https://fm1-editor.com/firmware/#dinghy"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/dinghy"
         },
@@ -1804,7 +1801,7 @@
           "url" : "https://mutant.cloud/#/p/dinghy-mammothcheese"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Dinghy",
       "packageFacts" : {
         "product" : "FM-1_996",
@@ -1911,11 +1908,10 @@
         "mutant-cloud-fimba"
       ],
       "id" : "fimba",
-      "installs" : 619,
+      "installs" : 621,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -1986,11 +1982,10 @@
         "mutant-cloud-jiant"
       ],
       "id" : "jiant",
-      "installs" : 16441,
+      "installs" : 16514,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -2072,7 +2067,7 @@
         "mutant-cloud-chord"
       ],
       "id" : "chord",
-      "installs" : 411,
+      "installs" : 416,
       "isOfficial" : false,
       "kinds" : [
         "chords"
@@ -2152,11 +2147,10 @@
         "mutant-cloud-fumi"
       ],
       "id" : "fumi",
-      "installs" : 488,
+      "installs" : 489,
       "isOfficial" : false,
       "kinds" : [
-        "chords",
-        "game"
+        "chords"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -2306,7 +2300,7 @@
         "mutant-cloud-rainbow"
       ],
       "id" : "rainbow",
-      "installs" : 1562,
+      "installs" : 1564,
       "isOfficial" : false,
       "kinds" : [
         "other",
@@ -2380,12 +2374,11 @@
         "mutant-cloud-amb"
       ],
       "id" : "amb",
-      "installs" : 7253,
+      "installs" : 7277,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "patch"
+        "ambient"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -2472,7 +2465,6 @@
       "isOfficial" : false,
       "kinds" : [
         "other",
-        "patch",
         "chords"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -2559,8 +2551,7 @@
       "installs" : 233,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -2712,8 +2703,7 @@
       "installs" : 116,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -2798,11 +2788,10 @@
         "mutant-cloud-fm106"
       ],
       "id" : "fm106",
-      "installs" : 1322,
+      "installs" : 1326,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -3059,7 +3048,7 @@
         "fm1-editor-op-dream"
       ],
       "id" : "skiff",
-      "installs" : 12222,
+      "installs" : 12275,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -3179,16 +3168,17 @@
       "flashChip" : "old",
       "formerIDs" : [
         "fm1-editor-fart-machine-one",
+        "resource-hub-fart-machine-one",
         "mutant-cloud-fart"
       ],
       "id" : "fart",
-      "installs" : 1839,
+      "installs" : 1847,
       "isOfficial" : false,
       "kinds" : [
         "other",
         "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Project site",
@@ -3215,11 +3205,15 @@
           "url" : "https://fm1-editor.com/firmware/#fart-machine-one"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fart"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Fart Machine One",
       "packageFacts" : {
         "product" : "FM-1_703",
@@ -3250,8 +3244,7 @@
       "installs" : 426,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -3431,7 +3424,7 @@
         "mutant-cloud-pigeon"
       ],
       "id" : "pigeon",
-      "installs" : 55,
+      "installs" : 56,
       "isOfficial" : false,
       "kinds" : [
         "drums",
@@ -3533,8 +3526,7 @@
       "installs" : 557,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -3607,11 +3599,10 @@
         "mutant-cloud-hyp1"
       ],
       "id" : "hyp1",
-      "installs" : 1675,
+      "installs" : 1683,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source",
@@ -3689,12 +3680,11 @@
         "mutant-cloud-tonitor"
       ],
       "id" : "tonitor",
-      "installs" : 2008,
+      "installs" : 2012,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "patch"
+        "ambient"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -3771,7 +3761,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/bocjuhn-eae033f3.w640.webp",
       "id" : "bocjuhn",
-      "installs" : 83,
+      "installs" : 84,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -3837,12 +3827,11 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/aisling-d8c8094e.w640.webp",
       "id" : "aisling",
-      "installs" : 995,
+      "installs" : 1006,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "patch"
+        "ambient"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -3930,7 +3919,7 @@
         "mutant-cloud-demake-synth"
       ],
       "id" : "demake",
-      "installs" : 691,
+      "installs" : 695,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -4009,11 +3998,10 @@
         "mutant-cloud-bigorna"
       ],
       "id" : "bigorna",
-      "installs" : 373,
+      "installs" : 374,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -4161,11 +4149,10 @@
         "mutant-cloud-coralflower"
       ],
       "id" : "coralflower",
-      "installs" : 4872,
+      "installs" : 4901,
       "isOfficial" : false,
       "kinds" : [
-        "chords",
-        "game"
+        "chords"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -4251,8 +4238,7 @@
       "installs" : 92,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -4324,8 +4310,7 @@
       "installs" : 69,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -4403,7 +4388,6 @@
       "isOfficial" : false,
       "kinds" : [
         "tracker",
-        "patch",
         "groove"
       ],
       "licence" : "Open Source",
@@ -4489,7 +4473,6 @@
       "isOfficial" : false,
       "kinds" : [
         "other",
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source",
@@ -4571,7 +4554,6 @@
       "isOfficial" : false,
       "kinds" : [
         "other",
-        "patch",
         "game",
         "synth"
       ],
@@ -4646,11 +4628,10 @@
         "mutant-cloud-gammawave"
       ],
       "id" : "gammawave",
-      "installs" : 143,
+      "installs" : 144,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "synth",
         "ambient"
       ],
@@ -4738,7 +4719,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/tuna-eefb8c1c.w640.webp",
       "id" : "tuna",
-      "installs" : 255,
+      "installs" : 256,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -4812,11 +4793,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/frodhes-23c51997.w640.webp",
       "id" : "frodhes",
-      "installs" : 458,
+      "installs" : 460,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -4889,7 +4869,6 @@
       "isOfficial" : false,
       "kinds" : [
         "drums",
-        "patch",
         "groove",
         "synth"
       ],
@@ -4964,11 +4943,10 @@
         "mutant-cloud-kawa"
       ],
       "id" : "kawa",
-      "installs" : 354,
+      "installs" : 356,
       "isOfficial" : false,
       "kinds" : [
-        "tracker",
-        "platform"
+        "tracker"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -5051,11 +5029,10 @@
         "mutant-cloud-nmsfm"
       ],
       "id" : "nmsfm",
-      "installs" : 134,
+      "installs" : 135,
       "isOfficial" : false,
       "kinds" : [
         "other",
-        "platform",
         "game",
         "groove"
       ],
@@ -5131,7 +5108,6 @@
       "isOfficial" : false,
       "kinds" : [
         "other",
-        "platform",
         "game",
         "groove"
       ],
@@ -5227,12 +5203,11 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/grimm-955ba9ac.w640.webp",
       "id" : "grimm",
-      "installs" : 3879,
+      "installs" : 3896,
       "isOfficial" : false,
       "kinds" : [
         "groove",
         "ambient",
-        "platform",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -5314,7 +5289,6 @@
       "isOfficial" : false,
       "kinds" : [
         "drums",
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -5388,12 +5362,11 @@
         "mutant-cloud-mutable"
       ],
       "id" : "mutable",
-      "installs" : 5282,
+      "installs" : 5308,
       "isOfficial" : false,
       "kinds" : [
         "groove",
         "synth",
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source (GPL-3.0-only combined distribution; original MIT/MPL-2.0 and other component notices retained)",
@@ -5499,11 +5472,10 @@
         "mutant-cloud-fm1gm"
       ],
       "id" : "fm1gm",
-      "installs" : 120,
+      "installs" : 121,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "synth"
       ],
       "licence" : "Open Source",
@@ -5581,7 +5553,6 @@
       "isOfficial" : false,
       "kinds" : [
         "other",
-        "patch",
         "groove",
         "game",
         "synth"
@@ -5657,12 +5628,11 @@
         "mutant-cloud-bunker"
       ],
       "id" : "bunker",
-      "installs" : 200,
+      "installs" : 201,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "platform"
+        "ambient"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -5746,8 +5716,7 @@
       "installs" : 90,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -5823,8 +5792,7 @@
       "installs" : 82,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -6034,7 +6002,7 @@
         "mutant-cloud-fmini"
       ],
       "id" : "fmini",
-      "installs" : 7009,
+      "installs" : 7041,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -6110,7 +6078,7 @@
         "mutant-cloud-dub"
       ],
       "id" : "dub",
-      "installs" : 2372,
+      "installs" : 2384,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -6191,11 +6159,10 @@
         "mutant-cloud-fmel"
       ],
       "id" : "fmel",
-      "installs" : 696,
+      "installs" : 699,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "drums"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -6269,12 +6236,11 @@
         "mutant-cloud-zen"
       ],
       "id" : "zen",
-      "installs" : 1970,
+      "installs" : 1974,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "patch"
+        "ambient"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -6575,12 +6541,11 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/niagara-b80baba3.w640.webp",
       "id" : "niagara",
-      "installs" : 2400,
+      "installs" : 2409,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "patch"
+        "ambient"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -6740,7 +6705,6 @@
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "game"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -6925,7 +6889,6 @@
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -7013,11 +6976,10 @@
         "mutant-cloud-monk"
       ],
       "id" : "monk",
-      "installs" : 733,
+      "installs" : 737,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -7168,8 +7130,7 @@
       "installs" : 75,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -7319,12 +7280,11 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/frasil-5db2cdea.png",
       "id" : "frasil",
-      "installs" : 4119,
+      "installs" : 4139,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "patch"
+        "ambient"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -7406,7 +7366,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/tessera-2dad3d66.w640.webp",
       "id" : "tessera",
-      "installs" : 611,
+      "installs" : 615,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -7499,7 +7459,7 @@
       "flashChip" : "new",
       "hubCard" : "https://thefirmwarehub.com/fw/cards/tessera-midi-de07f24b.w640.webp",
       "id" : "tessera-midi",
-      "installs" : 11,
+      "installs" : 12,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -7623,11 +7583,10 @@
         "mutant-cloud-carnac"
       ],
       "id" : "carnac",
-      "installs" : 155,
+      "installs" : 156,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -7803,7 +7762,6 @@
       "isOfficial" : false,
       "kinds" : [
         "tracker",
-        "patch",
         "synth",
         "groove"
       ],
@@ -7879,11 +7837,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/mono2k-cc67d0ba.png",
       "id" : "mono2k",
-      "installs" : 1230,
+      "installs" : 1235,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -7958,7 +7915,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/caravel-126aaa58.w640.webp",
       "id" : "caravel",
-      "installs" : 281,
+      "installs" : 282,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -8037,8 +7994,7 @@
       "installs" : 10,
       "isOfficial" : false,
       "kinds" : [
-        "other",
-        "patch"
+        "other"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -8263,8 +8219,7 @@
       "installs" : 63,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source (MPL-2.0)",
       "links" : [
@@ -8343,6 +8298,7 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-matryoshka",
+        "resource-hub-matryoshka",
         "mutant-cloud-matryoshka"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/matryoshka-92329bc2.w640.webp",
@@ -8350,9 +8306,10 @@
       "installs" : 5,
       "isOfficial" : false,
       "kinds" : [
-        "synth"
+        "synth",
+        "platform"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source",
       "links" : [
         {
           "label" : "Project site",
@@ -8399,11 +8356,15 @@
           "url" : "https://fm1-editor.com/firmware/#matryoshka"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/matryoshka"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Matryoshka",
       "packageFacts" : {
         "product" : "FM-1_7014400",
@@ -8436,7 +8397,6 @@
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "platform",
         "drums"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -8573,7 +8533,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/arctic-195934ec.w640.webp",
       "id" : "arctic",
-      "installs" : 751,
+      "installs" : 753,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -8656,8 +8616,7 @@
       "installs" : 827,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -8751,8 +8710,7 @@
       "installs" : 29,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (MIT engine core)",
       "links" : [
@@ -8824,8 +8782,7 @@
       "installs" : 11,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -8899,11 +8856,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/perf1-6f971f93.w640.webp",
       "id" : "perf1",
-      "installs" : 1383,
+      "installs" : 1393,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "ambient"
       ],
       "licence" : "GPL-3.0",
@@ -9149,11 +9105,10 @@
         "mutant-cloud-ravel"
       ],
       "id" : "ravel",
-      "installs" : 1162,
+      "installs" : 1158,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -9311,7 +9266,6 @@
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -9393,8 +9347,7 @@
       "installs" : 87,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -9687,7 +9640,7 @@
         "mutant-cloud-spampy"
       ],
       "id" : "spampy",
-      "installs" : 2261,
+      "installs" : 2271,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -9768,7 +9721,7 @@
         "mutant-cloud-spellbox"
       ],
       "id" : "spellbox",
-      "installs" : 49,
+      "installs" : 50,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -9833,8 +9786,8 @@
       "flashChip" : "old",
       "formerIDs" : [
         "fm1-editor-dungeon-tracker",
-        "mutant-cloud-dungeontracker",
-        "resource-hub-dungeon-tracker"
+        "resource-hub-dungeon-tracker",
+        "mutant-cloud-dungeontracker"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dungeontracker-120549dc.png",
       "id" : "dungeontracker",
@@ -9842,6 +9795,7 @@
       "isOfficial" : false,
       "kinds" : [
         "tracker",
+        "game",
         "groove"
       ],
       "licence" : "GPL-3.0",
@@ -9883,11 +9837,19 @@
           "url" : "https://fm1-editor.com/firmware/#dungeon-tracker"
         },
         {
+          "label" : "Project site",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1xgtupf/dungeon_tracker/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/dungeontracker"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Dungeon Tracker",
       "packageFacts" : {
         "product" : "FM-1_915",
@@ -9914,7 +9876,7 @@
         "mutant-cloud-nachtfahrt"
       ],
       "id" : "nachtfahrt",
-      "installs" : 1981,
+      "installs" : 1989,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -10126,15 +10088,17 @@
       "flashChip" : "old",
       "formerIDs" : [
         "fm1-editor-fmdj",
+        "resource-hub-fmdj",
         "mutant-cloud-fmdj"
       ],
       "id" : "fmdj",
       "isOfficial" : false,
       "kinds" : [
         "tracker",
+        "game",
         "groove"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
         {
           "label" : "Project site",
@@ -10165,11 +10129,15 @@
           "url" : "https://fm1-editor.com/firmware/#fmdj"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fmdj"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "FMDj",
       "packageFacts" : {
         "product" : "FM-1_900",
@@ -10198,11 +10166,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/kwasub-7fdc732f.w640.webp",
       "id" : "kwasub",
-      "installs" : 1187,
+      "installs" : 1193,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -10453,7 +10420,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/vesper-a1cfcd2c.w640.webp",
       "id" : "vesper",
-      "installs" : 439,
+      "installs" : 441,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -10522,12 +10489,11 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/penumbra-69265ee6.w640.webp",
       "id" : "penumbra",
-      "installs" : 686,
+      "installs" : 687,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "ambient",
-        "patch"
+        "ambient"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -10675,7 +10641,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/xmod-a7737b2e.w640.webp",
       "id" : "xmod",
-      "installs" : 40,
+      "installs" : 41,
       "isOfficial" : false,
       "kinds" : [
         "tracker"
@@ -10991,11 +10957,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/karma-e3d6ab57.w640.webp",
       "id" : "karma",
-      "installs" : 1107,
+      "installs" : 1111,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -11151,15 +11116,17 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-fm1-dock",
+        "resource-hub-fm1-dock",
         "mutant-cloud-fm1-dock"
       ],
       "id" : "fm1dock",
-      "installs" : 1218,
+      "installs" : 1222,
       "isOfficial" : false,
       "kinds" : [
-        "synth"
+        "synth",
+        "platform"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Project site",
@@ -11190,11 +11157,23 @@
           "url" : "https://fm1-editor.com/firmware/#fm1-dock"
         },
         {
+          "label" : "Releases",
+          "url" : "https://github.com/joakimeriksson/fm1-dock/releases"
+        },
+        {
+          "label" : "Reddit Announcement (v1.0)",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1y6nst5/fm1dock_10_30_synths_8_effects_one_page_mvave_fm1/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fm1-dock"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "fm1-dock",
       "packageFacts" : {
         "product" : "FM-1_921",
@@ -11373,7 +11352,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dark1-ec1b22dd.w640.webp",
       "id" : "dark1",
-      "installs" : 1001,
+      "installs" : 1007,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -11443,7 +11422,6 @@
       "isOfficial" : false,
       "kinds" : [
         "tracker",
-        "patch",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -11715,11 +11693,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/amenity-ee0f1f83.w640.webp",
       "id" : "amenity",
-      "installs" : 293,
+      "installs" : 296,
       "isOfficial" : false,
       "kinds" : [
         "drums",
-        "patch",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0 with FM1 SDK linking exception)",
@@ -11948,7 +11925,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/blop-f13ef1ff.w640.webp",
       "id" : "blop",
-      "installs" : 394,
+      "installs" : 398,
       "isOfficial" : false,
       "kinds" : [
         "chords"
@@ -12087,8 +12064,7 @@
       "installs" : 32,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -12225,11 +12201,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/choppah-c05be473.w640.webp",
       "id" : "choppah",
-      "installs" : 2093,
+      "installs" : 2106,
       "isOfficial" : false,
       "kinds" : [
         "drums",
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source (MPL-2.0)",
@@ -12422,11 +12397,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/b3organ-71b884ee.w640.webp",
       "id" : "b3organ",
-      "installs" : 129,
+      "installs" : 130,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -12589,7 +12563,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/elixir-be282a31.w640.webp",
       "id" : "elixir",
-      "installs" : 413,
+      "installs" : 414,
       "isOfficial" : false,
       "kinds" : [
         "drums",
@@ -12682,11 +12656,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dx747-5e499d7b.w640.webp",
       "id" : "dx747",
-      "installs" : 90,
+      "installs" : 92,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -12779,7 +12752,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/atlatl-9aa2a5a0.w640.webp",
       "id" : "atlatl",
-      "installs" : 274,
+      "installs" : 277,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -12927,7 +12900,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/artihive-df1ba774.w640.webp",
       "id" : "artihive",
-      "installs" : 275,
+      "installs" : 278,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -13220,7 +13193,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/atek303-743d0852.w640.webp",
       "id" : "atek303",
-      "installs" : 999,
+      "installs" : 1001,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -13453,8 +13426,7 @@
       "installs" : 66,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -13523,6 +13495,7 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-patchwerk",
+        "resource-hub-patchwerk",
         "mutant-cloud-patchwerk"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/patchwerk-538c3edc.w640.webp",
@@ -13531,6 +13504,7 @@
       "isOfficial" : false,
       "kinds" : [
         "synth",
+        "platform",
         "drums"
       ],
       "licence" : "GPL-3.0",
@@ -13560,6 +13534,10 @@
           "url" : "https://fm1-editor.com/firmware/#patchwerk"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "Cheatsheet",
           "url" : "https://mattkuebrich.com/patchwerk/cheatsheet.html"
         },
@@ -13568,7 +13546,7 @@
           "url" : "https://mutant.cloud/#/p/patchwerk"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Patchwerk",
       "packageFacts" : {
         "product" : "FM-1_60600",
@@ -13592,17 +13570,18 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-remotefm1",
-        "mutant-cloud-remotefm1",
-        "resource-hub-remotefm1"
+        "resource-hub-remotefm1",
+        "mutant-cloud-remotefm1"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/remotefm1-3d113ed6.w640.webp",
       "id" : "remotefm1",
       "installs" : 36,
       "isOfficial" : false,
       "kinds" : [
-        "synth"
+        "synth",
+        "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source",
       "links" : [
         {
           "label" : "Project site",
@@ -13641,11 +13620,15 @@
           "url" : "https://fm1-editor.com/firmware/#remotefm1"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/remotefm1"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "RemoteFM1",
       "packageFacts" : {
         "product" : "FM-1_72000401",
@@ -13852,7 +13835,6 @@
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -13933,11 +13915,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/echofield-27867774.w640.webp",
       "id" : "echofield",
-      "installs" : 607,
+      "installs" : 609,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (MIT; factory sounds CC0; built on `fm1-base` and `felucca-bsp` MPL-2.0)",
       "links" : [
@@ -14308,7 +14289,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/jamtrack-eaf7fbef.w640.webp",
       "id" : "jamtrack",
-      "installs" : 590,
+      "installs" : 599,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -14590,8 +14571,7 @@
       "installs" : 300,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -14746,7 +14726,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/sloopdub-c980df2a.w640.webp",
       "id" : "sloopdub",
-      "installs" : 554,
+      "installs" : 558,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -14896,11 +14876,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/satie1-9c0c4556.w640.webp",
       "id" : "satie1",
-      "installs" : 462,
+      "installs" : 463,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -14972,7 +14951,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/guru600-2dd148b9.w640.webp",
       "id" : "guru600",
-      "installs" : 814,
+      "installs" : 815,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -15145,6 +15124,7 @@
       "flashChip" : "old",
       "formerIDs" : [
         "fm1-editor-trumpagotchi",
+        "resource-hub-trumpagotchi",
         "mutant-cloud-trumpagotchi"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/trumpagotchi-6a16409b.w640.webp",
@@ -15155,7 +15135,7 @@
         "other",
         "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Project site",
@@ -15182,11 +15162,19 @@
           "url" : "https://fm1-editor.com/firmware/#trumpagotchi"
         },
         {
+          "label" : "Releases",
+          "url" : "https://github.com/adamcharleswilsonmusic-code/Trumpagotchi/releases"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/trumpagotchi"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Trumpagotchi",
       "packageFacts" : {
         "product" : "FM-1_878670101",
@@ -15301,8 +15289,7 @@
       "installs" : 50,
       "isOfficial" : false,
       "kinds" : [
-        "chords",
-        "patch"
+        "chords"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -15375,8 +15362,7 @@
       "installs" : 16,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -15758,8 +15744,7 @@
       "installs" : 18,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -16130,7 +16115,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/manifold-f1b971e9.w640.webp",
       "id" : "manifold",
-      "installs" : 128,
+      "installs" : 132,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -16202,7 +16187,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/loafbreaker-02fdfb29.w640.webp",
       "id" : "loafbreaker",
-      "installs" : 1734,
+      "installs" : 1743,
       "isOfficial" : false,
       "kinds" : [
         "drums",
@@ -16279,16 +16264,17 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-midi-mania",
-        "mutant-cloud-fm-1-midi-mania",
-        "resource-hub-fm-1-midi-mania"
+        "resource-hub-fm-1-midi-mania",
+        "mutant-cloud-fm-1-midi-mania"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fm1midimania-a246f837.w640.webp",
       "id" : "fm1midimania",
       "isOfficial" : false,
       "kinds" : [
-        "other"
+        "other",
+        "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "GPL-3.0-only; bundled parts keep their own (Felucca-Engines MIT, felucca-bsp MPL-2.0, msfa Apache-2.0, DaisySP/Rings MIT)",
       "links" : [
         {
           "label" : "Project site",
@@ -16319,11 +16305,19 @@
           "url" : "https://fm1-editor.com/firmware/#midi-mania"
         },
         {
+          "label" : "Landing Page",
+          "url" : "https://shan-sherif.github.io/fm-1-midi-mania/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fm-1-midi-mania"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "FM-1 Midi-Mania",
       "packageFacts" : {
         "product" : "FM-1_137094",
@@ -16431,7 +16425,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/hadal1-fd397cb5.w640.webp",
       "id" : "hadal1",
-      "installs" : 639,
+      "installs" : 644,
       "isOfficial" : false,
       "kinds" : [
         "other",
@@ -16502,13 +16496,15 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-agent-deck",
+        "resource-hub-agent-deck",
         "mutant-cloud-agent-deck"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/agtdeck-d36e82f3.w640.webp",
       "id" : "agtdeck",
       "isOfficial" : false,
       "kinds" : [
-        "other"
+        "other",
+        "game"
       ],
       "links" : [
         {
@@ -16548,11 +16544,15 @@
           "url" : "https://fm1-editor.com/firmware/#agent-deck"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/agent-deck"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "AGTDECK",
       "packageFacts" : {
         "product" : "FM-1_24356",
@@ -16792,8 +16792,7 @@
       "id" : "lrry",
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -16960,8 +16959,7 @@
       "installs" : 69,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "MPL-2.0",
       "links" : [
@@ -17635,11 +17633,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/mvsynth2-10b602b9.w640.webp",
       "id" : "mvsynth2",
-      "installs" : 233,
+      "installs" : 237,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -17720,7 +17717,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/trapstationos-f392b66e.w640.webp",
       "id" : "trapstationos",
-      "installs" : 31,
+      "installs" : 32,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -17868,8 +17865,7 @@
       "installs" : 116,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only with the FM1 SDK linking exception)",
       "links" : [
@@ -18177,16 +18173,17 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-fmlarynx",
-        "mutant-cloud-fmlarynx",
-        "resource-hub-fmlarynx"
+        "resource-hub-fmlarynx",
+        "mutant-cloud-fmlarynx"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fmlarynx-4f8d8d31.w640.webp",
       "id" : "fmlarynx",
       "isOfficial" : false,
       "kinds" : [
-        "synth"
+        "synth",
+        "platform"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Project site",
@@ -18221,11 +18218,15 @@
           "url" : "https://fm1-editor.com/firmware/#fmlarynx"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fmlarynx"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "FMLarynx",
       "packageFacts" : {
         "product" : "FM-1_984000402",
@@ -18458,11 +18459,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fm1chimeravocal-d7154e51.w640.webp",
       "id" : "fm1chimeravocal",
-      "installs" : 467,
+      "installs" : 472,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (MIT vocal core by Jameson Hodge; MPL-2.0 platform code)",
       "links" : [
@@ -18621,11 +18621,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dabke-282d5b86.w640.webp",
       "id" : "dabke",
-      "installs" : 208,
+      "installs" : 209,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -18710,8 +18709,7 @@
       "installs" : 2,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -18787,11 +18785,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/evilgenius-90c10fb2.w640.webp",
       "id" : "evilgenius",
-      "installs" : 68,
+      "installs" : 69,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -18959,7 +18956,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/bluesbox-c78b4665.w640.webp",
       "id" : "bluesbox",
-      "installs" : 131,
+      "installs" : 132,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -19412,11 +19409,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/vnl1-5352757f.w640.webp",
       "id" : "vnl1",
-      "installs" : 118,
+      "installs" : 119,
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -19498,7 +19494,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/moss1-363762c6.w640.webp",
       "id" : "moss1",
-      "installs" : 153,
+      "installs" : 155,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -19706,7 +19702,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/ambpond-4de912cb.w640.webp",
       "id" : "ambpond",
-      "installs" : 146,
+      "installs" : 147,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -19779,8 +19775,7 @@
       "id" : "morse",
       "isOfficial" : false,
       "kinds" : [
-        "other",
-        "patch"
+        "other"
       ],
       "licence" : "Open Source (GPL-3.0-or-later)",
       "links" : [
@@ -19940,7 +19935,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/andromeda-71742d9e.w640.webp",
       "id" : "andromeda",
-      "installs" : 309,
+      "installs" : 307,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -20094,7 +20089,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fm1tonic-6740ff0c.w640.webp",
       "id" : "fm1tonic",
-      "installs" : 81,
+      "installs" : 77,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -20311,8 +20306,7 @@
       "installs" : 13,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -20467,7 +20461,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/zenith1-006818ba.w640.webp",
       "id" : "zenith1",
-      "installs" : 261,
+      "installs" : 263,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -20605,11 +20599,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/h1-7cfb63d9.w640.webp",
       "id" : "h1",
-      "installs" : 3271,
+      "installs" : 3307,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (MIT)",
       "links" : [
@@ -20997,7 +20990,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dfdacidengine-3d7326b6.w640.webp",
       "id" : "dfdacidengine",
-      "installs" : 183,
+      "installs" : 185,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -21075,7 +21068,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/neon-35951a1b.w640.webp",
       "id" : "neon",
-      "installs" : 277,
+      "installs" : 278,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -21143,8 +21136,7 @@
       "installs" : 49,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -21297,8 +21289,7 @@
       "installs" : 134,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -21454,7 +21445,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/castletunia-518313fc.w640.webp",
       "id" : "castletunia",
-      "installs" : 129,
+      "installs" : 131,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -21666,6 +21657,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/burgerstudiofm1-1feaaf85.w640.webp",
       "id" : "burgerstudiofm1",
+      "installs" : 1,
       "isOfficial" : false,
       "kinds" : [
         "drums"
@@ -21735,7 +21727,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fm1800-e54db7fc.w640.webp",
       "id" : "fm1800",
-      "installs" : 131,
+      "installs" : 132,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -21799,7 +21791,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/viber-931d1367.w640.webp",
       "id" : "viber",
-      "installs" : 34,
+      "installs" : 35,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -22028,7 +22020,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/chordrun-2fcb3eff.w640.webp",
       "id" : "chordrun",
-      "installs" : 34,
+      "installs" : 30,
       "isOfficial" : false,
       "kinds" : [
         "chords"
@@ -22100,8 +22092,7 @@
       "installs" : 9,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -22449,8 +22440,7 @@
       "id" : "shifl",
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -22734,11 +22724,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/offworld-ed8c46d1.w640.webp",
       "id" : "offworld",
-      "installs" : 869,
+      "installs" : 880,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -22819,7 +22808,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/rhinotiger-aa0e23ab.w640.webp",
       "id" : "rhinotiger",
-      "installs" : 280,
+      "installs" : 283,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -22898,7 +22887,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/abyss-9e67853e.w640.webp",
       "id" : "abyss",
-      "installs" : 217,
+      "installs" : 219,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -22966,7 +22955,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/strangersynth-8a656a7d.w640.webp",
       "id" : "strangersynth",
-      "installs" : 463,
+      "installs" : 470,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -23536,7 +23525,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/a22-2ac916fa.w640.webp",
       "id" : "a22",
-      "installs" : 101,
+      "installs" : 102,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -23694,8 +23683,7 @@
       "installs" : 60,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -24237,7 +24225,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/pvox-3aacd3df.w640.webp",
       "id" : "pvox",
-      "installs" : 115,
+      "installs" : 118,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -24309,7 +24297,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/boopbox-41a49b8b.w640.webp",
       "id" : "boopbox",
-      "installs" : 80,
+      "installs" : 81,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -24395,8 +24383,7 @@
       "installs" : 7,
       "isOfficial" : false,
       "kinds" : [
-        "tracker",
-        "patch"
+        "tracker"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -24572,11 +24559,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/ravefm2-6334787a.w640.webp",
       "id" : "ravefm2",
-      "installs" : 166,
+      "installs" : 168,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -24949,7 +24935,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/rand-8025995f.w640.webp",
       "id" : "rand",
-      "installs" : 82,
+      "installs" : 83,
       "isOfficial" : false,
       "kinds" : [
         "drums"
@@ -25172,7 +25158,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/afterimages-8f230428.w640.webp",
       "id" : "afterimages",
-      "installs" : 269,
+      "installs" : 273,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -25254,7 +25240,6 @@
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "groove"
       ],
       "licence" : "GPL-3.0-only",
@@ -25328,8 +25313,7 @@
       "installs" : 126,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -25868,7 +25852,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/aurora-f23d331f.w640.webp",
       "id" : "aurora",
-      "installs" : 346,
+      "installs" : 347,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -26086,7 +26070,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/cozyfm1games-648e66d5.w640.webp",
       "id" : "cozyfm1games",
-      "installs" : 62,
+      "installs" : 63,
       "isOfficial" : false,
       "kinds" : [
         "other",
@@ -26216,7 +26200,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/gargoyle-c6cafdc4.w640.webp",
       "id" : "gargoyle",
-      "installs" : 67,
+      "installs" : 68,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -26284,7 +26268,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fm1gtamultiplayer-085e3daa.w640.webp",
       "id" : "fm1gtamultiplayer",
-      "installs" : 15,
+      "installs" : 16,
       "isOfficial" : false,
       "kinds" : [
         "other",
@@ -26489,7 +26473,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/nyma-83b77f49.w640.webp",
       "id" : "nyma",
-      "installs" : 354,
+      "installs" : 362,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -26566,8 +26550,7 @@
       "installs" : 6,
       "isOfficial" : false,
       "kinds" : [
-        "other",
-        "patch"
+        "other"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -26868,7 +26851,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fadedsignal-944cadbc.w640.webp",
       "id" : "fadedsignal",
-      "installs" : 307,
+      "installs" : 313,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -27074,7 +27057,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/monodrone-87456112.png",
       "id" : "monodrone",
-      "installs" : 444,
+      "installs" : 450,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -27220,7 +27203,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/somewhereelse-1412c83e.w640.webp",
       "id" : "somewhereelse",
-      "installs" : 52,
+      "installs" : 53,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -27656,7 +27639,6 @@
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "groove"
       ],
       "licence" : "Open Source",
@@ -27869,7 +27851,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fm1dark-cb9011e4.w640.webp",
       "id" : "fm1dark",
-      "installs" : 145,
+      "installs" : 147,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -28004,7 +27986,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/pulsar-b2b03c65.w640.webp",
       "id" : "pulsar",
-      "installs" : 106,
+      "installs" : 108,
       "isOfficial" : false,
       "kinds" : [
         "drums"
@@ -28474,7 +28456,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/cumbia-f76e613d.w640.webp",
       "id" : "cumbia",
-      "installs" : 141,
+      "installs" : 143,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -28677,8 +28659,7 @@
       "id" : "infekt",
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0 with platform library permission)",
       "links" : [
@@ -28857,8 +28838,7 @@
       "installs" : 1,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -29142,7 +29122,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dubplate-43e65710.w640.webp",
       "id" : "dubplate",
-      "installs" : 202,
+      "installs" : 203,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -29278,7 +29258,6 @@
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "groove",
         "drums",
         "chords",
@@ -29371,7 +29350,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/lofm1-18db8c47.w640.webp",
       "id" : "lofm1",
-      "installs" : 28,
+      "installs" : 29,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -29796,11 +29775,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/wavegraphfm1-838039f2.w640.webp",
       "id" : "wavegraphfm1",
-      "installs" : 4,
+      "installs" : 5,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source (Rust)",
       "links" : [
@@ -29959,7 +29937,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/roosterbb1-36aceaf8.w640.webp",
       "id" : "roosterbb1",
-      "installs" : 8,
+      "installs" : 9,
       "isOfficial" : false,
       "kinds" : [
         "drums",
@@ -30102,7 +30080,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fiendbox-82e2b76c.w640.webp",
       "id" : "fiendbox",
-      "installs" : 31,
+      "installs" : 32,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -30194,7 +30172,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/hv30390saciddreambox-364120e2.png",
       "id" : "hv30390saciddreambox",
-      "installs" : 183,
+      "installs" : 185,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -30323,16 +30301,19 @@
       "flashChip" : "new",
       "formerIDs" : [
         "fm1-editor-optimist",
+        "resource-hub-optimist",
         "mutant-cloud-optimist"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/optimist-77db1952.w640.webp",
       "id" : "optimist",
+      "installs" : 1,
       "isOfficial" : false,
       "kinds" : [
         "groove",
+        "platform",
         "synth"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
         {
           "label" : "Project site",
@@ -30363,6 +30344,10 @@
           "url" : "https://fm1-editor.com/firmware/#optimist"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "Install",
           "url" : "https://w0ts.github.io/optimist/webapp/editor/#install"
         },
@@ -30383,7 +30368,7 @@
           "url" : "https://mutant.cloud/#/p/optimist"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Optimist",
       "packageFacts" : {
         "product" : "FM-1_709000602",
@@ -30415,7 +30400,6 @@
       "isOfficial" : false,
       "kinds" : [
         "groove",
-        "patch",
         "synth",
         "drums"
       ],
@@ -30573,8 +30557,7 @@
       "id" : "fmlab",
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -30639,15 +30622,17 @@
       "flashChip" : "old",
       "formerIDs" : [
         "fm1-editor-modular-1",
+        "resource-hub-modular-1",
         "mutant-cloud-modular-1"
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/modular1-fe462591.png",
       "id" : "modular1",
       "isOfficial" : false,
       "kinds" : [
-        "synth"
+        "synth",
+        "platform"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Project site",
@@ -30678,11 +30663,15 @@
           "url" : "https://fm1-editor.com/firmware/#modular-1"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/modular-1"
         }
       ],
-      "listing" : 11,
+      "listing" : 15,
       "name" : "Modular-1",
       "packageFacts" : {
         "product" : "FM-1_800",
@@ -30778,7 +30767,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/playloopfm-b6701813.w640.webp",
       "id" : "playloopfm",
-      "installs" : 281,
+      "installs" : 285,
       "isOfficial" : false,
       "kinds" : [
         "drums",
@@ -30995,7 +30984,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/davidschoirs-25b682f4.w640.webp",
       "id" : "davidschoirs",
-      "installs" : 65,
+      "installs" : 67,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -31063,7 +31052,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/bigscreensfx-a8e3edb7.w640.webp",
       "id" : "bigscreensfx",
-      "installs" : 13,
+      "installs" : 14,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -31126,8 +31115,7 @@
       "id" : "perilcrosser",
       "isOfficial" : false,
       "kinds" : [
-        "other",
-        "patch"
+        "other"
       ],
       "licence" : "MPL-2.0",
       "links" : [
@@ -31362,7 +31350,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/rickwright-7fb9b710.w640.webp",
       "id" : "rickwright",
-      "installs" : 153,
+      "installs" : 155,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -31912,7 +31900,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/bigscreenbirdsoftheworld-7edd6aad.w640.webp",
       "id" : "bigscreenbirdsoftheworld",
-      "installs" : 67,
+      "installs" : 64,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -32135,7 +32123,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/affine-07752e13.png",
       "id" : "affine",
-      "installs" : 69,
+      "installs" : 76,
       "isOfficial" : false,
       "kinds" : [
         "drums"
@@ -32204,7 +32192,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/bbbob-15825af8.w640.webp",
       "id" : "bbbob",
-      "installs" : 28,
+      "installs" : 29,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -32669,7 +32657,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/drne-2dc7019b.w640.webp",
       "id" : "drne",
-      "installs" : 92,
+      "installs" : 88,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -32737,7 +32725,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/beatboxed-7536ebfb.w640.webp",
       "id" : "beatboxed",
-      "installs" : 91,
+      "installs" : 92,
       "isOfficial" : false,
       "kinds" : [
         "other",
@@ -32806,7 +32794,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/sillon-ed0c7916.w640.webp",
       "id" : "sillon",
-      "installs" : 33,
+      "installs" : 34,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -33014,8 +33002,7 @@
       "installs" : 3,
       "isOfficial" : false,
       "kinds" : [
-        "chords",
-        "patch"
+        "chords"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -33229,7 +33216,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/amperbeats-d2e9094f.png",
       "id" : "amperbeats",
-      "installs" : 16,
+      "installs" : 17,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -33304,11 +33291,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fmpc3000-5a3d6093.w640.webp",
       "id" : "fmpc3000",
-      "installs" : 37,
+      "installs" : 39,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -33672,7 +33658,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/bap1-8e3b5ba1.png",
       "id" : "bap1",
-      "installs" : 20,
+      "installs" : 22,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -33956,7 +33942,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/radiotodrone-aae06c97.w640.webp",
       "id" : "radiotodrone",
-      "installs" : 479,
+      "installs" : 506,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -34184,7 +34170,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/poly5-731c876e.w640.webp",
       "id" : "poly5",
-      "installs" : 27,
+      "installs" : 28,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -34399,7 +34385,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/estela-49c6f21c.w640.webp",
       "id" : "estela",
-      "installs" : 79,
+      "installs" : 80,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -34807,7 +34793,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/verbalizer-af67fd75.png",
       "id" : "verbalizer",
-      "installs" : 19,
+      "installs" : 20,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -35075,6 +35061,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/harmodin-08eb4ef8.w640.webp",
       "id" : "harmodin",
+      "installs" : 1,
       "isOfficial" : false,
       "kinds" : [
         "chords"
@@ -35138,7 +35125,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/driftstate-cf3c09ec.w640.webp",
       "id" : "driftstate",
-      "installs" : 52,
+      "installs" : 55,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -35339,8 +35326,7 @@
       "installs" : 33,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -35635,7 +35621,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/vcsfm1-f3136a94.w640.webp",
       "id" : "vcsfm1",
-      "installs" : 188,
+      "installs" : 189,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -35840,7 +35826,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/walzwerk-38e1216e.w640.webp",
       "id" : "walzwerk",
-      "installs" : 90,
+      "installs" : 93,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -35992,8 +35978,7 @@
       "installs" : 7,
       "isOfficial" : false,
       "kinds" : [
-        "other",
-        "patch"
+        "other"
       ],
       "licence" : "Open Source (MPL-2.0)",
       "links" : [
@@ -36229,8 +36214,7 @@
       "id" : "67",
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -36551,8 +36535,7 @@
       "installs" : 17,
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only with FM1 SDK linking exception)",
       "links" : [
@@ -36626,7 +36609,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/aspenbreeze-dbdefec3.w640.webp",
       "id" : "aspenbreeze",
-      "installs" : 50,
+      "installs" : 51,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -36772,7 +36755,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/bigscreendeeplight-95425de2.w640.webp",
       "id" : "bigscreendeeplight",
-      "installs" : 3,
+      "installs" : 4,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -37045,7 +37028,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/sizhu-219a33a0.w640.webp",
       "id" : "sizhu",
-      "installs" : 41,
+      "installs" : 43,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -37141,8 +37124,7 @@
       "installs" : 7,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -37215,7 +37197,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/clmnt-0f5c835b.w640.webp",
       "id" : "clmnt",
-      "installs" : 45,
+      "installs" : 46,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -37526,7 +37508,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/lucidtape-75e7edb5.w640.webp",
       "id" : "lucidtape",
-      "installs" : 61,
+      "installs" : 65,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -37592,7 +37574,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/toddlerjams-a3502be6.w640.webp",
       "id" : "toddlerjams",
-      "installs" : 5,
+      "installs" : 6,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -37659,7 +37641,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fmini1pro-4788092c.w640.webp",
       "id" : "fmini1pro",
-      "installs" : 74,
+      "installs" : 76,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -37749,7 +37731,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/memcard-47605083.w640.webp",
       "id" : "memcard",
-      "installs" : 105,
+      "installs" : 119,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -37823,7 +37805,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/phreak-0a54d6eb.w640.webp",
       "id" : "phreak",
-      "installs" : 7,
+      "installs" : 8,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -37914,7 +37896,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/electrosix-be3090b6.w640.webp",
       "id" : "electrosix",
-      "installs" : 12,
+      "installs" : 16,
       "isOfficial" : false,
       "kinds" : [
         "drums",
@@ -37975,7 +37957,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/hakke-86878eb7.w640.webp",
       "id" : "hakke",
-      "installs" : 40,
+      "installs" : 44,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -38116,7 +38098,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/fmarcave-052b420f.w640.webp",
       "id" : "fmarcave",
-      "installs" : 4,
+      "installs" : 10,
       "isOfficial" : false,
       "kinds" : [
         "other"
@@ -38448,7 +38430,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/ether-b0d2fdba.w640.webp",
       "id" : "ether",
-      "installs" : 38,
+      "installs" : 39,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -38520,7 +38502,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/camelgroove-2e0b258c.w640.webp",
       "id" : "camelgroove",
-      "installs" : 36,
+      "installs" : 37,
       "isOfficial" : false,
       "kinds" : [
         "groove",
@@ -38685,7 +38667,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/rave93-07f462aa.w640.webp",
       "id" : "rave93",
-      "installs" : 39,
+      "installs" : 43,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -38960,7 +38942,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/granular1-dc5ba154.w640.webp",
       "id" : "granular1",
-      "installs" : 37,
+      "installs" : 40,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -39097,7 +39079,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dco2-eae31025.w640.webp",
       "id" : "dco2",
-      "installs" : 14,
+      "installs" : 16,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -39335,7 +39317,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/ta1wan-788153ec.w640.webp",
       "id" : "ta1wan",
-      "installs" : 8,
+      "installs" : 9,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -39545,7 +39527,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/aftabthesun-2d2b2962.w640.webp",
       "id" : "aftabthesun",
-      "installs" : 6,
+      "installs" : 7,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -39703,7 +39685,6 @@
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source",
@@ -39781,7 +39762,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/hexagon78-4dee1a1f.w640.webp",
       "id" : "hexagon78",
-      "installs" : 25,
+      "installs" : 27,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -39909,7 +39890,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/submerged-62fe8ce6.w640.webp",
       "id" : "submerged",
-      "installs" : 25,
+      "installs" : 26,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -40043,7 +40024,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/dimma-e6fa222a.w640.webp",
       "id" : "dimma",
-      "installs" : 6,
+      "installs" : 8,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -40194,7 +40175,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/sunsetdriver-45c8bae8.w640.webp",
       "id" : "sunsetdriver",
-      "installs" : 5,
+      "installs" : 7,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -40416,8 +40397,7 @@
       "id" : "elements",
       "isOfficial" : false,
       "kinds" : [
-        "groove",
-        "patch"
+        "groove"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -40567,7 +40547,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/nullchannel-6cab4276.w640.webp",
       "id" : "nullchannel",
-      "installs" : 13,
+      "installs" : 15,
       "isOfficial" : false,
       "kinds" : [
         "synth",
@@ -40706,7 +40686,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/ess1-00b94f99.w640.webp",
       "id" : "ess1",
-      "installs" : 5,
+      "installs" : 7,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -40766,6 +40746,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/rock1-4a12db05.w640.webp",
       "id" : "rock1",
+      "installs" : 1,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -40830,10 +40811,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/oxide-872821c5.w640.webp",
       "id" : "oxide",
+      "installs" : 2,
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -40904,6 +40885,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/empty32-2be6d807.w640.webp",
       "id" : "empty32",
+      "installs" : 6,
       "isOfficial" : false,
       "kinds" : [
         "synth"
@@ -40968,11 +40950,10 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/mellodron-935dd644.w640.webp",
       "id" : "mellodron",
-      "installs" : 7,
+      "installs" : 9,
       "isOfficial" : false,
       "kinds" : [
         "synth",
-        "patch",
         "drums",
         "ambient"
       ],
@@ -41106,6 +41087,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/tranquilitybass-edcc5919.w640.webp",
       "id" : "tranquilitybass",
+      "installs" : 1,
       "isOfficial" : false,
       "kinds" : [
         "groove"
@@ -41171,6 +41153,7 @@
       ],
       "hubCard" : "https://thefirmwarehub.com/fw/cards/deaf-31857545.w640.webp",
       "id" : "deaf",
+      "installs" : 2,
       "isOfficial" : false,
       "kinds" : [
         "chords"
@@ -41236,6 +41219,7 @@
       "flashChip" : "new",
       "hubCard" : "https://thefirmwarehub.com/fw/cards/pocket-326e15c7.w640.webp",
       "id" : "pocket",
+      "installs" : 2,
       "isOfficial" : false,
       "kinds" : [
         "drums"
@@ -41286,7 +41270,6 @@
       "id" : "fm1-editor-official-open",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove",
         "synth",
         "drums"
@@ -41384,7 +41367,6 @@
       "id" : "fm1-editor-baud-girl",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Closed Source",
@@ -41643,7 +41625,6 @@
       "id" : "fm1-editor-amb-1-evolved",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -41895,7 +41876,6 @@
       "id" : "fm1-editor-arphony",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source (GPL-3.0-only with the FM1 SDK linking exception)",
@@ -42238,7 +42218,6 @@
       "id" : "fm1-editor-bop-1",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "game",
         "synth"
       ],
@@ -42438,7 +42417,6 @@
       "id" : "fm1-editor-cardbox",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove"
       ],
       "licence" : "Open Source",
@@ -42778,7 +42756,6 @@
       "id" : "fm1-editor-cosmos",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth",
         "ambient"
       ],
@@ -43046,7 +43023,6 @@
       "id" : "fm1-editor-cyma-1",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (MPL-2.0)",
@@ -43111,7 +43087,6 @@
       "id" : "fm1-editor-dirge",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth",
         "groove"
       ],
@@ -43169,6 +43144,7 @@
       "beta" : false,
       "date" : "2026-10-13",
       "formerIDs" : [
+        "resource-hub-doom-e1m1",
         "mutant-cloud-doom-e1m1"
       ],
       "id" : "fm1-editor-doom-e1m1",
@@ -43176,7 +43152,7 @@
       "kinds" : [
         "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-2.0)",
       "links" : [
         {
           "label" : "Install",
@@ -43191,11 +43167,15 @@
           "url" : "https://fm1-editor.com/firmware/#doom-e1m1"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/doom-e1m1"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "Doom (E1M1)",
       "stars" : 5,
       "what" : "Doom as the FM1's firmware, separate from FM-1 Doom. It has been installed and played on one FM1, replaces the synth firmware, and installs from its own browser page, which fetches the shareware game data into your browser."
@@ -43253,15 +43233,15 @@
       "beta" : false,
       "date" : "2026-10-22",
       "formerIDs" : [
-        "mutant-cloud-doom-fm1-smk",
-        "resource-hub-doom-fm-1-smk"
+        "resource-hub-doom-fm-1-smk",
+        "mutant-cloud-doom-fm1-smk"
       ],
       "id" : "fm1-editor-doom-fm1-smk",
       "isOfficial" : false,
       "kinds" : [
         "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-2.0)",
       "links" : [
         {
           "label" : "Install",
@@ -43280,11 +43260,15 @@
           "url" : "https://fm1-editor.com/firmware/#doom-fm1-smk"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/doom-fm1-smk"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "Doom FM-1 / SMK",
       "stars" : 3,
       "what" : "A Doom-engine port for the FM-1 and the SMK-37 Pro and Elite, with the nine original maps and three weapons. Its page builds the right firmware for your model and installs it over USB from a browser, and can play it there first. It replaces the synth application, and its page says to back up your projects first. Release 26 for the FM-1 moves the controls to the GameDude layout; the SMK-37 build stays on release 24."
@@ -43832,7 +43816,6 @@
       "id" : "fm1-editor-finton",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove",
         "ambient"
       ],
@@ -44135,14 +44118,15 @@
       "beta" : true,
       "date" : "2026-11-07",
       "formerIDs" : [
+        "resource-hub-fm1-radio",
         "mutant-cloud-fm1-radio"
       ],
       "id" : "fm1-editor-fm1-radio",
       "isOfficial" : false,
       "kinds" : [
-
+        "game"
       ],
-      "licence" : "MPL-2.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Install",
@@ -44165,11 +44149,19 @@
           "url" : "https://fm1-editor.com/firmware/#fm1-radio"
         },
         {
+          "label" : "Reddit Announcement",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1xee57d/fm1_radio_wifi_internet_radio_with_live_fx_and/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fm1-radio"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "fm1-radio",
       "packageFacts" : {
         "product" : "FM-1_13010301",
@@ -44302,7 +44294,6 @@
       "id" : "fm1-editor-fmer",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth",
         "groove"
       ],
@@ -44354,6 +44345,7 @@
       "beta" : false,
       "date" : "2026-10-07",
       "formerIDs" : [
+        "resource-hub-fm-1-doom",
         "mutant-cloud-fm1-doom-2",
         "mutant-cloud-fm1-doom"
       ],
@@ -44362,7 +44354,7 @@
       "kinds" : [
         "game"
       ],
-      "licence" : "GPL-2.0",
+      "licence" : "Open Source (GPL-2.0-or-later / GPL-3.0; FreeDM game data under BSD-3-Clause)",
       "links" : [
         {
           "label" : "Install",
@@ -44377,6 +44369,14 @@
           "url" : "https://fm1-editor.com/firmware/#fm1-doom"
         },
         {
+          "label" : "Web Installer",
+          "url" : "https://doom.deadlockinteractive.com/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "Source code",
           "url" : "https://github.com/Keitark/fm1-doom"
         },
@@ -44389,7 +44389,7 @@
           "url" : "https://mutant.cloud/#/p/fm1-doom"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "FM-1 Doom",
       "packageFacts" : {
         "product" : "FM-1_985",
@@ -44409,14 +44409,16 @@
       "beta" : false,
       "date" : "2026-10-28",
       "formerIDs" : [
+        "resource-hub-fm-1-firmware-patcher",
         "mutant-cloud-fm1-firmware-patcher"
       ],
       "id" : "fm1-editor-fm1-firmware-patcher",
       "isOfficial" : false,
       "kinds" : [
+        "patch",
         "synth"
       ],
-      "licence" : "Unlicense",
+      "licence" : "Open Source (Unlicense / Public Domain)",
       "links" : [
         {
           "label" : "Source",
@@ -44427,11 +44429,15 @@
           "url" : "https://fm1-editor.com/firmware/#fm1-firmware-patcher"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fm1-firmware-patcher"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "FM-1 firmware patcher",
       "stars" : 13,
       "what" : "A script that changes your own copy of M-VAVE's V15 or V16 rather than a firmware of its own: operator detune matches Dexed, aftertouch no longer brings a strong vibrato, and the main screen's scope turns dark blue. The FM1 still reports V15 or V16, so this editor treats it as M-VAVE's firmware.\n\nThe patched file may not be shared, so you run the Python script yourself. M-UPGRADE sees it as the V15 already installed, so go down to V14 with M-VAVE's tone updater first, then install it; the same steps put V15 back."
@@ -44441,14 +44447,15 @@
       "beta" : false,
       "date" : "2026-11-22",
       "formerIDs" : [
+        "resource-hub-fm-1-macropad-patch",
         "mutant-cloud-macropad-patch"
       ],
       "id" : "fm1-editor-macropad-patch",
       "isOfficial" : false,
       "kinds" : [
-        "synth"
+        "patch"
       ],
-      "licence" : "MIT",
+      "licence" : "Open Source (MIT)",
       "links" : [
         {
           "label" : "Web patcher",
@@ -44463,6 +44470,10 @@
           "url" : "https://fm1-editor.com/firmware/#macropad-patch"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "Input monitor",
           "url" : "https://smememe.github.io/fm1-macropad-patch/monitor.html"
         },
@@ -44471,7 +44482,7 @@
           "url" : "https://mutant.cloud/#/p/macropad-patch"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "FM-1 Macropad Patch",
       "packageFacts" : {
         "product" : "FM-1_051",
@@ -44543,6 +44554,7 @@
       "beta" : false,
       "date" : "2026-10-09",
       "formerIDs" : [
+        "resource-hub-fm-1-nes",
         "mutant-cloud-fm1-nes"
       ],
       "id" : "fm1-editor-fm1-nes",
@@ -44550,7 +44562,7 @@
       "kinds" : [
         "game"
       ],
-      "licence" : "Apache-2.0",
+      "licence" : "Open Source (Apache-2.0)",
       "links" : [
         {
           "label" : "Source",
@@ -44561,11 +44573,19 @@
           "url" : "https://fm1-editor.com/firmware/#fm1-nes"
         },
         {
+          "label" : "App Updates Guide",
+          "url" : "https://github.com/Keitark/fm1-nes/blob/main/APP_UPDATES.md"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fm1-nes"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "FM-1 NES",
       "stars" : 19,
       "what" : "Plays NES games on the FM1: its 27 keys are the controller and its screen the television. It is the worked example in a kit for writing FM1 firmware from scratch, published as source with no installer page or ready-made release, and no game included. It makes no music."
@@ -44710,17 +44730,17 @@
       "beta" : false,
       "date" : "2026-10-22",
       "formerIDs" : [
+        "resource-hub-neverhood-for-fm-1",
         "mutant-cloud-fm1-neverhood",
-        "mutant-cloud-fm1-neverhood-egorgam",
-        "resource-hub-neverhood-for-fm-1"
+        "mutant-cloud-fm1-neverhood-egorgam"
       ],
       "id" : "fm1-editor-fm1-neverhood",
       "isOfficial" : false,
       "kinds" : [
-        "synth",
-        "game"
+        "game",
+        "synth"
       ],
-      "licence" : "MIT",
+      "licence" : "Open Source",
       "links" : [
         {
           "label" : "Install",
@@ -44735,6 +44755,10 @@
           "url" : "https://fm1-editor.com/firmware/#fm1-neverhood"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/fm1-neverhood"
         },
@@ -44747,7 +44771,7 @@
           "url" : "https://mutant.cloud/#/p/fm1-neverhood-egorgam"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "FM-1 Neverhood",
       "packageFacts" : {
         "product" : "FM-1_731800",
@@ -44821,7 +44845,6 @@
       "id" : "fm1-editor-fn-acid",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth",
         "groove"
       ],
@@ -44959,6 +44982,7 @@
       "beta" : false,
       "date" : "2026-10-22",
       "formerIDs" : [
+        "resource-hub-gamedude",
         "mutant-cloud-gamedude"
       ],
       "id" : "fm1-editor-gamedude",
@@ -44966,7 +44990,7 @@
       "kinds" : [
         "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Install",
@@ -44981,11 +45005,15 @@
           "url" : "https://fm1-editor.com/firmware/#gamedude"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/gamedude"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "GameDude",
       "stars" : 4,
       "version" : "2.0",
@@ -45062,7 +45090,6 @@
       "id" : "fm1-editor-glider",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only with the FM1 SDK linking exception)",
@@ -45244,7 +45271,6 @@
       "id" : "fm1-editor-groove-os",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove"
       ],
       "licence" : "Commercial / Proprietary ($29)",
@@ -45799,7 +45825,6 @@
       "id" : "fm1-editor-kidboy",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "game"
       ],
       "licence" : "Open Source",
@@ -45929,7 +45954,6 @@
       "id" : "fm1-editor-launchparty",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -46038,6 +46062,61 @@
       "stars" : 4,
       "version" : "1.0.0",
       "what" : "A pocket groovebox: four tracks, a drum machine and three synths, playing 16-step patterns that chain together, with 808, 909, arcade, and rhythm box kits, chords the synths follow, parameter locks, ratchets, slides, swing, and sixteen punch-in effects. It is built on Felucca by way of X0X, AMB-1, and IND-1, installs from its own browser page, and can be tried first in a browser emulator."
+    },
+    {
+      "author" : "Aaron Grando",
+      "beta" : false,
+      "date" : "2026-12-22",
+      "id" : "fm1-editor-local",
+      "isOfficial" : false,
+      "kinds" : [
+        "ambient"
+      ],
+      "links" : [
+        {
+          "label" : "Install",
+          "url" : "https://gjelly.com/LOCAL/install"
+        },
+        {
+          "label" : "Try it in a browser",
+          "url" : "https://gjelly.com/LOCAL/play/"
+        },
+        {
+          "label" : "Release",
+          "url" : "https://github.com/aarongrando/LOCAL/releases/tag/v1.0"
+        },
+        {
+          "label" : "Guide",
+          "url" : "https://github.com/aarongrando/LOCAL/blob/main/docs/LOCAL.md"
+        },
+        {
+          "label" : "Website",
+          "url" : "https://gjelly.com/LOCAL"
+        },
+        {
+          "label" : "Source",
+          "url" : "https://github.com/aarongrando/LOCAL"
+        },
+        {
+          "label" : "fm1-editor.com listing",
+          "url" : "https://fm1-editor.com/firmware/#local"
+        }
+      ],
+      "listing" : 2,
+      "name" : "LOCAL",
+      "packageFacts" : {
+        "product" : "FM-1_9679134",
+        "sha256" : "44bdd10cde50b347b87ca79f2ef2b065eaff5a190d8e9604d49bd746b03a3a0c",
+        "url" : "https://github.com/aarongrando/LOCAL/releases/download/v1.0/LOCAL-build-9134.fwsc"
+      },
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/aarongrando/LOCAL/releases/download/v1.0/LOCAL-build-9134.fwsc",
+      "releaseURL" : "https://github.com/aarongrando/LOCAL/releases/tag/v1.0",
+      "sha256" : "44bdd10cde50b347b87ca79f2ef2b065eaff5a190d8e9604d49bd746b03a3a0c",
+      "size" : 811796,
+      "stars" : 0,
+      "version" : "1.0",
+      "what" : "A generative band from the maker of JamesOS: play a phrase, leave a gap, and it answers. Each of its four animated places has nine instruments, its own field recordings, and a small music model that runs on the FM1. Lock a part to solo over it, or turn up Drift to change the next repeat. Its installer checks whether the FM1 needs JamesOS first; installing that from M-VAVE’s V16 clears all twelve project slots, so back up first."
     },
     {
       "author" : "rev3rend",
@@ -46296,7 +46375,6 @@
       "id" : "fm1-editor-masif",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "drums"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -46357,7 +46435,6 @@
       "id" : "fm1-editor-melisma",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "ambient"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -46467,6 +46544,7 @@
       "beta" : false,
       "date" : "2026-11-29",
       "formerIDs" : [
+        "resource-hub-mocky",
         "mutant-cloud-mocky"
       ],
       "id" : "fm1-editor-mocky",
@@ -46474,7 +46552,7 @@
       "kinds" : [
         "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Install",
@@ -46493,15 +46571,19 @@
           "url" : "https://fm1-editor.com/firmware/#mocky"
         },
         {
-          "label" : "Project site",
+          "label" : "Web App",
           "url" : "https://charlesvestal.github.io/fm1-mocky/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
         },
         {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/mocky"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "Mocky",
       "packageFacts" : {
         "product" : "FM-1_1000903",
@@ -46528,7 +46610,6 @@
       "id" : "fm1-editor-moondaw",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -46664,7 +46745,6 @@
       "id" : "fm1-editor-mycelium",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -46839,7 +46919,6 @@
       "id" : "fm1-editor-nightfall",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth",
         "groove"
       ],
@@ -47169,15 +47248,16 @@
       "beta" : false,
       "date" : "2026-11-26",
       "formerIDs" : [
-        "mutant-cloud-openifw",
-        "resource-hub-openifw-fm1"
+        "resource-hub-openifw-fm1",
+        "mutant-cloud-openifw"
       ],
       "id" : "fm1-editor-openifw",
       "isOfficial" : false,
       "kinds" : [
+        "platform",
         "synth"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source",
       "links" : [
         {
           "label" : "Install",
@@ -47196,11 +47276,15 @@
           "url" : "https://fm1-editor.com/firmware/#openifw"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/openifw"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "OpenIFW",
       "packageFacts" : {
         "product" : "FM-1_982",
@@ -47461,15 +47545,15 @@
       "beta" : false,
       "date" : "2026-10-24",
       "formerIDs" : [
-        "mutant-cloud-picovave",
-        "resource-hub-picovave"
+        "resource-hub-picovave",
+        "mutant-cloud-picovave"
       ],
       "id" : "fm1-editor-picovave",
       "isOfficial" : false,
       "kinds" : [
         "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (MIT)",
       "links" : [
         {
           "label" : "Try it in a browser",
@@ -47488,11 +47572,15 @@
           "url" : "https://fm1-editor.com/firmware/#picovave"
         },
         {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/picovave"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "picovave",
       "packageFacts" : {
         "product" : "FM-1_900",
@@ -47617,7 +47705,6 @@
       "id" : "fm1-editor-prysm",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -47682,7 +47769,6 @@
       "id" : "fm1-editor-quadro",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -48016,7 +48102,8 @@
       "id" : "fm1-editor-revo",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+        "drums",
+        "ambient"
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -48398,7 +48485,6 @@
       "id" : "fm1-editor-saadet",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
@@ -48531,7 +48617,6 @@
       "id" : "fm1-editor-selva1",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source",
@@ -48592,7 +48677,6 @@
       "id" : "fm1-editor-seq-4",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove",
         "ambient"
       ],
@@ -48658,7 +48742,6 @@
       "id" : "fm1-editor-shrub",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Freeware",
@@ -48772,7 +48855,6 @@
       "id" : "fm1-editor-sloop-alg",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove",
         "synth"
       ],
@@ -48875,7 +48957,6 @@
       "id" : "fm1-editor-speak37",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -48949,7 +49030,6 @@
       "id" : "fm1-editor-spiralfm1",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -49158,7 +49238,6 @@
       "id" : "fm1-editor-synthesthetic",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "synth",
         "groove"
       ],
@@ -49283,7 +49362,6 @@
       "id" : "fm1-editor-teachie-beachie",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -49315,7 +49393,7 @@
       ],
       "listing" : 14,
       "name" : "Teachie Beachie",
-      "stars" : 7,
+      "stars" : 8,
       "what" : "Thirty lessons that teach children, or any beginner, to make music on the FM1 itself: each puts a card on the screen, lights the button or key to press, and offers a hint, from a first beat to a whole song. It is built on SLOOP 3, whose groovebox stays when the lessons are done. Its author has tested it on an FM1 with the original flash chip. It installs from its own browser page."
     },
     {
@@ -49376,7 +49454,6 @@
       "id" : "fm1-editor-therefmb1rth",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -49719,15 +49796,15 @@
       "beta" : false,
       "date" : "2026-10-20",
       "formerIDs" : [
-        "mutant-cloud-trireme",
-        "resource-hub-trireme-fm-1"
+        "resource-hub-trireme-fm-1",
+        "mutant-cloud-trireme"
       ],
       "id" : "fm1-editor-trireme",
       "isOfficial" : false,
       "kinds" : [
-        "other"
+        "game"
       ],
-      "licence" : "GPL-3.0",
+      "licence" : "Open Source (GPL-3.0)",
       "links" : [
         {
           "label" : "Release",
@@ -49742,11 +49819,19 @@
           "url" : "https://fm1-editor.com/firmware/#trireme"
         },
         {
+          "label" : "Releases",
+          "url" : "https://github.com/ignis32/trireme_fm1/releases"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
           "label" : "mutant.cloud listing",
           "url" : "https://mutant.cloud/#/p/trireme"
         }
       ],
-      "listing" : 10,
+      "listing" : 14,
       "name" : "Trireme",
       "packageFacts" : {
         "product" : "FM-1_961",
@@ -50608,6 +50693,21 @@
     {
       "author" : "Rastapopolix",
       "beta" : false,
+      "builds" : [
+        {
+          "name" : "1core",
+          "sha256" : "0a79b7033cc2c256e843e1d10f327411c659eb365e0df28ce15e59105284ddf7",
+          "size" : 610617,
+          "url" : "https://github.com/Rastapopolix/tessera/releases/download/midi-v1.2/tessera-midi-1.2-1core.fwsc"
+        },
+        {
+          "name" : "standard",
+          "sha256" : "4f0268c8f96c2a5c002f3a28b991d9588f0e96f22425bc3deab4a76c8b102be3",
+          "size" : 610617,
+          "url" : "https://github.com/Rastapopolix/tessera/releases/download/midi-v1.2/tessera-midi-1.2.fwsc"
+        }
+      ],
+      "date" : "2026-12-21",
       "id" : "resource-hub-tessera-melodee-tess",
       "isOfficial" : false,
       "kinds" : [
@@ -50633,7 +50733,18 @@
         }
       ],
       "listing" : 4,
-      "name" : "Tessera (Melodee Tess)"
+      "name" : "Tessera (Melodee Tess)",
+      "packageFacts" : {
+        "product" : "FM-1_812",
+        "sha256" : "4f0268c8f96c2a5c002f3a28b991d9588f0e96f22425bc3deab4a76c8b102be3",
+        "url" : "https://github.com/Rastapopolix/tessera/releases/download/midi-v1.2/tessera-midi-1.2.fwsc"
+      },
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/Rastapopolix/tessera/releases/download/midi-v1.2/tessera-midi-1.2.fwsc",
+      "releaseURL" : "https://github.com/Rastapopolix/tessera/releases/tag/midi-v1.2",
+      "sha256" : "4f0268c8f96c2a5c002f3a28b991d9588f0e96f22425bc3deab4a76c8b102be3",
+      "size" : 610617,
+      "version" : "midi-v1.2"
     },
     {
       "author" : "synthi",
@@ -50879,7 +50990,6 @@
       "id" : "resource-hub-fm1-move",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -50935,7 +51045,6 @@
       "id" : "resource-hub-notesorcery",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -50988,7 +51097,6 @@
       "id" : "resource-hub-fm80s",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -51024,7 +51132,6 @@
       "id" : "resource-hub-slice64-fm",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "drums",
         "groove"
       ],
@@ -51055,7 +51162,7 @@
       "id" : "resource-hub-break-174-fm1dnbchatgpt",
       "isOfficial" : false,
       "kinds" : [
-        "platform"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51084,7 +51191,6 @@
       "id" : "resource-hub-fm-dub",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -51120,7 +51226,6 @@
       "id" : "resource-hub-merthsloop",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -51169,7 +51274,6 @@
       "id" : "resource-hub-videodrome",
       "isOfficial" : false,
       "kinds" : [
-        "platform",
         "synth",
         "groove"
       ],
@@ -51203,7 +51307,7 @@
       "id" : "resource-hub-garden-fm",
       "isOfficial" : false,
       "kinds" : [
-        "platform"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51248,7 +51352,7 @@
       "id" : "resource-hub-mashine-4-mpe",
       "isOfficial" : false,
       "kinds" : [
-        "platform"
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0-only)",
       "links" : [
@@ -51303,7 +51407,7 @@
       "id" : "resource-hub-fm-1-battle",
       "isOfficial" : false,
       "kinds" : [
-        "platform"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51334,7 +51438,7 @@
       "id" : "resource-hub-tater-for-sloop",
       "isOfficial" : false,
       "kinds" : [
-        "platform"
+
       ],
       "licence" : "[GPL-3.0-only](https://davydegravy.github.io/tater-sloop2/licenses/LICENSING.md)",
       "links" : [
@@ -51381,7 +51485,8 @@
       "id" : "resource-hub-fm-1-pocket-guitar",
       "isOfficial" : false,
       "kinds" : [
-        "game"
+        "drums",
+        "chords"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51431,7 +51536,6 @@
       "id" : "resource-hub-jambox-fm-1",
       "isOfficial" : false,
       "kinds" : [
-        "game",
         "chords"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -51481,7 +51585,7 @@
       "id" : "resource-hub-tater-for-coralflower",
       "isOfficial" : false,
       "kinds" : [
-        "game"
+        "chords"
       ],
       "licence" : "[GPL-3.0-only](https://davydegravy.github.io/tater-coralflower-8.0.1-fm1/LICENSING.md)",
       "links" : [
@@ -51527,7 +51631,6 @@
       "id" : "resource-hub-lunar-modulator",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth",
         "groove"
       ],
@@ -51572,7 +51675,7 @@
       "id" : "resource-hub-fm-1-b-boy-edition",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (No license specified in upstream repository)",
       "links" : [
@@ -51601,7 +51704,6 @@
       "id" : "resource-hub-fm1-polyseq",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove"
       ],
       "licence" : "Open Source (No license file in repository; source code is publicly accessible)",
@@ -51630,7 +51732,7 @@
       "id" : "resource-hub-ambii",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51655,7 +51757,8 @@
       "id" : "resource-hub-terkinstein",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+        "synth",
+        "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51681,6 +51784,7 @@
       },
       "packageOrigin" : "githubRelease",
       "packageURL" : "https://github.com/TerkWerX/Crepuscular_Homunculus/releases/download/v0.26.19/Crepuscular-Homunculus-0.26.19.fwsc",
+      "releaseURL" : "https://github.com/TerkWerX/Crepuscular_Homunculus/releases/tag/v0.26.19",
       "sha256" : "985c1000dc58dd0afeafb18185a5de980795908166e9356d4c72fd07e656708f",
       "size" : 610143,
       "version" : "0.26.19",
@@ -51696,7 +51800,6 @@
       "id" : "resource-hub-tripdeck",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -51725,7 +51828,7 @@
       "id" : "resource-hub-lof-1",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51772,7 +51875,7 @@
       "id" : "resource-hub-eco-1",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51818,7 +51921,6 @@
       "id" : "resource-hub-p6",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -51863,7 +51965,7 @@
       "id" : "resource-hub-grav-1",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -51909,7 +52011,6 @@
       "id" : "resource-hub-md-one",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (GPL-3.0-only for firmware, inherited from Dinghy; standalone `dsp/` library is MIT)",
@@ -51942,7 +52043,6 @@
       "id" : "resource-hub-erik37",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "synth"
       ],
       "licence" : "Open Source (MPL-2.0; piano samples are Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0)",
@@ -51998,7 +52098,7 @@
       "id" : "resource-hub-hersen-mpc",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Closed Source / Freeware",
       "links" : [
@@ -52028,7 +52128,7 @@
       "id" : "resource-hub-gran",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -52062,7 +52162,6 @@
       "id" : "resource-hub-ketch",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "tracker",
         "groove"
       ],
@@ -52105,7 +52204,6 @@
       "id" : "resource-hub-trawler",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove"
       ],
       "licence" : "Open Source (GPL-3.0)",
@@ -52141,7 +52239,6 @@
       "id" : "resource-hub-witchbox",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove",
         "ambient"
       ],
@@ -52174,7 +52271,6 @@
       "id" : "resource-hub-driftseq",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove"
       ],
       "licence" : "Open Source",
@@ -52210,7 +52306,7 @@
       "id" : "resource-hub-fm-1-ctrl",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+        "other"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -52241,7 +52337,6 @@
       "id" : "resource-hub-fm1-betis-mode",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "groove"
       ],
       "licence" : "Open Source",
@@ -52283,7 +52378,7 @@
       "id" : "resource-hub-beetroot-tempura",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (GPL-3.0 with FM1 SDK linking exception)",
       "links" : [
@@ -52315,7 +52410,7 @@
       "id" : "resource-hub-m-vave-pocket-amp-custom-firmware-onyx",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Open Source (GPL-3.0)",
       "links" : [
@@ -52337,7 +52432,7 @@
       "id" : "resource-hub-rhythmer-os",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Community Firmware",
       "links" : [
@@ -52364,7 +52459,7 @@
       "id" : "resource-hub-botanica",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52407,7 +52502,7 @@
       "id" : "resource-hub-lila",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "GPL-3.0",
       "links" : [
@@ -52436,7 +52531,7 @@
       "id" : "resource-hub-ira",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52456,7 +52551,7 @@
       "id" : "resource-hub-grus",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52477,7 +52572,7 @@
       "id" : "resource-hub-viscera",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52508,7 +52603,7 @@
       "id" : "resource-hub-microton",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52553,7 +52648,7 @@
       "id" : "resource-hub-kist",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "MPL-2.0",
       "links" : [
@@ -52593,7 +52688,7 @@
       "id" : "resource-hub-a22-firmware-v1-0-0",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52617,7 +52712,8 @@
       "id" : "resource-hub-paulina-amiga-mod-tracker-st-01-sampler",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+        "drums",
+        "tracker"
       ],
       "links" : [
         {
@@ -52641,7 +52737,7 @@
       "id" : "resource-hub-fm1-mix",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52661,7 +52757,7 @@
       "id" : "resource-hub-jukebox-v1-7",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "links" : [
         {
@@ -52700,7 +52796,7 @@
       "id" : "resource-hub-harmonculette",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+
       ],
       "licence" : "Freeware (`LicenseRef-Proprietary` app; includes platform sources/notices)",
       "links" : [
@@ -52755,7 +52851,7 @@
       "id" : "resource-hub-fm1-wave",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+        "synth"
       ],
       "licence" : "Open Source",
       "links" : [
@@ -52791,7 +52887,7 @@
       "id" : "resource-hub-hellraiser",
       "isOfficial" : false,
       "kinds" : [
-        "patch"
+        "synth"
       ],
       "links" : [
         {
@@ -52836,7 +52932,6 @@
       "id" : "resource-hub-chopbox-os-fm1-lofi-sampler",
       "isOfficial" : false,
       "kinds" : [
-        "patch",
         "drums"
       ],
       "licence" : "Open Source",
@@ -52885,6 +52980,413 @@
       "version" : "chopbox-v0.1",
       "what" : "Lo-fi 2-bit sampler firmware + web editor for the M-VAVE FM-1",
       "whatSource" : "gitHub"
+    },
+    {
+      "author" : "cmlarsen",
+      "beta" : false,
+      "formerIDs" : [
+        "mutant-cloud-fm1-rocket-os"
+      ],
+      "id" : "resource-hub-fm1-rocket-os",
+      "isOfficial" : false,
+      "kinds" : [
+        "platform",
+        "groove"
+      ],
+      "licence" : "Open Source (GPL-3.0)",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/cmlarsen/fm1-rocket-os"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-rocket-os"
+        }
+      ],
+      "listing" : 12,
+      "name" : "fm1-rocket-os",
+      "what" : "Clip-launching performance firmware for the M-VAVE FM-1 (GPL-3.0, forked from X0X)",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "unknown",
+      "beta" : false,
+      "formerIDs" : [
+        "mutant-cloud-hexagon-console"
+      ],
+      "id" : "resource-hub-hexagon-console",
+      "isOfficial" : false,
+      "kinds" : [
+        "platform"
+      ],
+      "links" : [
+        {
+          "label" : "Project site",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1x5qq7z/coming_soon_hexagon_console/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/hexagon-console"
+        }
+      ],
+      "listing" : 12,
+      "name" : "Hexagon Console"
+    },
+    {
+      "author" : "Khantipol Kasemsant (kktp)",
+      "beta" : false,
+      "id" : "resource-hub-forge-one-forge-phoenix",
+      "isOfficial" : false,
+      "kinds" : [
+        "platform"
+      ],
+      "licence" : "Open Source (GPL-3.0-only)",
+      "links" : [
+        {
+          "label" : "Project site",
+          "url" : "https://forge.kktp.net/"
+        },
+        {
+          "label" : "Guide & Install",
+          "url" : "https://forge.kktp.net/one/"
+        },
+        {
+          "label" : "Reddit Announcement",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1xhk0yw/forge_phoenix_update_generative_groovebox/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        }
+      ],
+      "listing" : 4,
+      "name" : "FORGE ONE & Forge Phoenix",
+      "packageFacts" : {
+        "product" : "FM-1_900",
+        "sha256" : "77380fef1192936c9bf4509717f6aca309670dd00053c01e8f3e95df5757e855",
+        "url" : "https://forge.kktp.net/firmware/forge-one-0.18.fwsc"
+      },
+      "packageOrigin" : "projectPage",
+      "packageURL" : "https://forge.kktp.net/firmware/forge-one-0.18.fwsc",
+      "product" : "FM-1_900",
+      "size" : 610090
+    },
+    {
+      "author" : "Fabio Massimo Pasquazzi",
+      "beta" : false,
+      "formerIDs" : [
+        "mutant-cloud-extratone-core"
+      ],
+      "id" : "resource-hub-extratone-core",
+      "isOfficial" : false,
+      "kinds" : [
+        "platform",
+        "synth"
+      ],
+      "licence" : "Open Source (GPL-3.0)",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/fabiomassimopasquazzi/dinghy"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "Project site",
+          "url" : "https://fm1.designburgapps.com/"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/extratone-core"
+        },
+        {
+          "label" : "Installer",
+          "url" : "https://fm1.designburgapps.com/$%7Besc(f.install)%7D"
+        }
+      ],
+      "listing" : 12,
+      "name" : "EXTRATONE CORE",
+      "what" : "The smallest firmware for the M-VAVE FM-1 to build your own on: the plumbing done and documented (updates, USB rescue, USB-MIDI, USB audio, panel, screen, settings), a sine on top.",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "Keitark",
+      "beta" : false,
+      "formerIDs" : [
+        "mutant-cloud-fm1-mdx"
+      ],
+      "id" : "resource-hub-fm1-mdx",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "licence" : "Open Source (GPL-3.0)",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/Keitark/fm1-mdx"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/fm1-mdx"
+        }
+      ],
+      "listing" : 12,
+      "name" : "fm1-mdx",
+      "what" : "Experimental MDX/PDX karaoke player for the M-VAVE FM-1",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "thefriendlyhedgehog",
+      "beta" : false,
+      "formerIDs" : [
+        "mutant-cloud-cat-piano"
+      ],
+      "id" : "resource-hub-cat-piano",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "licence" : "Open Source (GPL-3.0)",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/thefriendlyhedgehog/FM-Cat1"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/cat-piano"
+        }
+      ],
+      "listing" : 12,
+      "name" : "Cat Piano",
+      "what" : "Cat Piano: custom firmware that turns the M-VAVE FM-1 into a cat piano (real meows, 4 banks, sequencer, arp). GPL-3.0, from Fart Machine One / FoMni / X0X / Felucca.",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "Kiwi3p",
+      "beta" : false,
+      "formerIDs" : [
+        "mutant-cloud-deal-or-no-deal"
+      ],
+      "id" : "resource-hub-deal-or-no-deal",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "licence" : "Open Source",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/Kiwi3p/fm1-deal-or-no-deal"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/deal-or-no-deal"
+        }
+      ],
+      "listing" : 12,
+      "name" : "Deal or No Deal",
+      "what" : "deal or no deal parody game firmware for fm1",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "nasonliu",
+      "beta" : true,
+      "date" : "2026-11-09",
+      "formerIDs" : [
+        "mutant-cloud-retrodash"
+      ],
+      "id" : "resource-hub-retrodash",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "licence" : "GPL-3.0-only firmware; snes_spc under LGPL-2.1-or-later",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/nasonliu/retrodash"
+        },
+        {
+          "label" : "Releases",
+          "url" : "https://github.com/nasonliu/retrodash/releases"
+        },
+        {
+          "label" : "Song Project Guide",
+          "url" : "https://github.com/nasonliu/retrodash/blob/main/docs/creating-song-projects.md"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/retrodash"
+        }
+      ],
+      "listing" : 12,
+      "name" : "RetroDash",
+      "packageFacts" : {
+        "product" : "FM-1_91720102",
+        "sha256" : "10cd1b341f8871a11546aca24ca2ddbce9852845163670d306dce1b5000951d3",
+        "url" : "https://github.com/nasonliu/retrodash/releases/download/v0.2.0-beta/retrodash-0.2.0-beta.fwsc"
+      },
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/nasonliu/retrodash/releases/download/v0.2.0-beta/retrodash-0.2.0-beta.fwsc",
+      "releaseURL" : "https://github.com/nasonliu/retrodash/releases/tag/v0.2.0-beta",
+      "sha256" : "10cd1b341f8871a11546aca24ca2ddbce9852845163670d306dce1b5000951d3",
+      "size" : 612230,
+      "version" : "0.2.0-beta",
+      "what" : "Pixel-art rhythm-game firmware for M-VAVE FM-1 with SPC sample playback and per-song art projects",
+      "whatSource" : "gitHub"
+    },
+    {
+      "author" : "Stack Trace",
+      "beta" : false,
+      "date" : "2026-11-28",
+      "formerIDs" : [
+        "mutant-cloud-stack-trace-arcade-rat-fm1"
+      ],
+      "id" : "resource-hub-arcade-rat",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "licence" : "GPL-3.0 with linking exception; built on FM1 Open",
+      "links" : [
+        {
+          "label" : "Source code",
+          "url" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1"
+        },
+        {
+          "label" : "Releases & `.fwsc`",
+          "url" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/tag/v1.0.0"
+        },
+        {
+          "label" : "Landing Page",
+          "url" : "https://jonludwig1234.github.io/stack-trace-arcade-rat-fm1/"
+        },
+        {
+          "label" : "Web Simulator",
+          "url" : "https://jonludwig1234.github.io/stack-trace-arcade-rat-fm1/web/fm1_pacman_preview.html"
+        },
+        {
+          "label" : "Web Configurator",
+          "url" : "https://jonludwig1234.github.io/stack-trace-arcade-rat-fm1/web/configurator.html"
+        },
+        {
+          "label" : "Reddit Announcement",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1xrsqhw/custom_firmware_release_arcade_rat_v10_8_classic/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        },
+        {
+          "label" : "mutant.cloud listing",
+          "url" : "https://mutant.cloud/#/p/stack-trace-arcade-rat-fm1"
+        }
+      ],
+      "listing" : 12,
+      "name" : "ARCADE RAT",
+      "packageFacts" : {
+        "product" : "FM-1_8000014",
+        "sha256" : "a503dd43d03738fd4b57197233799ade7d7beae349cb2011f2ce13c256e9fa6b",
+        "url" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/download/v2.0.0/arcade_rat_fm1.fwsc"
+      },
+      "packageOrigin" : "githubRelease",
+      "packageURL" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/download/v2.0.0/arcade_rat_fm1.fwsc",
+      "releaseURL" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/tag/v2.0.0",
+      "sha256" : "a503dd43d03738fd4b57197233799ade7d7beae349cb2011f2ce13c256e9fa6b",
+      "size" : 479796,
+      "version" : "2.0.0",
+      "what" : "ARCADE RAT v1.0 · Bare-Metal M-VAVE FM-1 Custom Firmware, 5-Chip Synth Studio, Tracker & 8 Arcade Cores by Stack Trace",
+      "whatSource" : "gitHub"
+    },
+    {
+      "beta" : false,
+      "id" : "resource-hub-doom-music-firmware",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "links" : [
+        {
+          "label" : "Project site",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1y81kj2/doom_music_firmware/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        }
+      ],
+      "listing" : 4,
+      "name" : "DOOM Music Firmware"
+    },
+    {
+      "beta" : false,
+      "id" : "resource-hub-fm1-gta-multiplayer-parole-city",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "licence" : "Open Source",
+      "links" : [
+        {
+          "label" : "Project site",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1y9mw8m/fm1_gta_multiplayer/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        }
+      ],
+      "listing" : 4,
+      "name" : "FM1 GTA Multiplayer (Parole City)"
+    },
+    {
+      "beta" : false,
+      "id" : "resource-hub-ear-training-game-collection",
+      "isOfficial" : false,
+      "kinds" : [
+        "game"
+      ],
+      "links" : [
+        {
+          "label" : "Project site",
+          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1yp2ean/update_i_turned_my_fm1_into_a_crazy_eartraining/"
+        },
+        {
+          "label" : "FM1 Resource Hub listing",
+          "url" : "https://github.com/aroum/fm1-custom-fw"
+        }
+      ],
+      "listing" : 4,
+      "name" : "Ear-Training Game Collection"
     },
     {
       "author" : "kink80",
@@ -53975,7 +54477,7 @@
       "builds" : [
         {
           "name" : "reel",
-          "sha256" : "8db1e333dddb1be0c52e04e2eb085b869ae234eb5ac116de0953c022f9f3aa04",
+          "sha256" : "0342015c0dd6178ee14b33533134c9854ce9aa49fd0b76adafc5cd517981228d",
           "size" : 610617,
           "url" : "https://github.com/Rastapopolix/reel/releases/download/dev/reel.fwsc"
         },
@@ -54007,13 +54509,13 @@
       "name" : "reel",
       "packageFacts" : {
         "product" : "FM-1_382",
-        "sha256" : "8db1e333dddb1be0c52e04e2eb085b869ae234eb5ac116de0953c022f9f3aa04",
+        "sha256" : "0342015c0dd6178ee14b33533134c9854ce9aa49fd0b76adafc5cd517981228d",
         "url" : "https://github.com/Rastapopolix/reel/releases/download/dev/reel.fwsc"
       },
       "packageOrigin" : "githubRelease",
       "packageURL" : "https://github.com/Rastapopolix/reel/releases/download/dev/reel.fwsc",
       "releaseURL" : "https://github.com/Rastapopolix/reel/releases/tag/dev",
-      "sha256" : "8db1e333dddb1be0c52e04e2eb085b869ae234eb5ac116de0953c022f9f3aa04",
+      "sha256" : "0342015c0dd6178ee14b33533134c9854ce9aa49fd0b76adafc5cd517981228d",
       "size" : 610617,
       "version" : "dev",
       "what" : "Tape loops on the fm-1",
@@ -60777,45 +61279,6 @@
       "whatSource" : "gitHub"
     },
     {
-      "author" : "jonludwig1234",
-      "beta" : false,
-      "date" : "2026-11-28",
-      "formerIDs" : [
-        "resource-hub-arcade-rat"
-      ],
-      "id" : "mutant-cloud-stack-trace-arcade-rat-fm1",
-      "isOfficial" : false,
-      "kinds" : [
-        "synth",
-        "tracker"
-      ],
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/stack-trace-arcade-rat-fm1"
-        }
-      ],
-      "listing" : 8,
-      "name" : "stack-trace-arcade-rat-fm1",
-      "packageFacts" : {
-        "product" : "FM-1_8000014",
-        "sha256" : "a503dd43d03738fd4b57197233799ade7d7beae349cb2011f2ce13c256e9fa6b",
-        "url" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/download/v2.0.0/arcade_rat_fm1.fwsc"
-      },
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/download/v2.0.0/arcade_rat_fm1.fwsc",
-      "releaseURL" : "https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1/releases/tag/v2.0.0",
-      "sha256" : "a503dd43d03738fd4b57197233799ade7d7beae349cb2011f2ce13c256e9fa6b",
-      "size" : 479796,
-      "version" : "2.0.0",
-      "what" : "ARCADE RAT v1.0 · Bare-Metal M-VAVE FM-1 Custom Firmware, 5-Chip Synth Studio, Tracker & 8 Arcade Cores by Stack Trace",
-      "whatSource" : "gitHub"
-    },
-    {
       "author" : "mlwilki",
       "beta" : false,
       "date" : "2026-11-27",
@@ -65068,46 +65531,6 @@
       "whatSource" : "gitHub"
     },
     {
-      "author" : "nasonliu",
-      "beta" : true,
-      "date" : "2026-11-09",
-      "formerIDs" : [
-        "resource-hub-retrodash"
-      ],
-      "id" : "mutant-cloud-retrodash",
-      "isOfficial" : false,
-      "kinds" : [
-        "drums",
-        "game"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/nasonliu/retrodash"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/retrodash"
-        }
-      ],
-      "listing" : 8,
-      "name" : "retrodash",
-      "packageFacts" : {
-        "product" : "FM-1_91720102",
-        "sha256" : "10cd1b341f8871a11546aca24ca2ddbce9852845163670d306dce1b5000951d3",
-        "url" : "https://github.com/nasonliu/retrodash/releases/download/v0.2.0-beta/retrodash-0.2.0-beta.fwsc"
-      },
-      "packageOrigin" : "githubRelease",
-      "packageURL" : "https://github.com/nasonliu/retrodash/releases/download/v0.2.0-beta/retrodash-0.2.0-beta.fwsc",
-      "releaseURL" : "https://github.com/nasonliu/retrodash/releases/tag/v0.2.0-beta",
-      "sha256" : "10cd1b341f8871a11546aca24ca2ddbce9852845163670d306dce1b5000951d3",
-      "size" : 612230,
-      "version" : "0.2.0-beta",
-      "what" : "Pixel-art rhythm-game firmware for M-VAVE FM-1 with SPC sample playback and per-song art projects",
-      "whatSource" : "gitHub"
-    },
-    {
       "author" : "delirioux",
       "beta" : false,
       "date" : "2026-11-09",
@@ -67139,8 +67562,7 @@
       "author" : "kkasemsa",
       "beta" : false,
       "formerIDs" : [
-        "resource-hub-forge-one",
-        "resource-hub-forge-one-forge-phoenix"
+        "resource-hub-forge-one"
       ],
       "id" : "mutant-cloud-forge-one",
       "isOfficial" : false,
@@ -67709,41 +68131,6 @@
       "whatSource" : "gitHub"
     },
     {
-      "author" : "fabiomassimopasquazzi",
-      "beta" : false,
-      "formerIDs" : [
-        "resource-hub-extratone-core"
-      ],
-      "id" : "mutant-cloud-extratone-core",
-      "isOfficial" : false,
-      "kinds" : [
-        "synth"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/fabiomassimopasquazzi/dinghy"
-        },
-        {
-          "label" : "Project site",
-          "url" : "https://fm1.designburgapps.com/"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/extratone-core"
-        },
-        {
-          "label" : "Installer",
-          "url" : "https://fm1.designburgapps.com/$%7Besc(f.install)%7D"
-        }
-      ],
-      "listing" : 8,
-      "name" : "EXTRATONE CORE",
-      "what" : "The smallest firmware for the M-VAVE FM-1 to build your own on: the plumbing done and documented (updates, USB rescue, USB-MIDI, USB audio, panel, screen, settings), a sine on top.",
-      "whatSource" : "gitHub"
-    },
-    {
       "author" : "anonymousacademe",
       "beta" : false,
       "id" : "mutant-cloud-fm-1-cyberdeck",
@@ -67834,60 +68221,6 @@
       "listing" : 8,
       "name" : "RingsClouds",
       "what" : "Custom firmware for M-VAVE FM-1",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "thefriendlyhedgehog",
-      "beta" : false,
-      "formerIDs" : [
-        "resource-hub-cat-piano"
-      ],
-      "id" : "mutant-cloud-cat-piano",
-      "isOfficial" : false,
-      "kinds" : [
-        "game"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/thefriendlyhedgehog/FM-Cat1"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/cat-piano"
-        }
-      ],
-      "listing" : 8,
-      "name" : "Cat Piano",
-      "what" : "Cat Piano: custom firmware that turns the M-VAVE FM-1 into a cat piano (real meows, 4 banks, sequencer, arp). GPL-3.0, from Fart Machine One / FoMni / X0X / Felucca.",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "Kiwi3p",
-      "beta" : false,
-      "formerIDs" : [
-        "resource-hub-deal-or-no-deal"
-      ],
-      "id" : "mutant-cloud-deal-or-no-deal",
-      "isOfficial" : false,
-      "kinds" : [
-        "game"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/Kiwi3p/fm1-deal-or-no-deal"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/deal-or-no-deal"
-        }
-      ],
-      "listing" : 8,
-      "name" : "Deal or No Deal",
-      "what" : "deal or no deal parody game firmware for fm1",
       "whatSource" : "gitHub"
     },
     {
@@ -68145,33 +68478,6 @@
       "whatSource" : "gitHub"
     },
     {
-      "author" : "cmlarsen",
-      "beta" : false,
-      "formerIDs" : [
-        "resource-hub-fm1-rocket-os"
-      ],
-      "id" : "mutant-cloud-fm1-rocket-os",
-      "isOfficial" : false,
-      "kinds" : [
-        "groove"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/cmlarsen/fm1-rocket-os"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/fm1-rocket-os"
-        }
-      ],
-      "listing" : 8,
-      "name" : "fm1-rocket-os",
-      "what" : "Clip-launching performance firmware for the M-VAVE FM-1 (GPL-3.0, forked from X0X)",
-      "whatSource" : "gitHub"
-    },
-    {
       "author" : "andrixb",
       "beta" : false,
       "id" : "mutant-cloud-opquencer",
@@ -68266,61 +68572,10 @@
       "name" : "FM-1 TRACKER",
       "what" : "Custom firmware for M-VAVE FM-1",
       "whatSource" : "gitHub"
-    },
-    {
-      "author" : "Keitark",
-      "beta" : false,
-      "formerIDs" : [
-        "resource-hub-fm1-mdx"
-      ],
-      "id" : "mutant-cloud-fm1-mdx",
-      "isOfficial" : false,
-      "kinds" : [
-        "game"
-      ],
-      "licence" : "GPL-3.0",
-      "links" : [
-        {
-          "label" : "Source code",
-          "url" : "https://github.com/Keitark/fm1-mdx"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/fm1-mdx"
-        }
-      ],
-      "listing" : 8,
-      "name" : "fm1-mdx",
-      "what" : "Experimental MDX/PDX karaoke player for the M-VAVE FM-1",
-      "whatSource" : "gitHub"
-    },
-    {
-      "author" : "unknown",
-      "beta" : false,
-      "formerIDs" : [
-        "resource-hub-hexagon-console"
-      ],
-      "id" : "mutant-cloud-hexagon-console",
-      "isOfficial" : false,
-      "kinds" : [
-
-      ],
-      "links" : [
-        {
-          "label" : "Project site",
-          "url" : "https://www.reddit.com/r/MVaveFM1/comments/1x5qq7z/coming_soon_hexagon_console/"
-        },
-        {
-          "label" : "mutant.cloud listing",
-          "url" : "https://mutant.cloud/#/p/hexagon-console"
-        }
-      ],
-      "listing" : 8,
-      "name" : "Hexagon Console"
     }
   ],
   "formatVersion" : 1,
-  "hubUpdated" : "2026-12-22 01:45 UTC",
+  "hubUpdated" : "2026-12-22 03:03 UTC",
   "problems" : [
 
   ]
