@@ -9,26 +9,33 @@ export function repoKey(url) {
   return `${match[1]}/${match[2].replace(/\.git$/i, "")}`.toLowerCase();
 }
 
-// aroum's FM1 Resource Hub sections that list firmwares, and the family a new row takes from each.
+// aroum's FM1 Resource Hub sections that list firmwares, found by name because aroum renumbers
+// them, and the family a new row takes from each.
 const resourceHubSections = [
-  { heading: /^#### 1\.1\.1\. /, group: "sound", family: "Sound (Felucca family)" },
-  { heading: /^#### 1\.1\.2\. /, group: "sound", family: "Sound (SLOOP family)" },
-  { heading: /^#### 1\.1\.3\. /, group: "sound", family: "Sound (FoMni family)" },
-  { heading: /^#### 1\.1\.4\. /, group: "sound", family: "Sound (independent)" },
-  { heading: /^### 1\.2\. /, group: "platforms", family: "Platform" },
-  { heading: /^### 1\.3\. /, group: "games", family: "Games and experiments" },
-  { heading: /^### 1\.4\. /, group: "patchers", family: null },
+  { name: "Felucca Ecosystem", group: "sound", family: "Sound (Felucca family)" },
+  { name: "SLOOP Ecosystem", group: "sound", family: "Sound (SLOOP family)" },
+  { name: "FoMni Family", group: "sound", family: "Sound (FoMni family)" },
+  { name: "Independent & Original Engine Firmwares", group: "sound", family: "Sound (independent)" },
+  { name: "Modular Firmware Platforms", group: "platforms", family: "Platform" },
+  { name: "Gaming, Emulators", group: "games", family: "Games and experiments" },
+  { name: "Stock Firmware Patchers", group: "patchers", family: null },
 ];
+
+// A numbered heading, such as "#### 1.1. Felucca Ecosystem (...)" or "### 2. Modular ...".
+const numberedHeading = /^#{2,4} [\d.]+ (.*)$/;
 
 // The firmware tables in aroum's README: a count for each group, and each row's name, author and
 // GitHub repository, if it has one.
 export function readResourceHub(markdown) {
   const counts = { sound: 0, platforms: 0, games: 0, patchers: 0 };
   const entries = [];
+  const found = new Set();
   let section = null;
   for (const line of markdown.split("\n")) {
     if (/^#{2,4} /.test(line)) {
-      section = resourceHubSections.find((candidate) => candidate.heading.test(line)) ?? null;
+      const title = numberedHeading.exec(line)?.[1] ?? "";
+      section = resourceHubSections.find((candidate) => title.startsWith(candidate.name)) ?? null;
+      if (section) found.add(section.name);
       continue;
     }
     if (!section || !/^\| \d+ \|/.test(line)) continue;
@@ -44,6 +51,9 @@ export function readResourceHub(markdown) {
       family: section.family,
     });
   }
+  // A renamed section would quietly drop out of the counts, so every one must be there.
+  const missing = resourceHubSections.filter((candidate) => !found.has(candidate.name)).map((candidate) => `"${candidate.name}"`);
+  if (missing.length > 0) throw new Error(`aroum's README has no section named ${missing.join(", ")} any more`);
   if (entries.length === 0) throw new Error("aroum's README has no firmware tables any more");
   return { counts, entries };
 }
