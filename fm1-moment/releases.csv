@@ -1,4 +1,5 @@
 first_seen_utc,firmware,author,family,link,evidence
+2026-08-24T18:29Z,DIRGE,sinscum,Sound (independent),https://github.com/sinscum/DIRGE,first commit
 2026-09-03T04:24Z,fm1-polyseq,NOVALENTI,Sound (independent),https://github.com/NOVALENTI/fm1-polyseq,first commit
 2026-09-06T23:08Z,Lunar Modulator,ip2k,Sound (independent),https://github.com/ip2k/lunar-modulator,first commit
 2026-09-27T00:00Z,FM-1+VA,Baud Girl (Madeline),Sound (independent),https://baudgirl.com/work/FM-1+VA,"FMDB package FM-1_089, dated 27 Sep (time not recorded)"
@@ -7,10 +8,22 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-02T11:26Z,FM-1 B-Boy Edition,friendsmakenoise-prog,Sound (independent),https://github.com/friendsmakenoise-prog/fm1-pocket-sampler,first commit
 2026-10-02T12:09Z,Tessera,Rastapopolix,Sound (Felucca family),https://github.com/Rastapopolix/tessera,"earliest commit (shares history with the firmware it forks, so this date may be too early)"
 2026-10-02T12:09Z,RIFT,mykeln,Sound (Felucca family),https://github.com/mykeln/fm1-rift,first commit
+2026-10-02T12:09Z,mrc-synth,JulesMarecaille,Sound (Felucca family),https://github.com/JulesMarecaille/mrc-synth,first commit
+2026-10-02T12:09Z,FM-Stud1o-FM-1-Firmware,MPASTEAU,Sound (Felucca family),https://github.com/MPASTEAU/FM-Stud1o-FM-1-Firmware,first commit
+2026-10-02T12:09Z,braindancer,NorfolkHacker,Sound (independent),https://github.com/NorfolkHacker/braindancer,first commit
+2026-10-02T12:09Z,fm1-divisor,ReplicantTech,Sound (independent),https://github.com/ReplicantTech/fm1-divisor,first commit
+2026-10-02T12:09Z,fm1-zed,cmlarsen,Sound (Felucca family),https://github.com/cmlarsen/fm1-zed,first commit
+2026-10-02T12:09Z,universynth-fm1,futumixxx,Sound (Felucca family),https://github.com/futumixxx/universynth-fm1,first commit
+2026-10-02T12:09Z,VostockFM-1,g0rst,Sound (independent),https://github.com/g0rst/VostockFM-1,first commit
+2026-10-02T12:09Z,GabberBuddy,gybe808-dotcom,Sound (Felucca family),https://github.com/gybe808-dotcom/GabberBuddy,first commit
+2026-10-02T12:09Z,mvave-fm1-mpe,monch1962,Sound (Felucca family),https://github.com/monch1962/mvave-fm1-mpe,first commit
+2026-10-02T12:09Z,noice-voice,mrjoshida,Sound (Felucca family),https://github.com/mrjoshida/noice-voice,first commit
 2026-10-03T07:06Z,Felucca,hugelton,Sound (Felucca family),https://github.com/hugelton/Felucca,tag v0.8-beta
 2026-10-04T12:59Z,X0X,Charles Vestal,Sound (Felucca family),https://github.com/charlesvestal/fm1-x0x,tag v0.1-beta
 2026-10-04T15:08Z,SLOOP,isod89,Sound (SLOOP family),https://github.com/isod89/sloop-fm1,tag v2.0
+2026-10-04T15:08Z,fm1-battle-firmware,MetaCorp,Sound (independent),https://github.com/MetaCorp/fm1-battle-firmware,first commit
 2026-10-04T21:36Z,Jangada,zednaked,Sound (Felucca family),https://github.com/zednaked/jangada,tag v0.1-alpha
+2026-10-04T22:46Z,fm1-doom,Keitark,Games and experiments,https://github.com/Keitark/fm1-doom,first commit
 2026-10-05T06:28Z,Felucca [Salt],ChanceTheMaker,Sound (Felucca family),https://github.com/ChanceTheMaker/Felucca,tag v0.9-salt14
 2026-10-05T16:45Z,SLOOP Floyd FM,René Bohne,Sound (SLOOP family),https://github.com/renebohne/sloop-fm1,tag v2.2-visual-fm
 2026-10-05T18:26Z,SLOOP ALG,shaw-core,Sound (SLOOP family),https://github.com/shaw-core/Sloop_ALG02,first commit
@@ -26,6 +39,8 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-07T08:25Z,April OS,beashoko,Sound (Felucca family),https://github.com/beashoko/april-os,first commit
 2026-10-07T10:09Z,FM-1 Doom,Sven Trogus (zvenson),Games and experiments,https://github.com/zvenson/fm1doom,first commit
 2026-10-07T15:59Z,GHOULBOX 2.0,Jason Persinger,Sound (Felucca family),https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth,tag ghoulbox-v1.0
+2026-10-07T16:16Z,dubengine,marwanfarha,Sound (AMB-1 family),https://github.com/marwanfarha/dubengine,first commit
+2026-10-07T19:10Z,wild,Saintpid,Sound (FoMni family),https://github.com/Saintpid/Wild,first commit
 2026-10-07T19:33Z,FMDj,DeadActive,Games and experiments,https://github.com/DeadActive/FMDj,first own commit
 2026-10-07T22:59Z,Cesari,briwil,Sound (Felucca family),https://github.com/briwil/Felucca,first own commit
 2026-10-08T00:47Z,WaveLoop FM-1,ELI7VH,Sound (Felucca family),https://github.com/ELI7VH/Felucca,tag 1.0.5.2-midi4
@@ -37,6 +52,8 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-09T06:56Z,MEOW-1,JB-Interactive,Sound (Felucca family),https://github.com/JB-Interactive/Felucca-Meow,first own commit
 2026-10-09T13:11Z,FuMi-1,cartesive,Sound (FoMni family),https://github.com/cartesive/fumi-1,tag fumi-0.1
 2026-10-09T13:39Z,Jambox FM-1,RayDNoper,Sound (FoMni family),https://github.com/RayDNoper/fm1-fomnium,first own commit
+2026-10-09T13:42Z,morpheus-fm1,benbadio,Sound (independent),https://github.com/benbadio/morpheus-fm1,first commit
+2026-10-09T13:42Z,tinsel-fm1,joelio,Sound (independent),https://github.com/joelio/tinsel-fm1,first commit
 2026-10-09T13:57Z,Dinghy,Sven Trogus (zvenson),Platform,https://github.com/zvenson/dinghy,tag v0.1
 2026-10-09T22:02Z,shifl,schwartzworld,Sound (SLOOP family),https://github.com/schwartzworld/shifl,tag FM-1_938
 2026-10-09T22:37Z,Trawler,Floydus (y6zkcqnf5r-hue),Sound (independent),https://github.com/y6zkcqnf5r-hue/fm1-trawler,first commit
@@ -60,6 +77,7 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-11T20:40Z,Felucca 8 Patterns,echoe,Sound (Felucca family),https://github.com/echoe/Felucca_8_patterns,tag 1.5.1_and_sequences
 2026-10-11T22:19Z,Tessera (Melodee Tess),Rastapopolix,Sound (Felucca family),https://github.com/Rastapopolix/melodee-tess,tag v1.1.0
 2026-10-11T23:08Z,DUELL,balinthcom,Sound (Felucca family),https://github.com/oscillr/DUELL,tag v0.1-beta
+2026-10-12T01:07Z,argo_fm1,echoe,Sound (Felucca family),https://github.com/echoe/argo_fm1,tag 1.5.1_and_sequences
 2026-10-12T08:39Z,TheReFmB1rth,AlexanderSeel,Sound (Felucca family),https://github.com/AlexanderSeel/TheReFmB1rth,tag hardware-test-0.1.0
 2026-10-12T08:43Z,ETCH,SikkenWorks,Sound (Felucca family),https://github.com/SikkenWorks/ETCH,tag fm1-firmware
 2026-10-12T10:38Z,Trireme FM-1,ignis32,Games and experiments,https://github.com/ignis32/trireme_fm1,tag v0.1
@@ -74,6 +92,7 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-13T10:14Z,Matryoshka,glvno,Platform,https://github.com/glvno/matryoshka,tag modular-1-v1.0
 2026-10-13T10:46Z,MNM-1,sirpearson,Sound (independent),https://github.com/sirpearson/fm-1-monomachine,first commit
 2026-10-13T11:07Z,TERKINSTEIN,TerkWerX,Sound (independent),https://github.com/TerkWerX/FM1-TERKINSTEIN-Firmware,tag v0.22.0-dev
+2026-10-13T11:08Z,Crepuscular_Homunculus,TerkWerX,Sound (independent),https://github.com/TerkWerX/Crepuscular_Homunculus,tag v0.22.0-dev
 2026-10-13T15:59Z,OberVave,Sven Trogus (zvenson),Sound (Felucca family),https://github.com/zvenson/obervave,tag v1.1
 2026-10-13T20:33Z,TamaMPE,tamabotmusic,Sound (Felucca family),https://github.com/tamabotmusic/TamaMPE,first own commit
 2026-10-13T23:48Z,Unholy Union,Sparky (actuallysparky),Sound (Felucca family),https://github.com/actuallysparky/FM-1-Unholy-Union-generative-drone-firmware,tag v0.2.3
@@ -87,6 +106,7 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-14T08:43Z,FM-1 T1,Tensor-Programming,Sound (Felucca family),https://github.com/tensor-programming/fm1-t1,first own commit
 2026-10-14T10:16Z,DriftSeq,johnskiller,Sound (independent),https://github.com/johnskiller/driftseq,first commit
 2026-10-14T11:11Z,BEETLE,Joppe Sikken (SikkenWorks),Sound (independent),https://github.com/SikkenWorks/BEETLE,tag FM1-Tracker-Release
+2026-10-14T11:49Z,Modular-1,WiggisModular,Sound (independent),https://github.com/WiggisModular/Modular-1,tag v1.0.3
 2026-10-14T13:49Z,Tonitor,Nuno Zimas,Sound (independent),https://github.com/nzimas/tonitor,first commit
 2026-10-14T15:54Z,Niagara Drift,Evan Yerburgh,Sound (independent),https://github.com/evanyerburgh/niagara-drift,tag v0.1-beta
 2026-10-14T18:15Z,Simorgh,runestone74,Sound (Felucca family),https://github.com/runestone74/Simorgh,first own commit
@@ -96,16 +116,21 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-15T11:32Z,FOMAJAM,konsumer,Sound (independent),https://github.com/konsumer/fomajam,tag v0.1.0
 2026-10-15T11:46Z,Frodhes,Leonardo Mirabal,Sound (independent),https://github.com/leonardoMirabal/frodhes,tag v0.8
 2026-10-15T14:35Z,LCD-4,devrvega,Sound (AMB-1 family),https://github.com/devrvega/LCD-4,tag v0.1.0
+2026-10-15T15:56Z,IND-1,devrvega,Sound (AMB-1 family),https://github.com/devrvega/IND-1,tag v0.2.0
 2026-10-15T22:00Z,PIGEON,The Shrimp Blimp,Sound (Felucca family),https://github.com/TheShrimpBlimp/pigeon,tag v0.3
 2026-10-15T22:11Z,Evander's Music Box,Mike Tsakiroglou (MikeTsak),Sound (independent),https://github.com/MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware,tag v1.0
 2026-10-16T01:08Z,Pocket GammaWave,ShadowTune (GammaWave Audio),Sound (Felucca family),https://github.com/fvalente/GammaWave-FM1,tag v1.0-GW
 2026-10-16T02:45Z,MIN-1,Reytian,Sound (independent),https://github.com/Reytian/fm1-min1,tag v0.2
 2026-10-16T06:45Z,Golana,Gadlele,Sound (Felucca family),https://github.com/Gadlele/Golana,tag golana-v1.0
+2026-10-16T07:03Z,Fantasma,Gadlele,Sound (Felucca family),https://github.com/Gadlele/Fantasma,tag fantasma-v1.0
 2026-10-16T07:06Z,MC-1,dspaudio,Sound (independent),https://github.com/dspaudio/mc-1,tag v1.0.0
+2026-10-16T08:26Z,CalmVave,CalmyJane,Sound (independent),https://github.com/CalmyJane/CalmVave,first commit
+2026-10-16T08:26Z,fm1-modes,NikkiKoole,Sound (independent),https://github.com/NikkiKoole/fm1-modes,first commit
 2026-10-16T10:39Z,CRT-4,devrvega,Sound (AMB-1 family),https://github.com/devrvega/CRT-4,tag v0.1.0
 2026-10-16T11:15Z,OPN-1,putchdev,Sound (independent),https://github.com/putchdev/opn-1,tag v1.0.0
 2026-10-16T14:46Z,SEQ-4,devrvega,Sound (independent),https://github.com/devrvega/SEQ-4,tag v0.1.0
 2026-10-16T15:05Z,DUB-1,sbegueria,Sound (AMB-1 family),https://github.com/sbegueria/fm1-dub,tag v1.0
+2026-10-16T15:11Z,rift-fw,Vaayaa,Sound (independent),https://github.com/Vaayaa/rift-fw,first commit
 2026-10-16T15:44Z,X0X-RMX,Mr-Roboto,Sound (Felucca family),https://github.com/Mr-Roboto/fm1-x0x-rmx,tag v1.0.0
 2026-10-16T15:45Z,P6,Jonbenderr,Sound (independent),https://github.com/Jonbenderr/fm1-p6,first commit
 2026-10-16T15:48Z,fm1-gator,npi3pak,Sound (independent),https://github.com/npi3pak/fm1-gator,tag v0.1
@@ -119,15 +144,19 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-16T23:51Z,AMB-1 Evolved,kidbee85-beep,Sound (independent),https://github.com/kidbee85-beep/AMB-1-Evolved,tag E1
 2026-10-17T00:24Z,Cat Piano,thefriendlyhedgehog,Games and experiments,https://github.com/thefriendlyhedgehog/FM-Cat1,first own commit
 2026-10-17T00:31Z,Bunker Evolved,kidbee85-beep,Sound (Felucca family),https://github.com/kidbee85-beep/bunker-evolved,tag v1.0.0
+2026-10-17T00:49Z,unibox,chinotto1,Sound (independent),https://github.com/chinotto1/unibox,first commit
 2026-10-17T08:32Z,SIDOU,Denis Sablic (dsablic),Sound (independent),https://github.com/dsablic/sidou,tag v0.2.0-m2-preview
 2026-10-17T09:35Z,fm1-radio,Charles Vestal,Games and experiments,https://github.com/charlesvestal/fm1-radio,tag v1.0
 2026-10-17T10:12Z,Haave,thebrodi,Sound (Felucca family),https://github.com/thebrodi/fm1-haave,first own commit
 2026-10-17T11:50Z,Speak37,genkigenki,Sound (independent),https://github.com/genkigenki/Speak37,tag v1.0
+2026-10-17T12:06Z,ROM-1,devrvega,Sound (independent),https://github.com/devrvega/ROM-1,tag v0.1.0
 2026-10-17T15:44Z,Vector37,genkigenki,Sound (independent),https://github.com/genkigenki/Vector37,tag v0.3
 2026-10-17T15:54Z,Carnac OS,OrbVorgis (Owen Kirby),Sound (independent),https://github.com/OwenKirby/carnac-os,tag v0.9.0
 2026-10-17T18:03Z,CS-1,twochannels,Sound (independent),https://github.com/twochannels/CS-1,tag v0.3.0
+2026-10-17T19:00Z,RAMBEAVER,adamcharleswilsonmusic-code,Sound (independent),https://github.com/adamcharleswilsonmusic-code/RAMBEAVER,tag v745
 2026-10-17T19:15Z,FM-1 Pocket Guitar,xMagElonx,Sound (M-VAVE fm1_open family),https://github.com/xMagElonx/fm1-guitar,tag b1.6.1
 2026-10-17T19:56Z,GR!MM,GRiMMBIENT,Sound (Felucca family),https://github.com/GRiMMBIENT/grimm,tag v1.0
+2026-10-17T19:56Z,riddim-fm1,saulofilho,Sound (independent),https://github.com/saulofilho/riddim-fm1,first commit
 2026-10-17T20:37Z,AmbWave,mentalcells,Sound (Felucca family),https://github.com/mentalcells/ambwave,tag v0.1.0
 2026-10-17T21:15Z,B1 Drawbar Organ,Joppe Sikken (SikkenWorks),Sound (independent),https://github.com/SikkenWorks/B1-Drawbar-Organ,tag V2.5beta
 2026-10-17T21:33Z,Shine On,Sven Trogus (zvenson),Sound (independent),https://github.com/zvenson/shineon,tag v1.0
@@ -151,6 +180,7 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-18T19:28Z,FM1 Betis Mode,cotrino,Sound (independent),https://github.com/cotrino/fm1-betis-mode,first commit
 2026-10-18T19:37Z,Doom FM-1 / SMK,Chance The Maker,Games and experiments,https://github.com/ChanceTheMaker/doom-fm1-smk,tag smk-flash-compat-17
 2026-10-18T19:37Z,GameDude,Chance The Maker,Games and experiments,https://github.com/ChanceTheMaker/gamedude-fm1-smk,tag smk-flash-compat-952
+2026-10-18T19:37Z,NESynth-FM1-SMK,ChanceTheMaker,Sound (independent),https://github.com/ChanceTheMaker/NESynth-FM1-SMK,tag smk-flash-compat-970
 2026-10-18T19:47Z,Mutable Dreams,Christoph Link (Kid Bunka / kidbee85-beep),Sound (independent),https://github.com/kidbee85-beep/mutable-dreams,tag v1.0
 2026-10-18T21:41Z,BOP-1,devrvega,Sound (independent),https://github.com/devrvega/BOP-1,tag v0.1.0
 2026-10-18T22:23Z,Selva1,deabrewcontato-code,Sound (independent),https://github.com/deabrewcontato-code/Selva1,tag v0.2.0
@@ -159,8 +189,10 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-19T06:39Z,Prysm,Nicholas Pratt,Sound (independent),https://github.com/NicholasPratt/Prysm,tag v0.2
 2026-10-19T07:01Z,Bigorna,Nuno Zimas (nzimas),Sound (independent),https://github.com/nzimas/bigorna,first commit
 2026-10-19T11:21Z,FN ACID,Electro-Dig,Sound (independent),https://github.com/Electro-Dig/function-acid-fw,first own commit
+2026-10-19T13:09Z,RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1,karlalex732-dotcom,Sound (independent),https://github.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1,tag v0.5.1-alpha
 2026-10-19T13:28Z,Caravel,bonszaimusic,Sound (Felucca family),https://github.com/bonszaimusic/caravel,tag v0.1.0
 2026-10-19T15:05Z,Ravel FM-1,De-Pattern,Sound (SLOOP family),https://github.com/De-Pattern/Ravel_FM1,tag v0.3.1
+2026-10-19T16:39Z,crate-fm1,zisonzishen,Sound (independent),https://github.com/zisonzishen/crate-fm1,first commit
 2026-10-19T17:20Z,fm1-gm,jartificer,Sound (independent),https://github.com/jartificer/fm1-gm,tag v0.8.0
 2026-10-19T17:56Z,LOOM-8,Charles Vestal,Sound (independent),https://github.com/charlesvestal/fm1-loom,tag v0.5-beta
 2026-10-19T19:40Z,FM-PLAITS,Narti-Live,Sound (M-VAVE fm1_open family),https://github.com/Narti-Live/fm1-fm-plaits,first commit
@@ -170,6 +202,8 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-19T22:15Z,Bytemania,llozd,Sound (independent),https://github.com/llozd/bytemania,tag v0.1
 2026-10-19T23:34Z,Felucca Wavetable Odeath Mod,gybe808-dotcom,Sound (Felucca family),https://github.com/gybe808-dotcom/FeluccaWavetableOdeathMod,first commit
 2026-10-20T04:07Z,ESTAMPIE,ocean,Sound (Felucca family),https://github.com/ocean/estampie,tag v0.2.0
+2026-10-20T05:22Z,fm1-beets,mattb,Sound (independent),https://github.com/mattb/fm1-beets,first commit
+2026-10-20T09:30Z,chipbox,pbarilla,Sound (independent),https://github.com/pbarilla/chipbox,tag v0.1.0-alpha
 2026-10-20T19:08Z,TRIBE (fm1-tribe),Alexandre Piel (apiel),Sound (Felucca family),https://github.com/apiel/fm1-tribe,tag v0.2-beta
 2026-10-20T19:24Z,Modular One,bunglesociety,Sound (Felucca family),https://github.com/bunglesociety/modular-one,tag v0.1-beta
 2026-10-20T19:54Z,OrganVave-1,ruppert,Sound (Felucca family),https://github.com/ruppert/organvave-1,first own commit
@@ -177,111 +211,709 @@ first_seen_utc,firmware,author,family,link,evidence
 2026-10-20T20:38Z,FMLarynx,ejtb76,Platform,https://github.com/ejtb76/FMLarynx,tag v0.1
 2026-10-20T22:27Z,Gnomad Synth V1,Kyle Palaniuk,Sound (Felucca family),https://github.com/kpalaniuk/gnomad-firmware,tag v1.0.0-r12
 2026-10-21T05:24Z,Haunted FM-1,davidpryan,Sound (Felucca family),https://github.com/davidpryan/haunted-fm1,tag v0.1
+2026-10-21T05:53Z,FM-Tracker,drok123,Sound (independent),https://github.com/drok123/FM-Tracker,first commit
+2026-10-21T12:16Z,AEther,twaroshinto,Sound (independent),https://github.com/twaroshinto/AEther,first commit
 2026-10-21T13:15Z,NCC (Novation Circuit Companion),fenderberg,Sound (Felucca family),https://github.com/fenderberg/fm1-nc-companion,tag v0.1
 2026-10-21T13:26Z,NIGHTFALL,SylarPu-X,Sound (independent),https://github.com/SylarPu-X/nightfall-fm1,tag v0.1.0-green2-experimental
+2026-10-21T15:29Z,drift-fm1,I-am-MaxPower,Sound (independent),https://github.com/I-am-MaxPower/drift-fm1,first commit
 2026-10-21T21:13Z,LAUNCHPARTY,megagott,Sound (SLOOP family),https://github.com/megagott/launchparty-fm1,tag v0.3.2-public
+2026-10-21T21:30Z,hera-fm1,benbadio,Sound (independent),https://github.com/benbadio/hera-fm1,tag v1.0
 2026-10-21T21:37Z,MIDIMON,ignis32,Sound (independent),https://github.com/ignis32/midimonitor_fm1,tag v0.1
+2026-10-21T21:37Z,fm1-harmonica,jsopdebeeck,Sound (independent),https://github.com/jsopdebeeck/fm1-harmonica,first commit
 2026-10-21T21:55Z,WitchBox,davidpryan,Sound (independent),https://github.com/davidpryan/witchbox,first commit
+2026-10-21T21:59Z,IVee,awolace,Sound (independent),https://github.com/awolace/IVee,first commit
 2026-10-21T22:03Z,Videodrome,Leeman1982,Sound (SLOOP family),https://github.com/Leeman1982/sloop-fm1,first own commit
 2026-10-21T23:29Z,Synthesthetic,michaeljsmalley,Sound (SLOOP family),https://github.com/michaeljsmalley/synthesthetic,tag v0.1-beta
 2026-10-22T02:14Z,fm1-amy / X0X AMY,Dan Ellis (dpwe),Sound (Felucca family),https://github.com/dpwe/fm1-amy,first own commit
 2026-10-22T03:04Z,Rainbow mode,joshbartlettband-web,Sound (Felucca family),https://github.com/joshbartlettband-web/felucca-rainbow,tag fm1-rescue-test
+2026-10-22T06:50Z,brutal-fm,hiroikezawa,Sound (independent),https://github.com/hiroikezawa/brutal-fm,tag v0.1.4
 2026-10-22T07:35Z,RemoteFM1,Quixotic7,Games and experiments,https://github.com/Quixotic7/RemoteFM1,tag native-v1
 2026-10-22T08:37Z,Neverhood for FM-1,snpwball,Games and experiments,https://github.com/snpwball/fm1-neverhood,first commit
+2026-10-22T12:28Z,MODELAR,hirakos999,Sound (independent),https://github.com/hirakos999/MODELAR,tag v0.3
+2026-10-22T13:04Z,analogBEAST,dzwerg,Sound (independent),https://github.com/dzwerg/analogBEAST,tag v1.0
+2026-10-22T13:13Z,chip-fm1,jeffwebb-to,Sound (independent),https://github.com/jeffwebb-to/chip-fm1,first commit
+2026-10-22T15:08Z,fm1-luogu,Reytian,Sound (independent),https://github.com/Reytian/fm1-luogu,tag v0.1
 2026-10-23T01:05Z,Fart Machine One,adamcharleswilsonmusic-code,Games and experiments,https://github.com/adamcharleswilsonmusic-code/Fart-Machine-One,tag V1.1.0
+2026-10-23T02:09Z,oplbox,LXXero,Sound (independent),https://github.com/LXXero/oplbox,tag v0.1
+2026-10-23T11:33Z,scintilla-fm1,joakimeriksson,Sound (independent),https://github.com/joakimeriksson/scintilla-fm1,tag v0.1
 2026-10-23T13:07Z,FRASIL,styvesgoupil,Sound (independent),https://github.com/styvesgoupil/frasil,tag v1.0
+2026-10-23T16:00Z,drift-fm1,FBNFRTG,Sound (Felucca family),https://github.com/FBNFRTG/drift-fm1,tag v0.8
+2026-10-23T17:12Z,norilsk,nzimas,Sound (independent),https://github.com/nzimas/norilsk,first commit
 2026-10-23T19:00Z,Saadet,keremimo,Sound (Felucca family),https://github.com/keremimo/saadet,tag v0.1.0
+2026-10-23T20:48Z,fm1-delrio,jsopdebeeck,Sound (independent),https://github.com/jsopdebeeck/fm1-delrio,tag v0.2
+2026-10-23T21:04Z,My-Name-is-Mod,yentzee,Sound (independent),https://github.com/yentzee/My-Name-is-Mod,first commit
+2026-10-23T21:50Z,bongo-cat-studio,ImpossibleKnot,Sound (Felucca family),https://github.com/ImpossibleKnot/bongo-cat-studio,tag v0.4.0-rc1
+2026-10-24T01:48Z,album-fm1,joshbartlettband-web,Sound (independent),https://github.com/joshbartlettband-web/album-fm1,first commit
+2026-10-24T02:13Z,pinhead,TruBitTech,Sound (independent),https://github.com/TruBitTech/pinhead,first commit
 2026-10-24T07:02Z,FIZZ,Quixotic7,Sound (independent),https://github.com/Quixotic7/FIZZ,tag v0.11.0-beta.1
+2026-10-24T09:12Z,fm1-cofrade,cotrino,Sound (independent),https://github.com/cotrino/fm1-cofrade,first commit
 2026-10-24T15:22Z,MOPE-1,slothpallas,Sound (FoMni family),https://github.com/slothpallas/mope-1,tag v0.1.0
+2026-10-24T21:34Z,fm1-insert-coin,DarkHelmet67,Sound (independent),https://github.com/DarkHelmet67/fm1-insert-coin,first commit
+2026-10-24T23:08Z,fm1-keyboard-academy,chmess,Sound (M-VAVE fm1_open family),https://github.com/chmess/fm1-keyboard-academy,tag v0.1.0
 2026-10-25T00:36Z,MONO2K,Iñigo Hernández (InigoHernandez),Sound (independent),https://github.com/InigoHernandez/mono2k,tag v0.1
+2026-10-25T00:40Z,FM1-Field,AveyCole,Sound (independent),https://github.com/AveyCole/FM1-Field,first commit
 2026-10-25T04:12Z,MASIF,thecemeterygates,Sound (SLOOP family),https://github.com/thecemeterygates/masif-fm1,tag v0.1
 2026-10-25T07:14Z,fm1-dock,Joakim Eriksson,Platform,https://github.com/joakimeriksson/fm1-dock,tag v0.4
 2026-10-25T09:20Z,Monohull,markterm,Sound (independent),https://github.com/markterm/monohull,tag v0.1.0
 2026-10-25T09:43Z,Blue Hare,TristanoSuriani,Sound (Felucca family),https://github.com/TristanoSuriani/fel-tracker,tag v0.40.0
+2026-10-25T11:15Z,noct-fm,Joolo09,Sound (independent),https://github.com/Joolo09/noct-fm,first commit
+2026-10-25T13:15Z,demake-synth,InigoHernandez,Sound (independent),https://github.com/InigoHernandez/demake-synth,tag v0.4.11
+2026-10-25T13:16Z,makohai,delirioux,Sound (independent),https://github.com/delirioux/makohai,tag v1.0
+2026-10-25T15:42Z,tonic-fm1,RahelPuest,Sound (independent),https://github.com/RahelPuest/tonic-fm1,tag v0.12
 2026-10-25T18:22Z,PERF-1,deamonSLINKY,Sound (AMB-1 family),https://github.com/deamonSLINKY/PERF-1,tag v0.13.0
+2026-10-25T20:29Z,Mini-Vision,eldontyrellcorp,Sound (independent),https://github.com/eldontyrellcorp/Mini-Vision,tag minivision-1.0.0
+2026-10-25T21:06Z,virtuox-mvave-fm1,telespial,Sound (independent),https://github.com/telespial/virtuox-mvave-fm1,first commit
+2026-10-25T21:19Z,Arctic-scream-FM-1,PolarPatch,Sound (Felucca family),https://github.com/PolarPatch/Arctic-scream-FM-1,tag v1.0
+2026-10-25T22:08Z,fm1-sid,joakimeriksson,Sound (independent),https://github.com/joakimeriksson/fm1-sid,tag v0.3
+2026-10-26T00:21Z,tastywaves,marksweiss,Sound (independent),https://github.com/marksweiss/tastywaves,tag v1.0.0
+2026-10-26T06:28Z,quod,tulpasoftworks,Sound (independent),https://github.com/tulpasoftworks/quod,tag v0.1
+2026-10-26T08:02Z,amaru-os,MarcoCasanova00,Sound (independent),https://github.com/MarcoCasanova00/amaru-os,first commit
+2026-10-26T14:53Z,SynthMaven,KingXeryus,Sound (independent),https://github.com/KingXeryus/SynthMaven,tag v2.0
 2026-10-26T16:30Z,COSMOS,Gadlele,Sound (independent),https://github.com/Gadlele/COSMOS,first commit
+2026-10-26T21:21Z,guitchordi,stoogs,Sound (independent),https://github.com/stoogs/guitchordi,tag v0.1.0-beta.1
+2026-10-26T21:23Z,FM1-Phase-2,JoshCowley,Sound (independent),https://github.com/JoshCowley/FM1-Phase-2,first commit
+2026-10-26T21:23Z,MODFM1,JoshCowley,Sound (independent),https://github.com/JoshCowley/MODFM1,first commit
+2026-10-27T00:51Z,Emerald-YM,CaspiusLabs,Sound (independent),https://github.com/CaspiusLabs/Emerald-YM,tag v0.3.1
+2026-10-27T03:01Z,fm1-j6,JackieAlacrity2373,Sound (independent),https://github.com/JackieAlacrity2373/fm1-j6,tag v1.0.0
 2026-10-27T06:38Z,Elixir,Dan Majka (dmajka),Sound (Felucca family),https://github.com/dmajka/elixir,tag v0.15
+2026-10-27T09:49Z,fm1-berlinan,jiripisa,Sound (independent),https://github.com/jiripisa/fm1-berlinan,tag v0.5
+2026-10-27T10:42Z,mutable-dreams-ghoul-site,alexwlloyd,Sound (independent),https://github.com/alexwlloyd/mutable-dreams-ghoul-site,first commit
+2026-10-27T11:41Z,BEETLE-BLUE,SikkenWorks,Sound (independent),https://github.com/SikkenWorks/BEETLE-BLUE,tag V0.94
+2026-10-27T12:53Z,mnm1,galfaroth,Sound (Felucca family),https://github.com/galfaroth/mnm1,tag v1.0.1
 2026-10-27T21:10Z,GLITCH,ttreu,Sound (independent),https://github.com/ttreu/fm1-glitch,tag v0.1.0-beta
+2026-10-28T02:01Z,nsx39-fm1-firmware,AL-255,Sound (independent),https://github.com/AL-255/nsx39-fm1-firmware,tag v0.0.1
+2026-10-28T05:36Z,kitten-synths,BlackKittenDevices,Sound (SLOOP family),https://github.com/BlackKittenDevices/Kitten-Synths,tag v2.8-kitten.2
+2026-10-28T08:32Z,nauclerus,Mr-Roboto,Sound (independent),https://github.com/Mr-Roboto/nauclerus,tag v0.25.0
+2026-10-28T10:00Z,fm1-nachtfahrt,FartyPants,Sound (AMB-1 family),https://github.com/FartyPants/fm1-nachtfahrt,tag v0.9.0
 2026-10-28T10:21Z,SPAMPY,Spampy-Droid,Sound (SLOOP family),https://github.com/Spampy-Droid/SPAMPY-0.0-r949,tag r949
+2026-10-28T14:37Z,spellbox,pjac1810,Sound (independent),https://github.com/pjac1810/spellbox,tag v0.3
+2026-10-28T15:39Z,XMOD,KotMorderca,Sound (independent),https://github.com/KotMorderca/XMOD,tag v1.0.0
+2026-10-28T15:44Z,ptfm,hitosu,Sound (independent),https://github.com/hitosu/ptfm,tag v0.26
+2026-10-28T16:32Z,vapor-loop,Execode765,Sound (independent),https://github.com/Execode765/vapor-loop,first commit
+2026-10-28T19:59Z,fm1-boardwalk,charlesvestal,Sound (independent),https://github.com/charlesvestal/fm1-boardwalk,tag v0.9
+2026-10-28T21:22Z,sqrl-1,hed0rah,Sound (independent),https://github.com/hed0rah/sqrl-1,tag v1.0.0
+2026-10-28T22:15Z,dwnlo,jeffwebb-to,Sound (Felucca family),https://github.com/jeffwebb-to/dwnlo,tag v0.1-beta
+2026-10-28T22:37Z,fm1-sidj,thomasj,Sound (independent),https://github.com/thomasj/fm1-sidj,tag v1.0.0
+2026-10-29T00:58Z,typhoon_fm1,ignis32,Sound (independent),https://github.com/ignis32/typhoon_fm1,tag v0.3
+2026-10-29T00:59Z,Dungeon-Tracker,BourbonWX,Games and experiments,https://github.com/BourbonWX/Dungeon-Tracker,tag v1.0.0
+2026-10-29T00:59Z,dungeon-tracker,BourbonWX,Games and experiments,https://github.com/BourbonWX/Dungeon-Tracker,tag v1.0.0
+2026-10-29T01:54Z,kitten-rack,BlackKittenDevices,Sound (independent),https://github.com/BlackKittenDevices/kitten-rack,tag v0.1.0
+2026-10-29T10:30Z,daurade,delirioux,Sound (independent),https://github.com/delirioux/daurade,tag v0.1
 2026-10-29T10:35Z,Tuna,delirioux,Sound (Felucca family),https://github.com/delirioux/tuna,tag v1.0
+2026-10-29T10:37Z,sill,delirioux,Sound (independent),https://github.com/delirioux/sill,tag v0.4.1
+2026-10-29T10:41Z,flyfish,delirioux,Sound (independent),https://github.com/delirioux/flyfish,tag v1.0.3
+2026-10-29T10:49Z,ferrum,MikeeTeevee,Sound (independent),https://github.com/MikeeTeevee/ferrum,first commit
+2026-10-29T11:40Z,tidepool-fm1,pjh-133,Sound (independent),https://github.com/pjh-133/tidepool-fm1,tag v1.0.1
 2026-10-29T12:19Z,BB1,Texas Radio & The Big Beat,Sound (Felucca family),https://github.com/TexasRADIO/bb1-firmware,tag v1.2
+2026-10-29T14:13Z,jam-playground,BunnyOrchard,Sound (independent),https://github.com/BunnyOrchard/jam-playground,tag jam-1.2.0
 2026-10-29T21:38Z,ARPHONY,ttreu,Sound (independent),https://github.com/ttreu/fm1-arphony,tag v0.2.0-beta
 2026-10-29T21:38Z,GLIDER,ttreu,Sound (M-VAVE fm1_open family),https://github.com/ttreu/fm1-glider,tag v0.4.0-beta
+2026-10-29T22:04Z,fm1-yoga,michamilz,Sound (independent),https://github.com/michamilz/fm1-yoga,tag v1.0-rc1
+2026-10-29T22:52Z,bass-something-2,imijes,Sound (independent),https://github.com/imijes/bass-something-2,tag v0.1
 2026-10-29T23:42Z,Penumbra,MadMooneyham,Sound (independent),https://github.com/MadMooneyham/Penumbra,tag v1.0
+2026-10-30T00:03Z,smileyface,pbarilla,Sound (independent),https://github.com/pbarilla/smileyface,tag v0.0.1-beta
+2026-10-30T01:50Z,Opslix,FroggyDenim,Sound (independent),https://github.com/FroggyDenim/Opslix,first commit
+2026-10-30T03:34Z,vesper-fm1,fatcatstudios-hub,Sound (independent),https://github.com/fatcatstudios-hub/vesper-fm1,tag vesper-1.1.0
+2026-10-30T07:47Z,fm1-sampler,ferluht,Sound (independent),https://github.com/ferluht/fm1-sampler,tag v0.10
 2026-10-30T09:05Z,CHOPPAH,profikid,Sound (independent),https://github.com/profikid/fm1-break-choppah,tag v0.1
 2026-10-30T16:45Z,KARMA,eatyourgreensstudio-dotcom,Sound (SLOOP family),https://github.com/eatyourgreensstudio-dotcom/karma-fm1,tag v3.0
+2026-10-30T17:56Z,hawk-chua,Plieuw,Sound (independent),https://github.com/Plieuw/hawk-chua,tag v1.0
+2026-10-30T17:56Z,hawk-chua,Plieuw,Sound (independent),https://github.com/Plieuw/hawk-chua,tag v1.0
 2026-10-30T18:20Z,CYMA-1,TEG-Lizard-Man,Sound (independent),https://github.com/TEG-Lizard-Man/cyma-1,tag v1.1.3
+2026-10-30T18:20Z,fm1-smsggdj,little-scale,Sound (independent),https://github.com/little-scale/fm1-smsggdj,tag v0.1.0
 2026-10-30T18:35Z,Beetroot Tempura,CallieSchmallie,Sound (independent),https://github.com/CallieSchmallie/Beetroot-tempura,first commit
+2026-10-30T18:51Z,K-Glitch,Guizmoh,Sound (Felucca family),https://github.com/Guizmoh/K-Glitch,first commit
+2026-10-30T20:05Z,FM-23,MarcoCasanova00,Sound (independent),https://github.com/MarcoCasanova00/FM-23,first commit
 2026-10-30T22:02Z,AISLING,stephencummins,Sound (AMB-1 family),https://github.com/stephencummins/fm1-aisling,tag v0.1
+2026-10-30T22:44Z,fm-1-impressionism,darrenjaworski,Sound (Felucca family),https://github.com/darrenjaworski/fm-1-impressionism,tag 0.0.1-1793400170-7c555fc
+2026-10-31T08:07Z,fm1-atmosphere-os,codemtm,Sound (independent),https://github.com/codemtm/FM1-Atmosphere-OS,tag v1.0
+2026-10-31T12:38Z,lsdj-burrito-src,dreamsofbacon,Sound (independent),https://github.com/dreamsofbacon/lsdj-burrito-src,tag v0.9.96
+2026-11-01T00:44Z,RUPTURE,SikkenWorks,Sound (independent),https://github.com/SikkenWorks/RUPTURE,tag V1.33
+2026-11-01T02:55Z,numetal-skratchmaster-pro-fm1,mhellar,Sound (independent),https://github.com/mhellar/numetal-skratchmaster-pro-fm1,tag v3.0
+2026-11-01T03:20Z,lvm-wanderer-fm1,spinnicholas,Sound (independent),https://github.com/spinnicholas/lvm-wanderer-fm1,tag v0.9.0-wip
+2026-11-01T05:45Z,Dark-1,sparky480v,Sound (independent),https://github.com/sparky480v/Dark-1,tag v1.0.1
 2026-11-01T09:24Z,MOONDAW,jaeggerr,Sound (independent),https://github.com/jaeggerr/moondaw-fm1,tag v0.1
 2026-11-01T09:41Z,FM1-TRAX,jartificer,Sound (independent),https://github.com/jartificer/fm1-trax,tag v0.9.0
 2026-11-01T10:13Z,Amenity,ejtb76,Sound (independent),https://github.com/ejtb76/amenity,tag v1.0.0
+2026-11-01T10:34Z,fm1-ripple,charlesvestal,Sound (independent),https://github.com/charlesvestal/fm1-ripple,tag v0.1
+2026-11-01T13:26Z,theory1,wave00066,Sound (independent),https://github.com/wave00066/theory1,tag v0.1-beta
 2026-11-01T13:42Z,FM1-Wave,johnskiller,Sound (independent),https://github.com/johnskiller/fm1-wave,first commit
+2026-11-01T16:31Z,uranus88,hagan66,Sound (independent),https://github.com/hagan66/uranus16,first commit
+2026-11-01T18:21Z,OSR-1,OSR-Experiment,Sound (independent),https://github.com/OSR-Experiment/OSR-1,tag v1.0.0
+2026-11-01T21:42Z,boopbox,Josh-McFarlin,Sound (independent),https://github.com/Josh-McFarlin/boopbox,tag v1.3.0
+2026-11-01T22:08Z,keystep-one,dzwerg,Sound (independent),https://github.com/dzwerg/keySTEP-ONE,tag v0.5.35-beta
+2026-11-01T23:14Z,Arcturus-S6,zeptosecond-dsp,Sound (independent),https://github.com/zeptosecond-dsp/Arcturus-S6,tag v1.7
+2026-11-02T00:10Z,bliss-box,Manzanita-Research,Sound (independent),https://github.com/Manzanita-Research/bliss-box,first commit
+2026-11-02T00:52Z,fmfm,mpancia,Sound (independent),https://github.com/mpancia/fmfm,tag v1.0.0
+2026-11-02T03:17Z,fm1-gio,GuinanNo1,Sound (independent),https://github.com/GuinanNo1/fm1-gio,tag v0.1-alpha
+2026-11-02T03:17Z,fm1-gio,GuinanNo1,Sound (independent),https://github.com/GuinanNo1/fm1-gio,tag v0.1-alpha
+2026-11-02T09:18Z,JAN3000-M-Wave-Firmware,JanSchulten,Sound (Felucca family),https://github.com/JanSchulten/JAN3000-M-Wave-Firmware,tag v0.1-alpha
+2026-11-02T13:49Z,bocjuhn,IanP06,Sound (independent),https://github.com/IanP06/bocjuhn,tag v1.0.0-rc6
+2026-11-02T13:54Z,quasar,nzimas,Sound (independent),https://github.com/nzimas/quasar,first commit
+2026-11-02T14:19Z,dog5,vincentzsk-prod,Sound (independent),https://github.com/vincentzsk-prod/dog5,tag build-deps-v1
 2026-11-02T21:02Z,QUADRO,matttallison,Sound (independent),https://github.com/matttallison/quadro-fm1,tag 1.0
+2026-11-02T21:27Z,riddim-roots-fm1,tskorbenko,Sound (independent),https://github.com/tskorbenko/riddim-roots-fm1,first commit
+2026-11-02T23:04Z,pulhra_main,646timur-cell,Sound (independent),https://github.com/646timur-cell/pulhra_main,tag v1.5.1
+2026-11-03T01:32Z,Chrome-Boy-Studio-Portable,ColdChrome,Sound (independent),https://github.com/ColdChrome/Chrome-Boy-Studio-Portable,first commit
+2026-11-03T06:41Z,fouroboros-v1-installer,Ignignot,Sound (independent),https://github.com/Ignignot/fouroboros-v1-installer,first commit
+2026-11-03T07:00Z,fm1-maestro,node56,Sound (independent),https://github.com/node56/fm1-maestro,first commit
+2026-11-03T07:37Z,pocketpoly,WisestWizard,Sound (independent),https://github.com/WisestWizard/pocketpoly,first commit
+2026-11-03T08:13Z,Quorum,zeptosecond-dsp,Sound (independent),https://github.com/zeptosecond-dsp/Quorum,tag v1.0
 2026-11-03T08:48Z,ECHOFIELD,Philip-Bos,Sound (independent),https://github.com/Philip-Bos/echofield-fm1,tag v0.2.8
+2026-11-03T10:26Z,fm1-piano,FartyPants,Sound (AMB-1 family),https://github.com/FartyPants/fm1-piano,first commit
+2026-11-03T14:06Z,MPFM1,MichaelAPerry,Sound (independent),https://github.com/MichaelAPerry/MPFM1,tag v0.2-beta
 2026-11-03T15:07Z,Veffbox,galfaroth,Sound (Felucca family),https://github.com/galfaroth/veffbox,tag v0.2.2
+2026-11-03T15:13Z,fm1-midi-processor,MidiHax,Sound (independent),https://github.com/MidiHax/fm1-midi-processor,tag v0.1.0
+2026-11-03T15:44Z,OPLBend-Tracker,AudrenThibault,Sound (independent),https://github.com/AudrenThibault/OPLBend-Tracker,tag OPLBendTracker
+2026-11-03T16:40Z,tack,oikoaudio,Sound (independent),https://github.com/oikoaudio/tack,tag v0.9.0
+2026-11-03T19:55Z,FM1-Lab,albinoIguana,Sound (independent),https://github.com/albinoIguana/FM1-Lab,first commit
+2026-11-03T23:34Z,clatter-pocket,clickysteve,Sound (independent),https://github.com/clickysteve/clatter-pocket,tag v1.0.0
+2026-11-04T03:13Z,gnomnom,WisestWizard,Sound (independent),https://github.com/WisestWizard/gnomnom,first commit
 2026-11-04T07:24Z,FM-1 Midi-Mania,shan-sherif,Games and experiments,https://github.com/shan-sherif/fm-1-midi-mania,tag v0.1.0
 2026-11-04T13:59Z,Miku-FM,MichaelAPerry,Sound (independent),https://github.com/MichaelAPerry/MIKU-FM1,tag v0.6
+2026-11-04T14:16Z,ARTIHIVE,KHAVld,Sound (independent),https://github.com/KHAVld/ARTIHIVE,tag artihive-2.0.0
+2026-11-04T15:05Z,FM1-Mighty-Arp,NickCulbertson,Sound (independent),https://github.com/NickCulbertson/FM1-Mighty-Arp,tag v1.0-beta1
+2026-11-04T16:31Z,skiff-atlatl,LIkst4,Sound (independent),https://github.com/LIkst4/skiff-atlatl,tag build-atlatl-dev
 2026-11-04T16:32Z,OG Synth,mikejohnsonbeats,Sound (independent),https://github.com/mikejohnsonbeats/OG-Synth-source,tag v1.0.0
 2026-11-04T19:04Z,Microton,odshech,Sound (independent),https://github.com/odshech/microton,first commit
+2026-11-04T22:22Z,sardine,delirioux,Sound (independent),https://github.com/delirioux/sardine,tag v0.6
+2026-11-05T03:20Z,AQUORA,CodingSlapfu,Sound (independent),https://github.com/CodingSlapfu/AQUORA,tag v0.6.0
 2026-11-05T07:35Z,B3 ORGAN,R-Jeb,Sound (independent),https://github.com/R-Jeb/setBfree-fm1,tag v0.1
+2026-11-05T16:43Z,voicetest,Plieuw,Sound (independent),https://github.com/Plieuw/voicetest,first commit
+2026-11-05T16:58Z,fm1-ocarina,charlesvestal,Sound (independent),https://github.com/charlesvestal/fm1-ocarina,tag v0.9
+2026-11-05T20:02Z,Ombak,MadMooneyham,Sound (independent),https://github.com/MadMooneyham/Ombak,tag v0.1.5
+2026-11-05T22:16Z,CULTBOX,beatcult,Sound (independent),https://github.com/beatcult/CULTBOX,tag v1.2
+2026-11-05T22:27Z,siren-fm1,isod89,Sound (SLOOP family),https://github.com/isod89/siren-fm1,tag v0.9.1
 2026-11-06T00:37Z,DX747,esbenvb,Sound (independent),https://github.com/esbenvb/fm1-dx747,tag v0.1
+2026-11-06T00:45Z,loaf-breaker,FLEXOR-R,Sound (independent),https://github.com/FLEXOR-R/loaf-breaker,tag loaf-v0.16
+2026-11-06T03:56Z,KIRA-9,CodingSlapfu,Sound (independent),https://github.com/CodingSlapfu/KIRA-9,first commit
+2026-11-06T08:16Z,fm1-relay,davidpryan,Sound (independent),https://github.com/davidpryan/fm1-relay,tag v0.1
+2026-11-06T12:10Z,BBL-JAM-BOX,UnkleBlairy,Sound (Felucca family),https://github.com/UnkleBlairy/BBL-JAM-BOX,tag v0.6.1-beta
+2026-11-06T12:40Z,phreak-fm1,dagnazty,Sound (independent),https://github.com/dagnazty/phreak-fm1,tag v1.9
+2026-11-06T13:00Z,Rhythmer,jazzyrhythmer,Sound (Felucca family),https://github.com/jazzyrhythmer/rhythmer,tag v0.1.0-beta.1
+2026-11-06T17:41Z,pinktrombone-fm1,stefanolofsson,Sound (independent),https://github.com/stefanolofsson/pinktrombone-fm1,tag v0.1
+2026-11-06T18:42Z,FM1-Animatek,animatek,Sound (independent),https://github.com/animatek/FM1-Animatek,tag atek303-v1.0
+2026-11-06T19:03Z,coqui-fm1,saulofilho,Sound (independent),https://github.com/saulofilho/coqui-fm1,tag v1.0
 2026-11-07T01:20Z,CORD,chasedeanda,Sound (independent),https://github.com/chasedeanda/cord-fm1,tag v0.6-chase4
+2026-11-07T01:26Z,vibe-link,zvenson,Sound (independent),https://github.com/zvenson/vibe-link,tag v0.1
+2026-11-07T07:44Z,frown-of-misery-1,arxdukalis,Sound (independent),https://github.com/arxdukalis/frown-of-misery-1,first commit
+2026-11-07T07:54Z,drumlab,pbarilla,Sound (independent),https://github.com/pbarilla/drumlab,tag v0.1.0-beta
+2026-11-07T13:28Z,fm1-x0x,copych,Sound (Felucca family),https://github.com/copych/fm1-x0x,first own commit
 2026-11-07T14:15Z,Patchwerk,MattKuebrich,Platform,https://github.com/MattKuebrich/patchwerk,tag v1.0.0
+2026-11-07T15:43Z,fm1-anatomix-voxinator,profikid,Sound (independent),https://github.com/profikid/fm1-anatomix-voxinator,tag v0.1
+2026-11-07T18:00Z,jamtrack-fm1,Philip-Bos,Sound (independent),https://github.com/Philip-Bos/jamtrack-fm1,tag v0.1
+2026-11-07T20:24Z,fm1-audio-router,maxravedj,Sound (independent),https://github.com/maxravedj/fm1-audio-router,tag v0.1.1
 2026-11-07T21:32Z,LILA,apiel,Sound (independent),https://github.com/apiel/fm1-lila,first commit
+2026-11-07T23:28Z,enjambre-fm1,capitanplaneta80-create,Sound (Felucca family),https://github.com/capitanplaneta80-create/enjambre-fm1,first commit
 2026-11-08T05:08Z,FIENDBOX,emilystgeist,Sound (Felucca family),https://github.com/emilystgeist/fiendbox,tag fiendbox-0.4
 2026-11-08T07:51Z,M-VAVE Pocket AMP Custom Firmware (Onyx),28spawn,Sound (independent),https://github.com/28spawn/Pocket-Onyx,tag v1.18
 2026-11-08T07:51Z,M-VAVE Pocket AMP Custom Firmware (Onyx),28spawn,Sound (independent),https://github.com/28spawn/Pocket-Onyx,tag v1.18
+2026-11-08T08:26Z,fm-fam,davidamomusic,Sound (independent),https://github.com/davidamomusic/fm-fam,tag v0.19
 2026-11-08T10:03Z,SATIE-1,OCKM-STUDIO,Sound (independent),https://github.com/OCKM-STUDIO/SATIE-1,tag v0.1.0-beta
 2026-11-08T10:29Z,K-WASUB,Guizmoh,Sound (Felucca family),https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1,tag v1.1.01
+2026-11-08T12:55Z,Quantum-GammaWave,Guillel51,Sound (Felucca family),https://github.com/Guillel51/Quantum-GammaWave,tag v1.9.0
+2026-11-08T15:15Z,vegetal-fm1,capitanplaneta80-create,Sound (Felucca family),https://github.com/capitanplaneta80-create/vegetal-fm1,first commit
 2026-11-08T17:22Z,ReVo,gggguto,Sound (independent),https://github.com/gggguto/ReVo,tag v1.0.0
+2026-11-08T20:13Z,viscera,De-Pattern,Sound (independent),https://github.com/De-Pattern/viscera,tag v0.1.0
+2026-11-08T21:58Z,M-vance,bk40-home,Sound (independent),https://github.com/bk40-home/M-vance,tag v2.0
+2026-11-08T23:00Z,bloomy-fm1,gfcalvi,Sound (independent),https://github.com/gfcalvi/bloomy-fm1,first commit
+2026-11-08T23:09Z,roland,arxdukalis,Sound (Felucca family),https://github.com/arxdukalis/roland,first commit
+2026-11-09T00:14Z,fm1wheel,ograndebe,Sound (independent),https://github.com/ograndebe/fm1wheel,tag v0.2.1
+2026-11-09T00:35Z,piterfly,piotrwozniak,Sound (independent),https://github.com/piotrwozniak/piterfly,tag 1.0.0
+2026-11-09T00:42Z,fm1-botanica,larkindom,Sound (independent),https://github.com/larkindom/fm1-botanica,first commit
+2026-11-09T00:57Z,FMtribe,GuinanNo1,Sound (independent),https://github.com/GuinanNo1/FMtribe,tag v0.1-alpha
 2026-11-09T01:19Z,JamesOS,aarongrando,Sound (independent),https://github.com/aarongrando/JamesOS,tag v1.0a
+2026-11-09T01:51Z,jazzy,jazzyrhythmer,Sound (Felucca family),https://github.com/jazzyrhythmer/jazzy,tag v0.1.0-beta.1
+2026-11-09T02:42Z,91,superposition,Sound (independent),https://github.com/superposition/91,tag v0.1.0
+2026-11-09T04:49Z,kris-jangle,doohinkus,Sound (independent),https://github.com/doohinkus/kris-jangle,tag v0.3
+2026-11-09T06:16Z,form,HanzVolt,Sound (independent),https://github.com/HanzVolt/form,first commit
 2026-11-09T08:19Z,RetroDash,nasonliu,Games and experiments,https://github.com/nasonliu/retrodash,tag v0.1.0-beta
+2026-11-09T09:23Z,duodrone,pjac1810,Sound (independent),https://github.com/pjac1810/duodrone,tag v0.1
+2026-11-09T09:24Z,octodrone,pjac1810,Sound (independent),https://github.com/pjac1810/octodrone,tag v0.1
+2026-11-09T09:25Z,gridlight,pjac1810,Sound (independent),https://github.com/pjac1810/gridlight,tag v0.1
+2026-11-09T09:43Z,rhytm-sec-1,hamperj,Sound (independent),https://github.com/hamperj/rhytm-sec-1,tag v1.0.0
+2026-11-09T11:54Z,FM1-Ear-Trainer,copych,Sound (independent),https://github.com/copych/FM1-Ear-Trainer,tag v0.0.8
 2026-11-09T12:52Z,BAILE,arrastao,Sound (independent),https://github.com/arrastao/baile-fm1,tag v0.4.0-experimental
 2026-11-09T13:51Z,ARCADE RAT,jonludwig1234,Games and experiments,https://github.com/jonludwig1234/stack-trace-arcade-rat-fm1,tag v1.0.0
 2026-11-09T15:49Z,M-PYRE,HistoryOfSky,Sound (SLOOP family),https://github.com/HistoryOfSky/m-pyre,tag v1.0
+2026-11-09T19:19Z,fm1-moss,theowecker,Sound (independent),https://github.com/theowecker/fm1-moss,tag v0.1-beta
+2026-11-09T22:03Z,modular-koi,bunglesociety,Sound (independent),https://github.com/bunglesociety/modular-koi,tag v0.1-beta
+2026-11-09T23:23Z,beat-it,epidex,Sound (SLOOP family),https://github.com/epidex/beat-it,tag v1.2
+2026-11-09T23:45Z,MVAVE-FM1-Verbalizer,antfriend,Sound (independent),https://github.com/antfriend/MVAVE-FM1-Verbalizer,first commit
+2026-11-10T02:06Z,Hungry-Travis,adamcharleswilsonmusic-code,Sound (independent),https://github.com/adamcharleswilsonmusic-code/Hungry-Travis,tag fm1-797
+2026-11-10T03:59Z,XENOLITH,CaptainChronosis,Sound (independent),https://github.com/CaptainChronosis/XENOLITH,tag v1.0
+2026-11-10T04:10Z,nja-tack-fm1,NjamesZ,Sound (Felucca family),https://github.com/NjamesZ/nja-tack-fm1,tag v6.28-rc5
+2026-11-10T04:10Z,sloop-dub-fm1,altessproduction,Sound (independent),https://github.com/altessproduction/sloop-dub-fm1,tag v1.0.0
+2026-11-10T06:22Z,lilliput,nzimas,Sound (independent),https://github.com/nzimas/lilliput,first commit
+2026-11-10T08:46Z,jungle-os-fm1,RahelPuest,Sound (independent),https://github.com/RahelPuest/jungle-os-fm1,first commit
+2026-11-10T08:58Z,quartet,MammothCheese,Sound (independent),https://github.com/MammothCheese/quartet,tag v1.0
 2026-11-10T11:09Z,Compás 1.0,TexasRADIO,Sound (Felucca family),https://github.com/TexasRADIO/compas-firmware,tag compas-v1.0
+2026-11-10T13:56Z,glitchdrums-fm1,distraub,Sound (independent),https://github.com/distraub/glitchdrums-fm1,tag v0.17.6
+2026-11-10T15:02Z,compas-tekno,MarcoCasanova00,Sound (independent),https://github.com/MarcoCasanova00/compas-tekno,first commit
+2026-11-10T15:51Z,fm1-8p,ericdahl-dev,Sound (independent),https://github.com/ericdahl-dev/fm1-8p,first commit
+2026-11-10T20:42Z,bump-it,epidex,Sound (SLOOP family),https://github.com/epidex/bump-it,tag v1.0
+2026-11-10T21:01Z,cortex,guiatihe333,Sound (independent),https://github.com/guiatihe333/cortex,tag v1.5.21
+2026-11-10T21:29Z,DUB-BOX-FM1,altessproduction,Sound (independent),https://github.com/altessproduction/DUB-BOX-FM1,tag v1.0.0
+2026-11-10T21:29Z,playa,juan-ms2lab,Sound (independent),https://github.com/juan-ms2lab/playa,tag playa-v0.1
 2026-11-10T21:31Z,Guru-600,MarcGoudy,Sound (Felucca family),https://github.com/MarcGoudy/guru-600,tag v1.0
+2026-11-11T00:53Z,manta,delirioux,Sound (independent),https://github.com/delirioux/manta,tag v1.0
+2026-11-11T01:09Z,ASS-ID_FM1,altessproduction,Sound (independent),https://github.com/altessproduction/ASS-ID_FM1,tag v1.0
+2026-11-11T01:16Z,spooky-stable-v2,hvemnd,Sound (independent),https://github.com/hvemnd/spooky-stable-v2,first commit
+2026-11-11T04:55Z,wulzie,woolydawg5,Sound (independent),https://github.com/woolydawg5/wulzie,first commit
+2026-11-11T06:42Z,Mini-Ju08,eldontyrellcorp,Sound (independent),https://github.com/eldontyrellcorp/Mini-Ju08,tag mini-ju08-1.00
+2026-11-11T08:45Z,fm1vavehero,joakimskurk,Sound (independent),https://github.com/joakimskurk/fm1vavehero,tag v0.1
 2026-11-11T10:32Z,Pocket Band,elpabl0,Sound (independent),https://github.com/elpabl0/pocketband,tag v0.4
 2026-11-11T16:15Z,KIST,78Hz,Sound (independent),https://github.com/78Hz/kist,tag v0.1
+2026-11-11T16:45Z,FM1_AudioBase,stevexfer,Sound (independent),https://github.com/stevexfer/FM1_AudioBase,tag v0.1
+2026-11-11T18:49Z,fm1stardistroyer,joakimskurk,Sound (independent),https://github.com/joakimskurk/fm1stardistroyer,tag v0.1-test
+2026-11-11T19:00Z,fm1-sf2,mwedmark,Sound (independent),https://github.com/mwedmark/fm1-sf2,tag v0.5.2
+2026-11-11T19:06Z,fm-1,aviron3,Sound (independent),https://github.com/aviron3/fm-1,first commit
+2026-11-11T19:16Z,deepfield,WisestWizard,Sound (independent),https://github.com/WisestWizard/deepfield,tag 1.4
 2026-11-11T23:57Z,SPLITMILK,MammothCheese,Sound (independent),https://github.com/MammothCheese/SPLITMILK,tag v1.0
+2026-11-12T01:02Z,kriechstrom,Xforsa,Sound (independent),https://github.com/Xforsa/kriechstrom,tag v0.1
+2026-11-12T08:02Z,canon-4,davidpryan,Sound (independent),https://github.com/davidpryan/canon-4,first commit
+2026-11-12T08:02Z,ledger-4,davidpryan,Sound (independent),https://github.com/davidpryan/ledger-4,first commit
+2026-11-12T08:02Z,mycel-8,davidpryan,Sound (independent),https://github.com/davidpryan/mycel-8,first commit
+2026-11-12T08:02Z,regent-4,davidpryan,Sound (independent),https://github.com/davidpryan/regent-4,first commit
+2026-11-12T08:02Z,spool-4,davidpryan,Sound (independent),https://github.com/davidpryan/spool-4,first commit
+2026-11-12T08:02Z,terrace-8,davidpryan,Sound (independent),https://github.com/davidpryan/terrace-8,first commit
+2026-11-12T13:35Z,bb-bob-firmware,TexasRADIO,Sound (independent),https://github.com/TexasRADIO/bb-bob-firmware,tag r34
+2026-11-12T19:08Z,RudimentSeq-FM1,RudimentSeq,Sound (Felucca family),https://github.com/RudimentSeq/RudimentSeq-FM1,tag r0.1
+2026-11-12T20:24Z,gloam,davidpryan,Sound (independent),https://github.com/davidpryan/gloam,first commit
+2026-11-12T20:59Z,dayv-x,halfman73,Sound (independent),https://github.com/halfman73/dayv-x,tag v0.1
+2026-11-12T21:27Z,Manifold,stets43,Sound (independent),https://github.com/stets43/Manifold,tag v1.0.3
+2026-11-12T23:09Z,rakt-fm1,chasedeanda,Sound (independent),https://github.com/chasedeanda/rakt-fm1,tag v0.1.0
+2026-11-13T01:02Z,fm1-nachtbar,FartyPants,Sound (independent),https://github.com/FartyPants/fm1-nachtbar,first commit
 2026-11-13T02:07Z,ObsSynth,orianbsilva,Sound (independent),https://github.com/orianbsilva/obssynth-fm1,tag v0.1.0
+2026-11-13T04:40Z,paperlagoon,hacha,Sound (independent),https://github.com/hacha/paperlagoon,tag v1.0
 2026-11-13T06:14Z,Agent Deck,kevinelliott,Games and experiments,https://github.com/kevinelliott/fm-1-agent-deck,tag v0.3
+2026-11-13T12:01Z,drumtonic,fc79,Sound (independent),https://github.com/fc79/drumtonic,tag v0.1
+2026-11-13T13:21Z,Fune,hugelton,Sound (independent),https://github.com/hugelton/Fune,tag v0.0.1-alpha
+2026-11-13T14:07Z,clavioline,MammothCheese,Sound (independent),https://github.com/MammothCheese/clavioline,tag v1.2
+2026-11-13T14:30Z,ASTRA-FM-1,MichaelAPerry,Sound (independent),https://github.com/MichaelAPerry/ASTRA-FM-1,tag v0.1
+2026-11-13T16:38Z,stallion-fm1,EberonLtd,Sound (independent),https://github.com/EberonLtd/stallion-fm1,tag v1.0.0
+2026-11-13T16:42Z,plissken,dustekin,Sound (independent),https://github.com/dustekin/plissken,tag v0.1
 2026-11-13T16:58Z,Adrift,romainguy,Sound (independent),https://github.com/romainguy/adrift,tag v0.1.0
+2026-11-13T17:41Z,hadal-1,sparky480v,Sound (independent),https://github.com/sparky480v/hadal-1,tag v1.0
+2026-11-13T20:30Z,fx1-aisling,stephencummins,Sound (independent),https://github.com/stephencummins/fx1-aisling,tag v1.0
+2026-11-13T22:22Z,AETHER-FM1,jeanlucmouton30-jpg,Sound (Felucca family),https://github.com/jeanlucmouton30-jpg/AETHER-FM1,tag v2.0.3
+2026-11-13T23:19Z,fmav1,wootr0p,Sound (independent),https://github.com/wootr0p/fmav1,tag v0.3
+2026-11-13T23:51Z,signal-garden,hvemnd,Sound (independent),https://github.com/hvemnd/signal-garden,tag dev
 2026-11-14T00:33Z,VNL-1,pianomansam,Sound (independent),https://github.com/pianomansam/fm1-vnl,tag v0.9.0
+2026-11-14T01:52Z,fm1-cowbell,C0DED00D,Sound (independent),https://github.com/C0DED00D/fm1-cowbell,tag v2
 2026-11-14T09:07Z,EVIL GENIUS,Quixotic7,Sound (independent),https://github.com/Quixotic7/evilgenius,tag v0.1.0-beta.1
+2026-11-14T18:03Z,kurzhaar,kurzhaar168,Sound (independent),https://github.com/kurzhaar168/kurzhaar,tag v1.0
+2026-11-14T19:25Z,atl-atl,jasonbot,Sound (independent),https://github.com/jasonbot/atl-atl,tag v0.1
 2026-11-14T21:00Z,FM-1 Chimera Vocal,shan-sherif,Sound (independent),https://github.com/shan-sherif/fm-1-chimera-vocal,tag v0.4.0
+2026-11-14T21:04Z,golf-fm1,barnierg76,Sound (independent),https://github.com/barnierg76/golf-fm1,tag v1.0
+2026-11-14T21:04Z,tekstuur-fm1,barnierg76,Sound (independent),https://github.com/barnierg76/tekstuur-fm1,tag v2.0
+2026-11-15T00:07Z,CS_FM1,cursedsound-music,Sound (independent),https://github.com/cursedsound-music/CS_FM1,tag v0.18.5
+2026-11-15T00:52Z,quartz,F0nski,Sound (independent),https://github.com/F0nski/quartz,tag v0.4
+2026-11-15T01:05Z,MT-4OX,altessproduction,Sound (Felucca family),https://github.com/altessproduction/MT-4OX,tag v0.1.0-alpha
+2026-11-15T06:50Z,Mini-Grain,eldontyrellcorp,Sound (independent),https://github.com/eldontyrellcorp/Mini-Grain,tag mini-grain-1.0.0
+2026-11-15T08:47Z,moonglass-fm1,killerboof,Sound (independent),https://github.com/killerboof/moonglass-fm1,first commit
+2026-11-15T09:26Z,Gabare,jpa67,Sound (independent),https://github.com/jpa67/Gabare,tag v0.8
+2026-11-15T15:15Z,glitch,saulofilho,Sound (independent),https://github.com/saulofilho/glitch,tag v2.0
+2026-11-15T15:27Z,Juicy,DanielGilbert,Sound (independent),https://github.com/DanielGilbert/Juicy,tag v0.1
+2026-11-15T16:14Z,trapstation-os,sog-maker,Sound (independent),https://github.com/sog-maker/trapstation-os,tag v1.0.0.0
 2026-11-15T16:27Z,RDPNO,R-Jeb,Sound (independent),https://github.com/R-Jeb/rdpno-fm1,tag v0.1
+2026-11-15T18:51Z,orgigs,orgelbobo,Sound (independent),https://github.com/orgelbobo/orgigs,tag v1.0
 2026-11-15T20:16Z,M-Vsynth2,bk40-home,Sound (independent),https://github.com/bk40-home/M-Vsynth2,tag v1.2.2
+2026-11-15T20:31Z,capy-fm1,trapperl,Sound (independent),https://github.com/trapperl/capy-fm1,first commit
+2026-11-15T21:29Z,skiff,bertrandhustle2,Sound (independent),https://github.com/bertrandhustle2/skiff,tag v2.6-tape4
 2026-11-16T00:09Z,Teachie Beachie,davydegravy,Sound (SLOOP family),https://github.com/davydegravy/teachie-beachie-fm1,first commit
+2026-11-16T02:02Z,cumbia-fm1,alandaf-lab,Sound (independent),https://github.com/alandaf-lab/cumbia-fm1,tag v1.0
+2026-11-16T04:41Z,DP3OYB,DP3OYB,Sound (independent),https://github.com/DP3OYB/DP3OYB,tag v0.9.0
+2026-11-16T06:59Z,affine,InigoHernandez,Sound (independent),https://github.com/InigoHernandez/affine,tag v0.1
 2026-11-16T08:39Z,SY1,fenderberg,Sound (independent),https://github.com/fenderberg/fm1-sy1,tag v0.2.0
+2026-11-16T10:13Z,beiwagen,DPangerl,Sound (independent),https://github.com/DPangerl/beiwagen,tag v0.2
+2026-11-16T10:13Z,fernbedienung,DPangerl,Sound (independent),https://github.com/DPangerl/fernbedienung,tag v1.0
+2026-11-16T10:20Z,textura,leonardoMirabal,Sound (independent),https://github.com/leonardoMirabal/textura,tag textura-v0.2.4
+2026-11-16T11:36Z,starfish,Grandsummoner,Sound (independent),https://github.com/Grandsummoner/starfish,tag v1.0.0
+2026-11-16T15:22Z,dabke,wissamsader,Sound (independent),https://github.com/wissamsader/dabke,tag v0.16-beta
+2026-11-16T19:03Z,fm1-stacktrace-cfw,jonludwig1234,Sound (independent),https://github.com/jonludwig1234/fm1-stacktrace-cfw,tag v1.0.0-stacktrace
+2026-11-16T21:49Z,yehnah,Mello-D,Sound (independent),https://github.com/Mello-D/yehnah,tag v0.1.0
+2026-11-16T22:23Z,blues,provostprovost,Sound (independent),https://github.com/provostprovost/blues,tag v1.0
+2026-11-17T01:07Z,hookology,bendawsonjr,Sound (independent),https://github.com/bendawsonjr/hookology,tag v1.0
+2026-11-17T05:39Z,conductor,MammothCheese,Sound (independent),https://github.com/MammothCheese/conductor,tag v1.0
+2026-11-17T06:48Z,fm-kick,davidamomusic,Sound (independent),https://github.com/davidamomusic/fm-kick,tag v0.4.9
+2026-11-17T11:20Z,amb-pond,superxor,Sound (independent),https://github.com/superxor/amb-pond,tag v0.1.1
+2026-11-17T16:23Z,ruido,miguelhd,Sound (independent),https://github.com/miguelhd/ruido,tag v0.7.0
+2026-11-17T18:01Z,fm1-samsara,tomorrowsman,Sound (independent),https://github.com/tomorrowsman/fm1-samsara,tag v1.0.0
+2026-11-17T18:44Z,dark-funk-durcal-synt-fm1,drophlex,Sound (independent),https://github.com/drophlex/dark-funk-durcal-synt-fm1,tag v1.8.2-dfd6
 2026-11-17T18:54Z,MORSE,daviddwlee84,Sound (independent),https://github.com/daviddwlee84/fm1-morse,tag v0.3
+2026-11-17T20:19Z,ANDROMEDAFM1,drophlex,Sound (independent),https://github.com/drophlex/ANDROMEDAFM1,tag v1.8.2-an1-r2
+2026-11-18T00:12Z,fm1-tonic,luigirossi-music,Sound (independent),https://github.com/luigirossi-music/fm1-tonic,tag v1.4
+2026-11-18T00:37Z,ORBITA,drophlex,Sound (independent),https://github.com/drophlex/ORBITA,tag v0.1.1
+2026-11-18T02:42Z,kicksidesidekick,kjs4discovery,Sound (independent),https://github.com/kjs4discovery/kicksidesidekick,tag v0.10.6
+2026-11-18T14:41Z,zenith-1,sparky480v,Sound (independent),https://github.com/sparky480v/zenith-1,tag v1.0
 2026-11-18T15:10Z,h1,jakehandy,Sound (independent),https://github.com/jakehandy/h1,tag v0.1.0
+2026-11-18T16:00Z,U0U,youlisse,Sound (independent),https://github.com/youlisse/U0U,tag v0.1
+2026-11-18T16:35Z,Fm1sampa,perawoga2-coder,Sound (independent),https://github.com/perawoga2-coder/Fm1sampa,tag fw-v1.8.2-bs1
+2026-11-18T17:40Z,fm1-zx,okulik,Sound (independent),https://github.com/okulik/fm1-zx,tag v1.0.0
+2026-11-18T18:37Z,VintageS,jazzfolderPARLA,Sound (Felucca family),https://github.com/jazzfolderPARLA/VintageS,tag synthesizer
+2026-11-18T19:30Z,Sillage,lelacnoir-lab,Sound (independent),https://github.com/lelacnoir-lab/Sillage,tag v2.2.0
+2026-11-18T19:31Z,fm1-pocket-tutor,wellingtonsaam,Sound (independent),https://github.com/wellingtonsaam/fm1-pocket-tutor,tag v0.1
+2026-11-19T01:29Z,DFD-ACID-ENGINE,drophlex,Sound (independent),https://github.com/drophlex/DFD-ACID-ENGINE,tag plugin-v1.1.2
+2026-11-19T01:43Z,valee,tammygucci,Sound (independent),https://github.com/tammygucci/valee,tag v0.9-alpha
+2026-11-19T02:24Z,Fm1-Hero,g0rst,Sound (independent),https://github.com/g0rst/Fm1-Hero,first commit
 2026-11-19T02:52Z,SQ-80 for FM-1,leonardolopezchavira,Sound (independent),https://github.com/leonardolopezchavira/sq80-fm1,tag tablet-latest
+2026-11-19T03:02Z,NEON,LotionOnTheSkin,Sound (Felucca family),https://github.com/LotionOnTheSkin/NEON,tag neon-latest
+2026-11-19T03:23Z,LOOPHEADS-public,jaak-stjaaques,Sound (independent),https://github.com/jaak-stjaaques/LOOPHEADS-public,tag v0.1.2
+2026-11-19T16:56Z,bark-ep,areichow,Sound (independent),https://github.com/areichow/bark-ep,tag v958
+2026-11-19T21:11Z,fm1-metronome,daviddwlee84,Sound (independent),https://github.com/daviddwlee84/fm1-metronome,tag v0.3
+2026-11-19T21:16Z,PING-OS-1,PINGAUDIO,Sound (independent),https://github.com/PINGAUDIO/PING-OS-1,tag v1.0.0
+2026-11-19T21:49Z,fm1-key-assist,chathuraed,Sound (independent),https://github.com/chathuraed/fm1-key-assist,first commit
+2026-11-20T00:18Z,castletunia,provostprovost,Sound (independent),https://github.com/provostprovost/castletunia,tag v1.0
+2026-11-20T01:29Z,bourdon,kevinsint,Sound (independent),https://github.com/kevinsint/bourdon,tag v0.27
+2026-11-20T09:03Z,fm1-claire-piano,tokumine,Sound (independent),https://github.com/tokumine/fm1-claire-piano,tag v1.0
+2026-11-20T14:55Z,kalk-fm1,ShadyBaklawa,Sound (independent),https://github.com/ShadyBaklawa/kalk-fm1,tag v0.2
+2026-11-20T16:54Z,viber,ant25fr,Sound (independent),https://github.com/ant25fr/viber,tag v1.0
 2026-11-20T18:10Z,InfeKt-FM1,j0kerpack,Sound (independent),https://github.com/j0kerpack/InfeKt-FM1,tag v1.19
+2026-11-20T21:08Z,FM1-800,morbious22,Sound (independent),https://github.com/morbious22/FM1-800,tag v0.12.5
+2026-11-20T21:38Z,ko-fm1,kosmar,Sound (independent),https://github.com/kosmar/ko-fm1,first commit
+2026-11-20T21:45Z,CHORD_RUN,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/CHORD_RUN,tag v1.0
 2026-11-21T09:42Z,Volna,MaxMaximoff,Sound (independent),https://github.com/MaxMaximoff/volna,tag v1.0
+2026-11-21T11:45Z,baile-fm1,saulofilho,Sound (independent),https://github.com/saulofilho/baile-fm1,tag v0.2
+2026-11-21T15:03Z,poly5,questron5000,Sound (independent),https://github.com/questron5000/poly5,tag v1.0
+2026-11-21T16:35Z,GRAIN_PIANO,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/GRAIN_PIANO,tag v1.0
+2026-11-21T18:56Z,After-Images,TheGrizard,Sound (independent),https://github.com/TheGrizard/After-Images,tag v0.1
+2026-11-21T19:07Z,a22,abektes,Sound (independent),https://github.com/abektes/a22,tag v0.1.0
+2026-11-21T20:30Z,INSERT_COIN,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/INSERT_COIN,tag v0.1
+2026-11-21T21:12Z,fm1-tangram,Mr-Roboto,Sound (independent),https://github.com/Mr-Roboto/fm1-tangram,tag v1.0
+2026-11-21T22:20Z,Alter-FM1,Forban5929,Sound (Felucca family),https://github.com/Forban5929/Alter-FM1,tag v1.0
 2026-11-21T23:36Z,RAVE FM 2,MorrisKraken,Sound (independent),https://github.com/MorrisKraken/ravefm2,tag v2.0
+2026-11-22T02:09Z,d-fiddy,lewhomusic,Sound (independent),https://github.com/lewhomusic/d-fiddy,first commit
+2026-11-22T02:43Z,mvane-yard,Enkerli,Sound (independent),https://github.com/Enkerli/mvane-yard,tag v0.9-beta
+2026-11-22T05:46Z,P-Vox,HanzVolt,Sound (independent),https://github.com/HanzVolt/P-Vox,tag v2026.11.21-drums12-transpose
+2026-11-22T09:14Z,JD-XI-prog,sbadleterrible-sketch,Sound (independent),https://github.com/sbadleterrible-sketch/JD-XI-prog,first commit
+2026-11-22T09:51Z,SIX_MACHINES,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/SIX_MACHINES,tag v0.1.0
 2026-11-22T12:34Z,OFFWORLD,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/OFFWORLD,tag v0.4.1
+2026-11-22T16:16Z,rhinotiger,hacha,Sound (independent),https://github.com/hacha/rhinotiger,tag v1.0
+2026-11-22T16:46Z,abyss,Tentacletunes,Sound (independent),https://github.com/Tentacletunes/abyss,tag v1.0.1
+2026-11-22T17:03Z,FLAT-20,thenewwazoo,Sound (independent),https://github.com/thenewwazoo/FLAT-20,tag v0.3.1
+2026-11-22T17:16Z,STRANGER_SYNTH,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/STRANGER_SYNTH,tag v0.7.0
+2026-11-22T19:06Z,faisca,mbbaril,Sound (independent),https://github.com/mbbaril/faisca,first commit
+2026-11-22T19:38Z,tri6-fm1,fergroan-sketch,Sound (independent),https://github.com/fergroan-sketch/tri6-fm1,tag v0.2
+2026-11-22T21:34Z,clockbox-v3-mvave-fm1,andymann,Sound (independent),https://github.com/andymann/clockbox-v3-mvave-fm1,first commit
+2026-11-22T21:41Z,tunnel-fm1,fergroan-sketch,Sound (independent),https://github.com/fergroan-sketch/tunnel-fm1,tag v0.1
+2026-11-22T21:47Z,FM1-RDX,copych,Sound (independent),https://github.com/copych/FM1-RDX,tag v1.0.0-beta
+2026-11-22T22:04Z,Doinua,ekhve,Sound (independent),https://github.com/ekhve/Doinua,first commit
+2026-11-23T00:05Z,juniper-fm1,fergroan-sketch,Sound (independent),https://github.com/fergroan-sketch/juniper-fm1,tag v0.5.1
+2026-11-23T00:38Z,minibrute-fm1,leonardolopezchavira,Sound (independent),https://github.com/leonardolopezchavira/minibrute-fm1,tag v0.15.0
 2026-11-23T01:04Z,Melisma,joelio,Sound (independent),https://github.com/joelio/melisma-fm1,tag v1.0
+2026-11-23T06:59Z,nano-freak-fm1,Virusiinstaller,Sound (independent),https://github.com/Virusiinstaller/nano-freak-fm1,tag Nano-Freak_V3.0.0
+2026-11-23T10:14Z,COLLAPSE,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/COLLAPSE,tag v0.3.0
+2026-11-23T11:34Z,fm1-mumble,kdziamura,Sound (independent),https://github.com/kdziamura/fm1-mumble,tag v0.1.0
+2026-11-23T12:54Z,fm1-d50,mwedmark,Sound (independent),https://github.com/mwedmark/fm1-d50,tag v0.9
+2026-11-23T14:31Z,fm1-ear-trainer,lucanenni,Sound (independent),https://github.com/lucanenni/fm1-ear-trainer,first commit
+2026-11-23T14:51Z,FM1-Mighty-Arcade,NickCulbertson,Games and experiments,https://github.com/NickCulbertson/FM1-Mighty-Arcade,tag v1.0
+2026-11-23T15:46Z,fm1-zodiac,stephencummins,Sound (independent),https://github.com/stephencummins/fm1-zodiac,tag v1.0.0
+2026-11-23T15:51Z,PROBLEM-6,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/PROBLEM-6,tag v1.0
+2026-11-23T19:22Z,Lowrey-FM-v-1.0,dialAdrone,Sound (independent),https://github.com/dialAdrone/Lowrey-FM-v-1.0,tag firmware
 2026-11-23T19:45Z,Telegram 101,TexasRADIO,Sound (independent),https://github.com/TexasRADIO/telegram-101-fm1-firmware,tag build-857
+2026-11-23T21:22Z,gabberkix,ejtb76,Sound (independent),https://github.com/ejtb76/gabberkix,tag v1.0.0
+2026-11-23T21:24Z,3310_FM-1,beyondpresets,Sound (independent),https://github.com/beyondpresets/lost-hours-fm1,first commit
+2026-11-23T23:43Z,bgirl-fm1,track-forge,Sound (independent),https://github.com/track-forge/bgirl-fm1,tag v0.0.1
+2026-11-24T00:32Z,FM-Arcave,mystic-arcave,Sound (independent),https://github.com/mystic-arcave/FM-Arcave,tag v0.23
+2026-11-24T03:00Z,glory-pad-fm1,juampygalan93-bit,Sound (independent),https://github.com/juampygalan93-bit/glory-pad-fm1,first commit
+2026-11-24T03:31Z,solinaesque,rev3rend,Sound (independent),https://github.com/rev3rend/solinaesque,tag v1.0
+2026-11-24T03:49Z,6210-FM-1,beyondpresets,Sound (independent),https://github.com/beyondpresets/heavy-hands-fm1,first commit
+2026-11-24T05:58Z,entropy-helios,behn1220,Sound (independent),https://github.com/behn1220/entropy-helios,tag v1.2.0
+2026-11-24T08:14Z,fm1-gwaan1,fedlic,Sound (independent),https://github.com/fedlic/fm1-gwaan1,tag v0.2
+2026-11-24T09:28Z,fntsmg-1,fantasmogenesis,Sound (Felucca family),https://github.com/fantasmogenesis/fntsmg-1,tag v0.10.3
+2026-11-24T14:00Z,fm1-agent-console,domjancik,Sound (independent),https://github.com/domjancik/fm1-agent-console,first commit
+2026-11-24T15:36Z,tono,pietrobolcato,Sound (independent),https://github.com/pietrobolcato/tono,tag v0.65-opt
+2026-11-24T21:55Z,FM-1-Again,PolarPatch,Sound (independent),https://github.com/PolarPatch/FM-1-Again,tag v1.0
+2026-11-25T00:05Z,stack,perawoga2-coder,Sound (independent),https://github.com/perawoga2-coder/stack,tag v3.95-beta
+2026-11-25T02:28Z,FM1-Hero,mlwilki,Sound (independent),https://github.com/mlwilki/FM1-Hero,tag v0.2
+2026-11-25T04:26Z,obscuraline,MammothCheese,Sound (independent),https://github.com/MammothCheese/obscuraline,tag v1.0
+2026-11-25T06:33Z,freitakt,StripedBear,Sound (independent),https://github.com/StripedBear/freitakt,tag v1.0
+2026-11-25T07:04Z,FM-1_Monodrone,monoeater,Sound (independent),https://github.com/monoeater/FM-1_Monodrone,tag v1.0
+2026-11-25T07:11Z,fmy262,jpark-spec,Sound (independent),https://github.com/jpark-spec/fmy262,tag v0.8.1
+2026-11-25T10:06Z,dino-band,maasanto,Sound (independent),https://github.com/maasanto/dino-band,first commit
+2026-11-25T10:17Z,RAND,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/RAND,tag v1.0.0
+2026-11-25T12:09Z,FM1-genAMB,Kayman18,Sound (AMB-1 family),https://github.com/Kayman18/FM1-genAMB,tag v1.0
+2026-11-25T14:36Z,bonbloop,henribon,Sound (independent),https://github.com/henribon/bonbloop,tag v1.0
+2026-11-25T18:20Z,fm1orkestpm,Plieuw,Sound (independent),https://github.com/Plieuw/fm1orkestpm,tag v0.5.0-beta
+2026-11-25T21:51Z,fm1-dream,sethgraves,Sound (independent),https://github.com/sethgraves/fm1-dream,tag v1.0
+2026-11-25T23:20Z,Echo-Ludwig-FM-1,beyondpresets,Sound (independent),https://github.com/beyondpresets/all-ears-fm1,first commit
+2026-11-26T03:02Z,timer-tom-FM-1,beyondpresets,Sound (independent),https://github.com/beyondpresets/burnt-toast-fm1,first commit
+2026-11-26T04:21Z,Plumb,jaak-stjaaques,Sound (independent),https://github.com/jaak-stjaaques/Plumb,tag v0.3
+2026-11-26T05:37Z,looching2026,rev3rend,Sound (independent),https://github.com/rev3rend/looching2026,tag v1.0
+2026-11-26T07:42Z,MONSUN,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/MONSUN,tag v0.1.0
+2026-11-26T09:08Z,AutoJam-FM1,nasonliu,Sound (independent),https://github.com/nasonliu/AutoJam-FM1,tag v1.1.0
+2026-11-26T11:49Z,ouroloops,brotschuh,Sound (independent),https://github.com/brotschuh/ouroloops,first commit
+2026-11-26T11:54Z,modular-compagnon-fm1,bunglesociety,Sound (independent),https://github.com/bunglesociety/modular-compagnon-fm1,tag v0.9.1-beta
+2026-11-26T11:58Z,modular-landscape,bunglesociety,Sound (independent),https://github.com/bunglesociety/modular-landscape,tag v1.0
+2026-11-26T13:50Z,BA-55,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/BA-55,tag v0.1.0
+2026-11-26T14:26Z,fm1,nullwave-cc,Sound (independent),https://github.com/nullwave-cc/fm1,tag v0.1.0
+2026-11-26T16:02Z,fliperama-fm1,saulofilho,Sound (independent),https://github.com/saulofilho/fliperama-fm1,first commit
+2026-11-26T16:31Z,AURA-1,ahaku,Sound (independent),https://github.com/ahaku/AURA-1,tag v0.0.3
+2026-11-26T16:49Z,isle-of-bears-fm1,richardvt,Sound (independent),https://github.com/richardvt/isle-of-bears-fm1,first commit
+2026-11-26T19:04Z,fm1-m1,mwedmark,Sound (independent),https://github.com/mwedmark/fm1-m1,tag v0.1
+2026-11-26T20:36Z,MDMA,mdmarinato,Sound (independent),https://github.com/mdmarinato/MDMA,tag v0.5.7
+2026-11-26T20:57Z,aurora-fm1,andrewdamelio,Sound (independent),https://github.com/andrewdamelio/aurora-fm1,tag v1.2
+2026-11-26T21:18Z,FIKH-S,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/FIKH-S,tag v0.3.0
+2026-11-26T22:39Z,cozy-fm1-games,gaskb,Games and experiments,https://github.com/gaskb/cozy-fm1-games,tag v0.8
+2026-11-26T22:59Z,Contagion,Kayman18,Sound (independent),https://github.com/Kayman18/Contagion,tag v1.0.0
+2026-11-27T02:49Z,FM1_GTA,mlwilki,Sound (independent),https://github.com/mlwilki/FM1_GTA,tag v0.7.0
+2026-11-27T04:08Z,NEURAL-JOHNNY-FM-1,beyondpresets,Sound (independent),https://github.com/beyondpresets/carried-away-fm1,tag v1.0.0
+2026-11-27T05:15Z,percolator,rev3rend,Sound (independent),https://github.com/rev3rend/percolator,tag v1.0
+2026-11-27T15:41Z,GARGOYLE,swtdr34mz-afk,Sound (independent),https://github.com/swtdr34mz-afk/GARGOYLE,tag v0.1.0
+2026-11-27T16:24Z,MINIMAL-1,typodok,Sound (independent),https://github.com/typodok/MINIMAL-1,first commit
+2026-11-27T20:56Z,FM1_GTA_multiplayer,mlwilki,Sound (independent),https://github.com/mlwilki/FM1_GTA_multiplayer,tag v0.2.0
 2026-11-27T22:03Z,Cardbox,alex32125,Sound (independent),https://github.com/alex32125/cardbox,tag v0.1
+2026-11-28T03:28Z,HV-303,HanzVolt,Sound (independent),https://github.com/HanzVolt/HV-303,tag v1.8-3030
+2026-11-28T05:44Z,bluevocoder,rev3rend,Sound (independent),https://github.com/rev3rend/bluevocoder,tag v1.0
+2026-11-28T11:05Z,noeulim-fm1-source,Uendeligh,Sound (independent),https://github.com/Uendeligh/noeulim-fm1-source,tag v1.0
+2026-11-28T12:56Z,M-WORM,RAWJUNGLE,Sound (independent),https://github.com/RAWJUNGLE/M-WORM,tag 1.3
+2026-11-28T17:07Z,Rain-Tree,adamcharleswilsonmusic-code,Sound (independent),https://github.com/adamcharleswilsonmusic-code/Rain-Tree,tag v1.3.13
+2026-11-28T17:26Z,nyma,Tentacletunes,Sound (independent),https://github.com/Tentacletunes/nyma,tag v1.0
+2026-11-28T18:29Z,Felucca-TTS,substatica,Sound (independent),https://github.com/substatica/Felucca-TTS,tag v1.8.3-tts
+2026-11-28T21:40Z,fm1-doodler,MidiHax,Sound (independent),https://github.com/MidiHax/fm1-doodler,tag v0.1.0
+2026-11-28T22:13Z,vizardfm,grownseed,Sound (independent),https://github.com/grownseed/vizardfm,tag v0.3.1
+2026-11-28T22:34Z,fm1-games,nucleoid,Games and experiments,https://github.com/nucleoid/fm1-games,first commit
+2026-11-28T23:00Z,ghettomachine,siddholdenried-del,Sound (independent),https://github.com/siddholdenried-del/ghettomachine,tag fm1-61E9523C
+2026-11-29T03:11Z,fm1-reel1,rubenbass,Sound (independent),https://github.com/rubenbass/fm1-reel1,tag v4.0
+2026-11-29T06:46Z,somewhereelse,MammothCheese,Sound (independent),https://github.com/MammothCheese/somewhereelse,tag v1.0
+2026-11-29T08:33Z,MTvave-32,dani-the-alien,Sound (independent),https://github.com/dani-the-alien/MTvave-32,tag fw-test-1
+2026-11-29T12:49Z,coastline,rogerkl,Sound (independent),https://github.com/rogerkl/coastline,tag v0.1
+2026-11-29T18:45Z,sm-87,rogerkl,Sound (independent),https://github.com/rogerkl/sm-87,tag v0.1.2
+2026-11-29T23:01Z,breakage,tnn1t1s,Sound (independent),https://github.com/tnn1t1s/breakage,tag v0.9.0
+2026-11-29T23:05Z,fm1-dark,cindulasai,Sound (independent),https://github.com/cindulasai/fm1-dark,tag v0.8.0-rc1
+2026-11-29T23:45Z,faded-signal-fm1,AveyCole,Sound (independent),https://github.com/AveyCole/faded-signal-fm1,tag v1.0
+2026-11-30T00:03Z,desert-island,kgillis1992,Sound (independent),https://github.com/kgillis1992/desert-island,tag v1.0-beta1
+2026-11-30T01:11Z,micropython-mvave-fm1,HowManyOliversAreThere,Sound (independent),https://github.com/HowManyOliversAreThere/micropython-mvave-fm1,first commit
+2026-11-30T01:46Z,rs-vavy,AmmarAnnex,Sound (independent),https://github.com/AmmarAnnex/rs-vavy,tag v1.0
+2026-11-30T03:05Z,abyss-1,cofab-apps,Sound (independent),https://github.com/cofab-apps/abyss-1,tag v2.7.2-beta
+2026-11-30T04:16Z,gaze-fm1,sfrey,Sound (independent),https://github.com/sfrey/gaze-fm1,tag v0.5-beta
+2026-11-30T11:07Z,kubyz-breaker,fortunto2,Sound (independent),https://github.com/fortunto2/kubyz-breaker,tag v1.0.0
+2026-11-30T12:59Z,medieval-monsters-sounds,saulofilho,Sound (independent),https://github.com/saulofilho/medieval-monsters-sounds,tag v1.0.0
+2026-11-30T14:49Z,JFM-SEBASTIAN,Choom-engineering,Sound (independent),https://github.com/Choom-engineering/JFM-SEBASTIAN,tag v0.1.0
+2026-11-30T17:01Z,ArpAttack,TechRabble,Sound (independent),https://github.com/TechRabble/ArpAttack,tag v1.0.0
+2026-11-30T17:54Z,orrery,itsmikato,Sound (independent),https://github.com/itsmikato/orrery,tag v1.0
+2026-12-01T01:45Z,iq-tone,thegiantsnail,Sound (independent),https://github.com/thegiantsnail/iq-tone,tag v1.0
+2026-12-01T07:50Z,fm1-fingered-portamento,vincenzzograpelli-cell,Sound (independent),https://github.com/vincenzzograpelli-cell/fm1-fingered-portamento,tag v3.2.1-fingered
+2026-12-01T09:25Z,FM1-CPC,CPC-CrackY,Sound (independent),https://github.com/CPC-CrackY/FM1-CPC,tag 0.1
+2026-12-01T14:22Z,fm1-multiverse-combined,matiasg-rgb,Sound (independent),https://github.com/matiasg-rgb/fm1-multiverse-combined,tag v1.0.0
+2026-12-01T15:49Z,lumen-fm1,tronciraffaele-ops,Sound (independent),https://github.com/tronciraffaele-ops/lumen-fm1,tag v1.0.0
+2026-12-01T17:45Z,dice,Gadlele,Sound (independent),https://github.com/Gadlele/dice,first commit
+2026-12-01T20:35Z,PULSAR-FM1,drophlex,Sound (independent),https://github.com/drophlex/PULSAR-FM1,tag v1.8.2-pz2
+2026-12-01T21:39Z,fm2000,Disorientator,Sound (independent),https://github.com/Disorientator/fm2000,tag v1.0.0
+2026-12-01T22:13Z,wavegraph,wavegraph-audio,Sound (independent),https://github.com/wavegraph-audio/wavegraph,tag wavegraph-fm1/v0.1.0
+2026-12-01T22:14Z,petal-fm1,killerboof,Sound (independent),https://github.com/killerboof/petal-fm1,tag v0.4.5
+2026-12-01T23:02Z,shorelines,MisterRaw,Sound (independent),https://github.com/MisterRaw/shorelines,tag v1.0
+2026-12-02T00:53Z,bodhi,aastaneh,Sound (independent),https://github.com/aastaneh/bodhi,tag v0.1
+2026-12-02T01:38Z,CHIPTRACK,SerejaChip,Sound (independent),https://github.com/SerejaChip/CHIPTRACK,tag v1.0
+2026-12-02T09:32Z,Harmodin,rod001-cmd,Sound (independent),https://github.com/rod001-cmd/Harmodin,tag v0.37
+2026-12-02T13:50Z,GlyphBox-FM-1-Pocket,NoxBright,Sound (independent),https://github.com/NoxBright/GlyphBox-FM-1-Pocket,tag v0.1
+2026-12-02T14:39Z,zxfm,hitosu,Sound (independent),https://github.com/hitosu/zxfm,tag v1.0
+2026-12-02T17:47Z,altr,tdurham442,Sound (independent),https://github.com/tdurham442/altr,tag v0.1
+2026-12-02T22:26Z,DUBPLATE,KyleWerle,Sound (independent),https://github.com/KyleWerle/DUBPLATE,tag v0.9
 2026-12-02T22:51Z,Mashine 4 MPE,KuwaMashine,Sound (SLOOP family),https://github.com/KuwaMashine/mashine-4-mpe,tag v0.4.3
+2026-12-03T01:13Z,livenperf,jimmhyaraya,Sound (independent),https://github.com/jimmhyaraya/livenperf,tag v0.1
+2026-12-03T05:57Z,klp-darkvave,Kaikani,Sound (independent),https://github.com/Kaikani/klp-darkvave,tag v0.13
+2026-12-03T07:09Z,r10.groove,r10makesbeats,Sound (independent),https://github.com/r10makesbeats/r10.groove,tag v0.3.0
+2026-12-03T13:11Z,overfall-fm,delirioux,Sound (independent),https://github.com/delirioux/overfall-fm,tag v0.1
+2026-12-03T14:01Z,fm1-lofm,stephencummins,Sound (independent),https://github.com/stephencummins/fm1-lofm,tag v0.1.0
+2026-12-03T15:35Z,fm1-classical,pfkellogg,Sound (independent),https://github.com/pfkellogg/fm1-classical,tag v1.0.0
+2026-12-03T15:35Z,fm1-sfx,pfkellogg,Sound (independent),https://github.com/pfkellogg/fm1-sfx,tag v1.0.0
+2026-12-03T17:46Z,Ison,Akashic-Trance-Machines,Sound (independent),https://github.com/Akashic-Trance-Machines/Ison,tag v1.0
+2026-12-04T02:13Z,SLAP-5-Web,CodingSlapfu,Sound (independent),https://github.com/CodingSlapfu/SLAP-5-Web,first commit
+2026-12-04T16:55Z,rooster-bb1-fm1,basarunder,Sound (independent),https://github.com/basarunder/rooster-bb1-fm1,tag v1.0
+2026-12-04T17:09Z,Double-Rainbow,joshbartlettband-web,Sound (Felucca family),https://github.com/joshbartlettband-web/Double-Rainbow,tag v1.0
+2026-12-04T18:26Z,wav-fm1,wav0902,Sound (independent),https://github.com/wav0902/arp-wav,tag v1.0.9
+2026-12-04T18:33Z,cold-case-fm1,saulofilho,Sound (independent),https://github.com/saulofilho/cold-case-fm1,tag v0.6
+2026-12-04T18:38Z,drone-fm1,MatejGyarfas,Sound (independent),https://github.com/MatejGyarfas/drone-fm1,tag v1.0
+2026-12-04T20:24Z,jekyll-hyde,SkylarkSoundDesign,Sound (independent),https://github.com/SkylarkSoundDesign/jekyll-hyde,tag v1.0
+2026-12-04T21:21Z,klp-music-bank,Kaikani,Sound (independent),https://github.com/Kaikani/klp-music-bank,tag v1.0
+2026-12-05T03:52Z,fm1-composer,cindulasai,Sound (independent),https://github.com/cindulasai/fm1-composer,tag v1.0.0-rc1
+2026-12-05T04:58Z,lezvie,MaxMaximoff,Sound (independent),https://github.com/MaxMaximoff/lezvie,tag v0.19
+2026-12-05T17:27Z,fm1-jazz,sethgraves,Sound (independent),https://github.com/sethgraves/fm1-jazz,tag v0.9-beta
+2026-12-05T18:20Z,crescent,dr-saff,Sound (independent),https://github.com/dr-saff/crescent,tag v0.8.1
+2026-12-05T18:31Z,playloop-fm,PerplexOn,Sound (independent),https://github.com/PerplexOn/playloop-fm,tag v1.2.0
+2026-12-05T19:54Z,tomba-fm1,pour-over,Sound (independent),https://github.com/pour-over/tomba-fm1,tag v1.0
+2026-12-05T20:20Z,Clepsydra,jaak-stjaaques,Sound (independent),https://github.com/jaak-stjaaques/Clepsydra,tag v0.1.1
+2026-12-05T23:15Z,fm1choirs,crystalin,Sound (independent),https://github.com/crystalin/fm1choirs,tag v0.1.0
+2026-12-05T23:28Z,evenkeel-fm1,BestChickCorea,Sound (independent),https://github.com/BestChickCorea/evenkeel-fm1,tag v0.9.12
+2026-12-06T02:41Z,fm1-pocket,utopick,Sound (independent),https://github.com/utopick/fm1-pocket,tag tether-v1.0
+2026-12-06T09:51Z,gm-1,Bat51,Sound (independent),https://github.com/Bat51/gm-1,tag v0.5.1
+2026-12-06T13:30Z,soedoku-fm1-public,soedoku1312,Sound (independent),https://github.com/soedoku1312/soedoku-fm1-public,tag v0.25-experimental
 2026-12-06T15:15Z,PerilCrosser,PerilCrosser,Sound (independent),https://github.com/PerilCrosser/perilcrosser-fm1,tag v1.0.0
+2026-12-06T15:37Z,fm1-birds,pfkellogg,Sound (independent),https://github.com/pfkellogg/fm1-birds,tag v1.0.0
+2026-12-06T16:34Z,fm1roboseq,joakimskurk,Sound (independent),https://github.com/joakimskurk/fm1roboseq,tag v0.1
+2026-12-06T18:02Z,come-and-play-fm1,FranPeeeee,Sound (independent),https://github.com/FranPeeeee/come-and-play-fm1,tag v2.5
+2026-12-06T20:57Z,rick-wright,rodrigoalbanovfx,Sound (independent),https://github.com/rodrigoalbanovfx/rick-wright,tag v0.13
+2026-12-06T22:04Z,FM1-TWIRL,eviandalestudios,Sound (independent),https://github.com/eviandalestudios/FM1-TWIRL,tag v0.1
+2026-12-07T08:45Z,Anemoia,HijolGit,Sound (independent),https://github.com/HijolGit/Anemoia,tag v0.1
+2026-12-07T14:51Z,redoutable,gtredlink,Sound (independent),https://github.com/gtredlink/redoutable,tag v0.0.1
+2026-12-08T02:52Z,Knots,jaak-stjaaques,Sound (independent),https://github.com/jaak-stjaaques/Knots,tag v0.3.2
+2026-12-08T03:04Z,Anthem,jaak-stjaaques,Sound (independent),https://github.com/jaak-stjaaques/Anthem,tag v0.1.7
+2026-12-08T04:59Z,fm1-minitrax,GuinanNo1,Sound (independent),https://github.com/GuinanNo1/fm1-minitrax,tag pre-strip
+2026-12-08T13:57Z,vibemachine-beat-edition,nykshox-dot,Sound (independent),https://github.com/nykshox-dot/vibemachine-beat-edition,tag v1.5.4
+2026-12-08T13:58Z,vibemachine-wave-edition,nykshox-dot,Sound (independent),https://github.com/nykshox-dot/vibemachine-wave-edition,tag v1.4.3
+2026-12-08T14:43Z,geomeusic,jdr377,Sound (independent),https://github.com/jdr377/geomeusic,tag counter
+2026-12-08T17:05Z,fmpc3000,jazzyrhythmer,Sound (independent),https://github.com/jazzyrhythmer/fmpc3000,tag drum-v0.1.0
 2026-12-08T18:10Z,FM1-xchord,xrcstrecords,Sound (independent),https://github.com/xrcstrecords/fm1-xchord,tag v0.4.3
+2026-12-08T20:52Z,fmloop-fm1,ewlusky,Sound (independent),https://github.com/ewlusky/fmloop-fm1,tag v1.9
+2026-12-08T20:53Z,fingerpaint-fm1,ewlusky,Sound (independent),https://github.com/ewlusky/fingerpaint-fm1,tag v1.3
+2026-12-08T20:53Z,pikovibe-fm1,ewlusky,Sound (independent),https://github.com/ewlusky/pikovibe-fm1,tag v4.0.1
+2026-12-08T21:38Z,mino-lab,salamattder,Sound (independent),https://github.com/salamattder/mino-lab,tag v0.2
+2026-12-08T22:00Z,WT-2,DedrichVonDorn,Sound (independent),https://github.com/DedrichVonDorn/WT-2,tag v40
+2026-12-08T22:29Z,BeatBoxed,MadMooneyham,Sound (independent),https://github.com/MadMooneyham/BeatBoxed,tag v1.0
+2026-12-09T00:37Z,balsas-groovebox,jordanaftermidnight,Sound (independent),https://github.com/jordanaftermidnight/balsas-groovebox,tag v0.10.0
+2026-12-09T00:48Z,sillon,gtredlink,Sound (independent),https://github.com/gtredlink/sillon,tag v2.0.1
+2026-12-09T04:21Z,qc33,quadracollision,Sound (independent),https://github.com/quadracollision/qc33,tag fm1-v0.1.0
+2026-12-09T13:23Z,drift-state-public,signalstate-studio,Sound (independent),https://github.com/signalstate-studio/drift-state-public,tag v1.0.0-rc50
+2026-12-09T13:39Z,switchblade,OllieNicklinUK,Sound (Felucca family),https://github.com/OllieNicklinUK/switchblade,tag v2.0
+2026-12-09T13:54Z,Wirfahrn,alb-bis,Sound (independent),https://github.com/alb-bis/Wirfahrn,tag firmware
+2026-12-09T15:00Z,radio-to-drone,MatiasBrunacci,Sound (independent),https://github.com/MatiasBrunacci/radio-to-drone,tag v1.0.0
+2026-12-09T15:39Z,BAP-1,Sinka48,Sound (independent),https://github.com/Sinka48/BAP-1,tag v1.0.14
+2026-12-09T20:48Z,walkstation,diegoolivas27,Sound (independent),https://github.com/diegoolivas27/walkstation,tag v1.01
+2026-12-09T21:56Z,AmperBeats,Zedehzedeh,Sound (independent),https://github.com/Zedehzedeh/AmperBeats,tag v1.0.1
+2026-12-09T23:01Z,grana-fm1,mongio,Sound (independent),https://github.com/mongio/grana-fm1,tag v1.9.6
+2026-12-10T00:49Z,chimes,adamcharleswilsonmusic-code,Sound (independent),https://github.com/adamcharleswilsonmusic-code/chimes,tag v1.4.12-rc.1
+2026-12-10T01:27Z,FM1-ESS1,Doriru-Music,Sound (independent),https://github.com/Doriru-Music/FM1-ESS1,tag 1.0.0
+2026-12-10T02:50Z,random-sleight,salamattder,Sound (independent),https://github.com/salamattder/random-sleight,tag v0.1
+2026-12-10T16:07Z,FMM-O-,Tower0fSilence,Sound (independent),https://github.com/Tower0fSilence/FMM-O-,tag v0.1.0
+2026-12-10T21:14Z,son-of-perk,ShadyBaklawa,Sound (independent),https://github.com/ShadyBaklawa/son-of-perk,tag v0.9
+2026-12-10T22:36Z,fm1-bloom,alextrzyna,Sound (independent),https://github.com/alextrzyna/fm1-bloom,tag v0.1.1
+2026-12-10T22:54Z,foundation,BridgeTech-Agent-Lab,Sound (independent),https://github.com/BridgeTech-Agent-Lab/foundation,tag foundation-probe-v1.0.0
+2026-12-11T05:10Z,deviant,aastaneh,Sound (independent),https://github.com/aastaneh/deviant,tag v0.5
+2026-12-11T12:17Z,Helios,starmojo,Sound (independent),https://github.com/starmojo/Helios,tag v0.1
+2026-12-11T15:35Z,fm1-verbalizer,antfriend,Sound (independent),https://github.com/antfriend/fm1-verbalizer,tag v1.0.0
+2026-12-11T15:46Z,estela,carloslpf,Sound (independent),https://github.com/carloslpf/estela,tag v1.0.0
+2026-12-11T21:51Z,Coracle,slicetwo,Sound (independent),https://github.com/slicetwo/Coracle,tag v1.0.4
+2026-12-11T23:12Z,FractalScope,bitmat1,Sound (independent),https://github.com/bitmat1/FractalScope,tag v3.1
+2026-12-11T23:13Z,ChordCompanion,Radio32,Sound (independent),https://github.com/Radio32/ChordCompanion,tag v0.5.3
+2026-12-12T00:13Z,skrewell-fm1,GomSamurai,Sound (independent),https://github.com/GomSamurai/skrewell-fm1,tag v1.0.0
+2026-12-12T02:53Z,subtract-101,BestChickCorea,Sound (independent),https://github.com/BestChickCorea/subtract-101,tag v0.1-beta
+2026-12-12T11:06Z,schema-fm1,domjancik,Sound (independent),https://github.com/domjancik/schema-fm1,tag v0.11.1
+2026-12-12T11:25Z,senpai-player,kosshii01,Sound (independent),https://github.com/kosshii01/senpai-player,tag v1.1.4
+2026-12-12T12:08Z,luxr,Orbitator,Sound (independent),https://github.com/Orbitator/LUXR,tag schwung
+2026-12-12T14:09Z,OpenVALive_FM-1,Tom-Rfid,Sound (independent),https://github.com/Tom-Rfid/OpenVALive_FM-1,tag v0.3.4-kids
+2026-12-12T18:33Z,dwgs-8000,fredconte-code,Sound (independent),https://github.com/fredconte-code/dwgs-8000,tag v1.0.0
+2026-12-12T20:25Z,aerial,ejtb76,Sound (independent),https://github.com/ejtb76/aerial,tag v0.1.0
+2026-12-13T02:29Z,walzwerk,hacha,Sound (independent),https://github.com/hacha/walzwerk,tag v1.0
 2026-12-13T05:41Z,6❄7 (6 Snowflake 7),sfrey,Sound (independent),https://github.com/sfrey/6snowflake7,tag v0.2-beta
+2026-12-13T06:56Z,driftland,PonkFM,Sound (independent),https://github.com/PonkFM/driftland,tag v0.1
+2026-12-13T08:31Z,rave93,RossFader93,Sound (independent),https://github.com/RossFader93/rave93,tag rave
+2026-12-13T11:40Z,phosphor-fm,PerplexOn,Sound (independent),https://github.com/PerplexOn/phosphor-fm,tag v1.0.0
+2026-12-13T11:49Z,DCS-FM1,designloves2,Sound (independent),https://github.com/designloves2/DCS-FM1,tag v0.1.0
+2026-12-13T12:17Z,FMtron,Tower0fSilence,Sound (independent),https://github.com/Tower0fSilence/FMtron,tag v1.0.3
+2026-12-13T12:44Z,NIMB-101,Tower0fSilence,Sound (independent),https://github.com/Tower0fSilence/NIMB-101,tag v0.1.0
 2026-12-13T16:41Z,丝竹 SiZhu,du-song,Sound (Felucca family),https://github.com/du-song/fm1-sizhu,tag sz0044
+2026-12-13T20:21Z,Ether-FM1,lelacnoir-lab,Sound (independent),https://github.com/lelacnoir-lab/Ether-FM1,tag v1.8
 2026-12-13T21:39Z,SUM-1,grownseed,Sound (independent),https://github.com/grownseed/sum-1,tag v0.8.8
+2026-12-13T22:03Z,IDMachine,mikepodolak,Sound (independent),https://github.com/mikepodolak/IDMachine,tag v0.37.2
+2026-12-14T03:46Z,fm-1-playroom,BrianGreenbaum,Sound (independent),https://github.com/BrianGreenbaum/fm-1-playroom,tag v1.0.0
+2026-12-14T05:20Z,fm1-floor,alextrzyna,Sound (independent),https://github.com/alextrzyna/fm1-floor,tag v0.1
+2026-12-14T11:57Z,halation,sog-maker,Sound (independent),https://github.com/sog-maker/halation,tag v1.0.0
 2026-12-14T15:19Z,FMini-1 Pro,glamcoder,Sound (Felucca family),https://github.com/glamcoder/fmini-1-pro,tag v1.0.0
+2026-12-14T17:41Z,ReplicantFM1,DanimanX,Sound (Felucca family),https://github.com/DanimanX/ReplicantFM1,tag v2.1.0
 2026-12-14T19:09Z,SEQ-1,PaoloQuaranta,Sound (independent),https://github.com/PaoloQuaranta/SEQ-1,tag v0.2.0
 2026-12-14T22:07Z,Camel Groove,JiannisCamel,Sound (Felucca family),https://github.com/JiannisCamel/camel-groove,tag v0.2.44-beta
+2026-12-14T22:11Z,mvave-fm1-garden,SalteeDog,Sound (independent),https://github.com/SalteeDog/mvave-fm1-garden,tag v0.9.8
+2026-12-15T03:30Z,boaro,BridgeTech-Agent-Lab,Sound (independent),https://github.com/BridgeTech-Agent-Lab/boaro,tag boaro-v1.0.3
+2026-12-15T04:20Z,fm1-deep-light,pfkellogg,Sound (independent),https://github.com/pfkellogg/fm1-deep-light,tag v1.0.0
+2026-12-15T06:40Z,Electro-SIx,hexcode-records,Sound (independent),https://github.com/hexcode-records/Electro-SIx,tag v0.19.0
+2026-12-15T09:44Z,gener8-fm1,gcoulby,Sound (independent),https://github.com/gcoulby/gener8-fm1,tag v0.1
 2026-12-15T13:01Z,MUCKE FM,marcvannuffel,Sound (Felucca family),https://github.com/marcvannuffel/MuckeFM,tag v0.1.0
 2026-12-15T14:43Z,CHOPBOX OS (fm1-lofi-sampler),epinero-muzik,Sound (independent),https://github.com/epinero-muzik/fm1-lofi-sampler,tag chopbox-v0.1
+2026-12-15T15:47Z,empty32,msaarna,Sound (independent),https://github.com/msaarna/empty32,tag v1.0
+2026-12-15T16:49Z,ND07-MONOLITH-FM-1,richcer87,Sound (independent),https://github.com/richcer87/ND07-MONOLITH-FM-1,tag v1.0
+2026-12-15T17:15Z,CLMNT,mordiegoam-sys,Sound (independent),https://github.com/mordiegoam-sys/CLMNT,tag v1.0.4
+2026-12-15T18:04Z,Warehouse-Planet,BooleanMuse,Sound (independent),https://github.com/BooleanMuse/Warehouse-Planet,tag v0.1.1
 2026-12-15T19:19Z,TATER for SLOOP 2.8.5,davydegravy,Sound (SLOOP family),https://github.com/davydegravy/tater-sloop2,tag tater-sloop-2.8.5
 2026-12-15T19:19Z,TATER for CoralFlower 8.0.1,davydegravy,Sound (FoMni family),https://github.com/davydegravy/tater-coralflower-8.0.1-fm1,tag tater-coralflower-8.0.1-c4dev9
 2026-12-15T20:17Z,Harmonculette,taylormadeapps,Sound (independent),https://github.com/taylormadeapps/mvave-public,tag v001
+2026-12-15T20:59Z,ALEMAJER33,alemajer,Sound (independent),https://github.com/alemajer/ALEMAJER33,tag v0.6.2
+2026-12-15T23:29Z,lucid-tape,PonkFM,Sound (independent),https://github.com/PonkFM/lucid-tape,tag v0.1
+2026-12-16T01:17Z,toddler-jams,PonkFM,Sound (independent),https://github.com/PonkFM/toddler-jams,tag v0.1
 2026-12-16T14:49Z,HELLRAISER,PotatoStudios,Sound (independent),https://github.com/PotatoStudios/HellRaiser,tag v1.0.8-beta
+2026-12-16T15:58Z,MemCard,alb-bis,Sound (independent),https://github.com/alb-bis/MemCard,tag 0.9.5b
+2026-12-16T20:25Z,soft-wax,Rastapopolix,Sound (independent),https://github.com/Rastapopolix/soft-wax,tag dev
+2026-12-17T01:45Z,kiframe-fm1,kiframe,Sound (independent),https://github.com/kiframe/kiframe-fm1,tag v2.0
+2026-12-17T03:36Z,nrdlr,BridgeTech-Agent-Lab,Sound (independent),https://github.com/BridgeTech-Agent-Lab/nrdlr,tag nrdlr-v1.0.0
+2026-12-17T05:00Z,hakke,Lazersnake21,Sound (independent),https://github.com/Lazersnake21/hakke,tag v1.0
+2026-12-17T10:15Z,Time-Lag-Accumulator-FM1,mongio,Sound (independent),https://github.com/mongio/Time-Lag-Accumulator-FM1,tag v1.27
+2026-12-17T13:59Z,croc-o-synth,Goosegoosegoosegoosegoose,Sound (independent),https://github.com/Goosegoosegoosegoosegoose/croc-o-synth,tag latest
+2026-12-17T15:00Z,the-tech-bilionaire-molester,Casabonitaproductions,Sound (independent),https://github.com/Casabonitaproductions/the-tech-bilionaire-molester,tag v9.9.7
 2026-12-17T17:59Z,OXIDE (fm1-oxide),toonvank,Sound (independent),https://github.com/toonvank/fm1-oxide,tag v1.0
+2026-12-17T18:40Z,xorbit,soggywaffleplate,Sound (independent),https://github.com/soggywaffleplate/xorbit,tag v1.0.0
+2026-12-17T22:59Z,DuB-StatioN-FM1,altessproduction,Sound (independent),https://github.com/altessproduction/DuB-StatioN-FM1,tag v1.0.0
+2026-12-18T00:11Z,quietude,tongatron,Sound (independent),https://github.com/tongatron/quietude,tag v0.6
+2026-12-18T00:13Z,wave-fm1,kiframe,Sound (independent),https://github.com/kiframe/wave-fm1,tag v0.5
+2026-12-18T11:04Z,aether-fm1,Flierelier,Sound (independent),https://github.com/Flierelier/aether-fm1,tag v1.0.0
 2026-12-18T13:02Z,Mellodron,eduskii,Sound (independent),https://github.com/eduskii/mellodron,tag v1.0.1
+2026-12-18T17:26Z,batuquebr,heronvitor,Sound (independent),https://github.com/heronvitor/batuquebr,tag v0.1
+2026-12-19T00:02Z,little-guys,theymightbe,Sound (independent),https://github.com/theymightbe/little-guys,tag v1.0
+2026-12-19T02:17Z,granular-1,psharp5,Sound (independent),https://github.com/psharp5/granular-1,tag v1.0
+2026-12-19T09:03Z,frost-1,DoctorHobel,Sound (independent),https://github.com/DoctorHobel/frost-1,tag v0.6-beta
+2026-12-19T12:00Z,dco-2,fredconte-code,Sound (independent),https://github.com/fredconte-code/dco-2,tag v1.0.0
+2026-12-19T12:11Z,virgo-fm1,mongio,Sound (independent),https://github.com/mongio/virgo-fm1,tag v0.7.4
+2026-12-19T14:05Z,AFTAB (The SUN),saeen007,Sound (independent),https://github.com/saeen007/AFTAB,tag dev-build
+2026-12-19T15:08Z,khoomei-fm1,chughes87,Sound (independent),https://github.com/chughes87/khoomei-fm1,tag 1.0
+2026-12-19T20:14Z,ta1wan,RealTalkCompany,Sound (independent),https://github.com/RealTalkCompany/ta1wan,tag v1.0.0
+2026-12-19T21:49Z,porchlight,andreashxc,Sound (independent),https://github.com/andreashxc/porchlight,tag v0.5.3-rc1
+2026-12-19T22:26Z,brussels-fm1,fadyOne,Sound (independent),https://github.com/fadyOne/brussels-fm1,tag v0.9.3
+2026-12-19T23:47Z,tranquilitybass,smogdog,Sound (independent),https://github.com/smogdog/tranquilitybass,tag v0.8
+2026-12-20T00:34Z,Terykons,gravkode,Sound (independent),https://github.com/gravkode/gravkode-fm1,tag v0.65.0
+2026-12-20T05:50Z,ROCK-1,youlsaion,Sound (independent),https://github.com/youlsaion/ROCK-1,tag v0.7.0
 2026-12-20T08:10Z,Symbiote (geno-1),cybrcafe,Sound (independent),https://github.com/cybrcafe/geno-1,tag v18-pre1
+2026-12-20T08:11Z,prism-fm1,shipbuilding,Sound (independent),https://github.com/shipbuilding/prism-fm1,tag v0.1
+2026-12-20T10:20Z,hexagon78-fm1-boc,Flierelier,Sound (independent),https://github.com/Flierelier/hexagon78-fm1-boc,tag v1.0.0
+2026-12-20T10:33Z,EAR-Training,saeen007,Sound (independent),https://github.com/saeen007/EAR-Training,tag v1.0.0
+2026-12-20T12:28Z,KRATER-KAT,Julian071799,Sound (independent),https://github.com/Julian071799/KRATER-KAT,tag v1.0.0
+2026-12-20T16:14Z,dimma,psjostrom,Sound (independent),https://github.com/psjostrom/dimma,tag v0.8
+2026-12-20T17:52Z,Submerged,alb-bis,Sound (independent),https://github.com/alb-bis/Submerged,tag 1.0
+2026-12-20T18:43Z,FM-Sunset-Driver,Judiction,Sound (independent),https://github.com/Judiction/FM-Sunset-Driver,tag v0.2
+2026-12-20T20:26Z,fm1-tinywaves,du-song,Sound (independent),https://github.com/du-song/fm1-tinywaves,tag v1.0.0
 2026-12-20T21:04Z,Elements,benwager,Sound (independent),https://github.com/benwager/fm1-elements,tag v1.0.1
+2026-12-20T21:34Z,ChordJam-FM1,winniegotmilk,Sound (independent),https://github.com/winniegotmilk/ChordJam-FM1,tag v0.1.1
+2026-12-21T01:25Z,nullchannel,hacha,Sound (independent),https://github.com/hacha/nullchannel,tag v1.0
+2026-12-21T05:18Z,FM1-DRILL16,Doriru-Music,Sound (independent),https://github.com/Doriru-Music/FM1-DRILL16,tag v2.0.0
+2026-12-21T11:46Z,afterburner-fm1,kink80,Sound (independent),https://github.com/kink80/afterburner-fm1,tag v0.1.0
+2026-12-21T12:46Z,fm1-dead-air,toonvank,Sound (independent),https://github.com/toonvank/fm1-dead-air,tag v0.4
+2026-12-21T12:59Z,FM1-Blueberry,Jonathon-S,Sound (independent),https://github.com/Jonathon-S/FM1-Blueberry,tag v0.1
 2026-12-21T14:31Z,DEAF,gilhorevai,Sound (Felucca family),https://github.com/gilhorevai/DEAF,tag v1.0-beta
+2026-12-21T15:22Z,noclip,isaacdemeers,Sound (independent),https://github.com/isaacdemeers/noclip,tag v1.0.1
+2026-12-22T01:02Z,LOCAL,aarongrando,Sound (independent),https://github.com/aarongrando/LOCAL,tag v1.0
+2026-12-22T01:38Z,fm1-pocket,chalybion37,Sound (independent),https://github.com/chalybion37/fm1-pocket,tag v0.40
+2026-12-22T05:08Z,fm338,quadracollision,Sound (independent),https://github.com/quadracollision/fm338,tag v0.1.0
+2026-12-22T10:34Z,goa1,fabianv78,Sound (independent),https://github.com/fabianv78/goa1,tag v0.1
+2026-12-22T11:56Z,biancosarti,gmpanzironi,Sound (independent),https://github.com/gmpanzironi/biancosarti,tag v0.1-beta
+2026-12-22T13:10Z,matrix-6000,fredconte-code,Sound (independent),https://github.com/fredconte-code/matrix-6000,tag v1.0.0
+2026-12-22T14:53Z,foundation-laboratory,BridgeTech-Agent-Lab,Sound (independent),https://github.com/BridgeTech-Agent-Lab/foundation-laboratory,tag laboratory-v1.0.0
+2026-12-22T17:25Z,noel1,fabianv78,Sound (independent),https://github.com/fabianv78/noel1,tag v0.1
+2026-12-22T18:40Z,trombone_trainer,Phantazometha,Sound (independent),https://github.com/Phantazometha/trombone_trainer,tag 1.0
+2026-12-22T20:40Z,lantern,PhillipAmend,Sound (independent),https://github.com/PhillipAmend/lantern,tag v0.1
+2026-12-22T22:48Z,hue-1,ghaliela,Sound (independent),https://github.com/ghaliela/hue-1,tag v0.9-beta
+2026-12-23T06:31Z,Vibe Zoo,hiddenforest-ent,Sound (independent),https://github.com/hiddenforest-ent/vibe-zoo,tag v1.0
+2026-12-23T13:53Z,TALA-FM1,krachmaninoff,Sound (independent),https://github.com/krachmaninoff/TALA-FM1,tag v1.0.0
+2026-12-23T14:32Z,Phreak,Phreak-o-Mat,Sound (independent),https://github.com/Phreak-o-Mat/Phreak,tag v0.9.216
+2026-12-23T18:17Z,hydra,KOOBCeW,Sound (independent),https://github.com/KOOBCeW/hydra,tag v0.2
+2026-12-23T18:32Z,amass-20,krachmaninoff,Sound (independent),https://github.com/krachmaninoff/amass-20,tag v1.0
+2026-12-23T19:15Z,slow-drift,ctro,Sound (independent),https://github.com/ctro/slow-drift,tag v1.0
+2026-12-23T23:23Z,VOXBORG,svlachos91-max,Sound (independent),https://github.com/svlachos91-max/VOXBORG,tag v0.7.0
+2026-12-24T00:45Z,koi-fm1,ephemeralwaves,Sound (independent),https://github.com/ephemeralwaves/koi-fm1,tag v0.1
+2026-12-24T02:10Z,hivegrind-fm1,BestChickCorea,Sound (independent),https://github.com/BestChickCorea/hivegrind-fm1,tag v0.27
+2026-12-24T04:45Z,MOONSUITE,guilhermeprimata,Sound (independent),https://github.com/guilhermeprimata/moonsuite,first commit
+2026-12-24T06:42Z,fm-101,BestChickCorea,Sound (independent),https://github.com/BestChickCorea/fm-101,tag v0.6-beta
+2026-12-24T08:34Z,FM-ATARI,saeen007,Sound (independent),https://github.com/saeen007/FM-ATARI,tag v1.0
+2026-12-24T08:50Z,wave8,fresh10160-png,Sound (independent),https://github.com/fresh10160-png/wave8,tag v1.1.1
+2026-12-24T13:51Z,Acoustic-Guitar,saeen007,Sound (independent),https://github.com/saeen007/Acoustic-Guitar,tag v1.0
+2026-12-24T13:56Z,flurry-fm1,substatica,Sound (independent),https://github.com/substatica/flurry-fm1,tag v1.0
+2026-12-24T15:38Z,MuseFM,DisruptiveEye,Sound (independent),https://github.com/DisruptiveEye/MuseFM,tag v1.0
+2026-12-24T19:54Z,fm1-wonder,TomWebster,Sound (independent),https://github.com/TomWebster/fm1-wonder,tag v1.0
+2026-12-24T21:25Z,OM-1,ascorbin,Sound (independent),https://github.com/ascorbin/om-1,tag v0.071
+2026-12-25T00:37Z,dsb-fm1,hmukhwana,Sound (independent),https://github.com/hmukhwana/dsb-fm1,tag v1.0-beta
+2026-12-25T05:33Z,Turbo Guys 1.0,Modwavelabs,Games and experiments,https://github.com/Modwavelabs/turbo-guys,tag v1.0.0
+2026-12-25T06:30Z,gup,KMVWILHELM,Sound (independent),https://github.com/KMVWILHELM/gup-fm1-firmware,tag v1.1.1
+2026-12-25T18:37Z,LRRY,oscillr,Sound (independent),https://github.com/oscillr/LRRY,tag v0.3.3-beta
+2026-12-25T20:27Z,OM-2,ascorbin,Sound (independent),https://github.com/ascorbin/om-2,tag v0.072
+2026-12-26T09:35Z,The Theremin Files,ascorbin,Games and experiments,https://github.com/ascorbin/the-theremin-files-fm1,tag v0.07
+2026-12-26T23:16Z,Ghost Beat,ascorbin,Sound (independent),https://github.com/ascorbin/ghost-beat,tag v0.03
+2026-12-27T14:07Z,SYNWAV,PSW5,Games and experiments,https://github.com/PSW5/synwav,tag v0.23
+2026-12-27T19:25Z,SEED,ascorbin,Sound (independent),https://github.com/ascorbin/seed,tag v0.071
