@@ -92,9 +92,10 @@ Resource Hub, fm1-editor.com, Leo Kuroshita's FM-1 CFW Database, FMDB and The Fi
 `firmwares.json`) list, and adds firmwares new to aroum's list to `releases.csv`, dated by their earliest
 GitHub release, or else their author's first commit. A sound firmware's family follows Leo Kuroshita's
 lineage where it places one. altstrument publishes no data, so its count is checked by hand, and the
-prose is never changed. Every change goes into one pull request listing it for review; while that's
-open, later refreshes wait. A firmware a review turns down goes in `fm1-moment/not-counted.json`, with a
-reason, so the refresh doesn't propose it again.
+prose is never changed. Every change goes into one pull request for review, whose description lists as
+many as fit, with a link to the full report when some don't. While that's open, later refreshes wait. A
+firmware a review turns down goes in `fm1-moment/not-counted.json`, with a reason, so the refresh doesn't
+propose it again.
 
 ## Working on it
 
