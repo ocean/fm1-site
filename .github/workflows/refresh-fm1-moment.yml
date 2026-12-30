@@ -1,14 +1,16 @@
 # Refreshes the FM-1 Moment's figures every week (and on demand): what each directory counts
 # (fm1-moment/directories.json) and firmwares new to aroum's FM1 Resource Hub (fm1-moment/releases.csv).
 # It never merges anything: it opens one pull request, "Refresh the FM-1 Moment", whose
-# description lists every change for review. The build redraws the charts, the tables and the
-# figures in the page's sentences from the data; the rest of the prose is a person's to check.
+# description lists the changes for review, or as many as fit, with a link to the full report. The
+# build redraws the charts, the tables and the figures in the page's sentences from the data; the
+# rest of the prose is a person's to check.
 #
 # Two jobs, so the code that reads other sites' data never holds a token that can write here:
 # "refresh" runs with read-only permissions; "publish" pushes the branch and opens the pull request.
 #
 # Opening the pull request needs Settings > Actions > General > "Allow GitHub Actions to create and
-# approve pull requests". Without it, the branch is still pushed, ready to open a pull request from.
+# approve pull requests". Without it the run fails, but the branch is still pushed, ready to open a
+# pull request from.
 name: Refresh the FM-1 Moment
 
 on:
@@ -49,7 +51,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p "$RUNNER_TEMP/refresh/fm1-moment"
-          node scripts/fm1-moment/refresh.mjs --report "$RUNNER_TEMP/refresh/report.md"
+          node scripts/fm1-moment/refresh.mjs --report "$RUNNER_TEMP/refresh/report.md" \
+            --description "$RUNNER_TEMP/refresh/description.md"
           cp fm1-moment/directories.json fm1-moment/releases.csv "$RUNNER_TEMP/refresh/fm1-moment/"
           cat "$RUNNER_TEMP/refresh/report.md" >> "$GITHUB_STEP_SUMMARY"
 
@@ -98,7 +101,7 @@ jobs:
           {
             echo "This week's refresh of the FM-1 Moment's data. Check each new firmware is an FM-1 firmware and its date is right; add any that shouldn't count to \`fm1-moment/not-counted.json\` with a reason. The charts and the figures in the text follow the data; check the rest of the page still reads true."
             echo
-            cat "$RUNNER_TEMP/refresh/report.md"
+            cat "$RUNNER_TEMP/refresh/description.md"
           } > "$body"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -109,7 +112,8 @@ jobs:
           git push --force "$remote" "$branch"
           gh workflow run ci.yml --ref "$branch"
           if ! gh pr create --head "$branch" --title "$title" --body-file "$body"; then
-            echo "::warning title=No pull request::Pushed $branch, but couldn't open a pull request. Allow GitHub Actions to create pull requests in the repository settings, or open one from the branch."
+            echo "::error title=No pull request::Pushed $branch, but couldn't open a pull request: the reason is above. Open one from the branch, or fix the cause and run this again."
+            exit 1
           fi
 
   problems:

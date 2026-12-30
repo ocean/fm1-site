@@ -4,13 +4,16 @@
 // writes a report of every change for the pull request, and changes nothing a person wrote: the
 // prose, altstrument's hand count, and rows already in releases.csv stay as they are.
 //
-//   GH_TOKEN=... node scripts/fm1-moment/refresh.mjs [--report report.md]
+//   GH_TOKEN=... node scripts/fm1-moment/refresh.mjs [--report report.md] [--description description.md]
+//
+// --report writes the full report, and --description the same cut to fit a pull request.
 //
 // It reads other sites' data as text and only counts and matches it. GH_TOKEN is used read-only,
 // for GitHub's API rate limit.
 import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { dayLabel, melbourneDay, parseCsv, readTable, window, writeTable } from "./data.mjs";
+import { fitDescription } from "./report.mjs";
 import { countEditor, countFmdb, countHub, countWorks, lineageFamilies, readResourceHub, repoKey } from "./sources.mjs";
 import { root } from "../pinned.mjs";
 
@@ -213,7 +216,9 @@ async function addNewFirmwares(resourceHub) {
   return true;
 }
 
-const reportPath = process.argv.includes("--report") ? process.argv[process.argv.indexOf("--report") + 1] : null;
+const pathAfter = (option) => (process.argv.includes(option) ? process.argv[process.argv.indexOf(option) + 1] : null);
+const reportPath = pathAfter("--report");
+const descriptionPath = pathAfter("--description");
 
 // aroum's FM1 Resource Hub gives a count and the new firmwares. When it can't be read, the other
 // directories are still refreshed, and the run fails afterwards so someone looks.
@@ -235,6 +240,11 @@ const changed = directoriesChanged || releasesChanged;
 const text = `${report.join("\n")}\n`;
 console.log(text);
 if (reportPath) await writeFile(reportPath, text);
+if (descriptionPath) {
+  const { GITHUB_SERVER_URL: server, GITHUB_REPOSITORY: repository, GITHUB_RUN_ID: run } = process.env;
+  const fullReport = run ? `[The refresh's run](${server}/${repository}/actions/runs/${run})` : "The refresh's output";
+  await writeFile(descriptionPath, fitDescription(text, fullReport));
+}
 if (process.env.GITHUB_OUTPUT) {
   await appendFile(process.env.GITHUB_OUTPUT, `changed=${changed}\nproblems=${problems.length > 0}\n`);
 }

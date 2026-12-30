@@ -5,6 +5,7 @@ import { test } from "node:test";
 import { root } from "../pinned.mjs";
 import { chartEnd, dailySeries, melbourneDay, parseCsv, readMomentData, readTable, writeTable } from "./data.mjs";
 import { fillSpans, renderMoment } from "./render.mjs";
+import { fitDescription } from "./report.mjs";
 import { countEditor, countHub, lineageFamilies, readResourceHub, repoKey } from "./sources.mjs";
 
 const folder = join(root, "fm1-moment");
@@ -132,4 +133,19 @@ test("Leo Kuroshita's lineage gives families", () => {
   assert.equal(families.get("c/plaits"), "Sound (M-VAVE fm1_open family)");
   assert.equal(families.has("m-vave/fm1_open"), false);
   assert.equal(families.has("d/alone"), false);
+});
+
+test("a report that fits a pull request is left as it is", () => {
+  const report = "Directory counts:\n\n- No change\n";
+  assert.equal(fitDescription(report, "The run"), report);
+});
+
+test("a report too long for a pull request is cut at a whole line, with a note", () => {
+  const lines = Array.from({ length: 700 }, (_, index) => `- Firmware ${index} by Zoë, 2 Oct 2026: ${"x".repeat(90)}`);
+  const description = fitDescription(`${lines.join("\n")}\n`, "The run");
+  assert.ok(Buffer.byteLength(description) <= 60_000);
+  assert.ok(Buffer.byteLength(description) > 59_000);
+  const [note, , ...kept] = description.trimEnd().split("\n");
+  assert.deepEqual(kept, lines.slice(0, kept.length));
+  assert.ok(note.includes(`its last ${lines.length - kept.length} lines are left out. The run has all of it.`));
 });
